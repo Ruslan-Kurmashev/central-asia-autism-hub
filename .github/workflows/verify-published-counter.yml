@@ -85,3 +85,64 @@ jobs:
             [[ "${image_status}" == '200' ]] || { echo "FAIL image HTTP ${image_status}: ${photo}"; exit 1; }
             echo "PASS regional science cover: ${slug}"
           done
+
+      - name: Verify published daily living translations
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import concurrent.futures
+          import re
+          import time
+          import urllib.request
+          from html.parser import HTMLParser
+
+          base = 'https://ruslan-kurmashev.github.io/central-asia-autism-hub'
+          slugs = ['obuchenie-povsednevnym-navykam', 'ergoterapiya-pri-autizme',
+                   'obuchenie-tualetnym-navykam-pri-autizme', 'prompting-and-prompt-fading',
+                   'video-modeling', 'self-management', 'special-pedagog-defektolog']
+
+          def get(path):
+              request = urllib.request.Request(base + path, headers={'Cache-Control': 'no-cache', 'User-Agent': 'AutismHub publication QA'})
+              with urllib.request.urlopen(request, timeout=15) as response:
+                  return response.read()
+
+          class DailyLinks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.active = False
+                  self.links = []
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == 'details' and attrs.get('id') == 'support-daily':
+                      self.active = True
+                  if self.active and tag == 'a' and attrs.get('href'):
+                      self.links.append(attrs['href'])
+              def handle_endtag(self, tag):
+                  if tag == 'details' and self.active:
+                      self.active = False
+
+          def check(lang):
+              for attempt in range(3):
+                  try:
+                      listing = DailyLinks()
+                      listing.feed(get('/kz/' + lang + '/parents/').decode('utf-8'))
+                      expected = ['/central-asia-autism-hub/kz/' + lang + '/parents/' + slug + '/' for slug in slugs]
+                      if listing.links != expected:
+                          raise AssertionError(f'{lang}: daily subgroup expected {expected}, got {listing.links}')
+                      for slug in slugs:
+                          path = '/kz/' + lang + '/parents/' + slug + '/'
+                          html = get(path).decode('utf-8')
+                          if 'article-v2__body' not in html or not re.search(r'<html\b[^>]*\blang="' + lang + r'(?:-[A-Za-z]+)?"', html):
+                              raise AssertionError('Incorrect article/language: ' + path)
+                          print('PASS HTTP 200: ' + base + path, flush=True)
+                      print(f'PASS {lang}: all seven articles linked in support-daily', flush=True)
+                      return
+                  except Exception as exc:
+                      if attempt == 2:
+                          raise
+                      print(f'Retrying {lang}: {exc}', flush=True)
+                      time.sleep(3)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              list(pool.map(check, ['kk', 'en']))
+          PY
