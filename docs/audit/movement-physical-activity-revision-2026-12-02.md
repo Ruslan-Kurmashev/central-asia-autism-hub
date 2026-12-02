@@ -11,3 +11,7 @@ Publication is not established by this commit alone. Validate and verify deploym
 ## Deployment recovery
 
 The content commit `900dcacd26e718713b531f4629ceab3199035a83` is present on main, but the Actions API reported no workflow run for that revision. This follow-up contents API commit requests the normal push-triggered deployment without changing the approved article or bypassing validation. Public availability remains to be confirmed from the deployment and live page.
+
+## Photo download correction
+
+Production build 46948975929 failed exclusively at the Pexels download step for ID 12918910 (HTTP 404). Replaced only this image with Pexels 6011945 by Tima Miroshnichenko. The original source listing and its actual downloadable JPEG were inspected on 2026-12-02. Other approved article content and metadata unchanged. Build and browser checks remain enabled.

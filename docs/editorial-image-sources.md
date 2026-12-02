@@ -1650,5 +1650,8 @@ Owner approved real documentary stock photography only. No scientific charts or 
 | `parent-movement-ball-5623066.jpg` | Allan Mas | https://www.pexels.com/photo/carefree-girl-playing-with-ball-on-playground-5623066/ | Child jumping and throwing a basketball on an outdoor court; gross motor skills and coordination. |
 | `parent-movement-balance-12689071.jpg` | Vidal Balielo Jr. | https://www.pexels.com/photo/child-during-game-12689071/ | Child on an indoor balance beam guided by an adult; balance and support. |
 | `parent-movement-fine-motor-3933101.jpg` | Tatiana Syrikova | https://www.pexels.com/photo/crop-anonymous-child-getting-brown-stones-from-white-container-at-home-3933101/ | Hands of a child manipulating wooden objects; fine motor activity, not a therapy claim. |
-| `parent-movement-swimming-12918910.jpg` | Jacob Yavin | https://www.pexels.com/photo/swimming-school-12918910/ | Swimming instructor and child in an indoor pool; supervised learning, not proof of water safety. |
+| `parent-movement-swimming-6011945.jpg` | Tima Miroshnichenko | https://www.pexels.com/photo/woman-teaching-a-child-on-how-to-swim-6011945/ | Instructor supporting a child floating on their back in an indoor pool; supervised learning, not proof of water safety. |
 | `parent-movement-balance-bike-3932867.jpg` | Tatiana Syrikova | https://www.pexels.com/photo/anonymous-kid-in-helmet-riding-run-bike-on-pavement-in-countryside-3932867/ | Rear view of child wearing a protective helmet and riding a balance bike; everyday movement. |
+
+
+2026-12-02: Pexels ID 12918910 failed the production JPEG download with HTTP 404. Replaced with Pexels ID 6011945. Original photo page and actual downloadable image visually inspected, free-to-use Pexels license confirmed. No diagnosis or endorsement attributed to subjects. Retain all other five photos unchanged.

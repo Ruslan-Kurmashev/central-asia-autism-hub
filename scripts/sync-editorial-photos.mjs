@@ -40,7 +40,7 @@ const photos = [
   ['parent-movement-ball-5623066.jpg', '5623066'],
   ['parent-movement-balance-12689071.jpg', '12689071'],
   ['parent-movement-fine-motor-3933101.jpg', '3933101'],
-  ['parent-movement-swimming-12918910.jpg', '12918910'],
+  ['parent-movement-swimming-6011945.jpg', '6011945'],
   ['parent-movement-balance-bike-3932867.jpg', '3932867'],
   ['parent-toileting-bathroom.jpg', '6444254'],
   ['parent-communication-cards.jpg', '8250913'],
