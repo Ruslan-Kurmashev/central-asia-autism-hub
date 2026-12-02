@@ -1639,3 +1639,16 @@ Source page and license checked on 2026-11-26. Download and JPEG validation use 
 - Existing photographs are reused unchanged with translated alternative text; their original licensing records remain applicable.
 - The ten localized family PDF resources are translations of the five existing Russian resource generators, with A4 layout and original print tokens; the reproducible generator is `scripts/build-daily-skills-localized-pdfs.py`. They are educational materials, not diagnostic instruments.
 - Translation and structural/visual checks were AI-assisted. No independent language, clinical or legal review is claimed; the owner confirmed substantive editorial verification on 2026-11-28; the release candidate is no longer pending. Two external videos remain Russian-language, explicitly labelled.
+
+## Movement and physical activity parent guide (2026-12-02)
+
+Owner approved real documentary stock photography only. No scientific charts or generated illustrations. All six exact Pexels IDs are pinned in the existing `scripts/sync-editorial-photos.mjs` manifest. The existing prebuild fetches and validates local JPEG files, with no production hotlinks. Source listings and the [Pexels License](https://www.pexels.com/license/) checked on 2026-12-02. Permitted website use and resizing through the existing pipeline. The stock subjects are not represented as patients, research participants, persons with autism, or endorsers. Cover inspected from the original Pexels download preview. Remaining source descriptions and attributions checked against original listing metadata; final downloaded JPEG appearance requires browser QA.
+
+| Local path (under `public/images/editorial/photos/`) | Photographer | Original source | Editorial meaning |
+| --- | --- | --- | --- |
+| `parent-movement-skipping-rope-8034578.jpg` | RDNE Stock project | https://www.pexels.com/photo/children-playing-skipping-rope-on-green-grass-8034578/ | Children playing jump rope outdoors; cover, everyday physical activity and participation. |
+| `parent-movement-ball-5623066.jpg` | Allan Mas | https://www.pexels.com/photo/carefree-girl-playing-with-ball-on-playground-5623066/ | Child jumping and throwing a basketball on an outdoor court; gross motor skills and coordination. |
+| `parent-movement-balance-12689071.jpg` | Vidal Balielo Jr. | https://www.pexels.com/photo/child-during-game-12689071/ | Child on an indoor balance beam guided by an adult; balance and support. |
+| `parent-movement-fine-motor-3933101.jpg` | Tatiana Syrikova | https://www.pexels.com/photo/crop-anonymous-child-getting-brown-stones-from-white-container-at-home-3933101/ | Hands of a child manipulating wooden objects; fine motor activity, not a therapy claim. |
+| `parent-movement-swimming-12918910.jpg` | Jacob Yavin | https://www.pexels.com/photo/swimming-school-12918910/ | Swimming instructor and child in an indoor pool; supervised learning, not proof of water safety. |
+| `parent-movement-balance-bike-3932867.jpg` | Tatiana Syrikova | https://www.pexels.com/photo/anonymous-kid-in-helmet-riding-run-bike-on-pavement-in-countryside-3932867/ | Rear view of child wearing a protective helmet and riding a balance bike; everyday movement. |
