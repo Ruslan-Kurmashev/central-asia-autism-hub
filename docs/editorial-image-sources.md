@@ -1655,3 +1655,15 @@ Owner approved real documentary stock photography only. No scientific charts or 
 
 
 2026-12-02: Pexels ID 12918910 failed the production JPEG download with HTTP 404. Replaced with Pexels ID 6011945. Original photo page and actual downloadable image visually inspected, free-to-use Pexels license confirmed. No diagnosis or endorsement attributed to subjects. Retain all other five photos unchanged.
+
+## Adaptive physical activity parent guide (2026-12-02)
+
+Owner approved five article-specific Pexels stock photos as editorial examples. Original source URLs, photographer attributions and [Pexels License](https://www.pexels.com/license/) are recorded below. License permits website use and resizing, subject to its restrictions. Downloaded as local JPEG files through the existing prebuild validation. Source metadata selected on 2026-12-02. Exact downloaded pixels and HTTP availability still require build and visual QA. No implication of diagnosis, treatment, endorsement or clinical efficacy is intended.
+
+| Local file under `public/images/editorial/photos/` | Creator | Original source | Editorial purpose |
+|---|---|---|---|
+| `parent-afk-coach-7207366.jpg` | cottonbro studio | https://www.pexels.com/photo/a-male-coach-talking-to-his-students-7207366/ | Тренер объясняет задание детям перед началом двигательной активности. |
+| `parent-afk-balance-32818153.jpg` | Krista Glīzdeniece | https://www.pexels.com/photo/child-balancing-on-play-equipment-outdoors-32818153/ | Игровая площадка тоже предоставляет возможности для развития равновесия. |
+| `parent-afk-cones-2128220.jpg` | Ruslan Alekso | https://www.pexels.com/photo/training-equipment-on-grass-field-2128220/ | Конусы помогают обозначить маршрут и границы игровой зоны. |
+| `parent-afk-ball-12955786.jpg` | Atlantic Ambience | https://www.pexels.com/photo/a-boy-catching-a-ball-12955786/ | Размер мяча и расстояние до партнёра можно подбирать под возможности ребёнка. |
+| `parent-afk-group-7207550.jpg` | cottonbro studio | https://www.pexels.com/photo/coach-and-children-standing-at-the-gym-7207550/ | В групповых занятиях важно, чтобы инструкции и правила были доступны каждому ребёнку. |
