@@ -1,0 +1,46 @@
+name: Acquire approved public movement stock photos
+on:
+  push:
+    branches: [asset-prep/movement-photos-2026-12-02]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install image decoder
+        run: python3 -m pip install --disable-pip-version-check Pillow
+      - name: Fetch and verify exact Pexels photo IDs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, io, urllib.request, concurrent.futures
+          from PIL import Image, ImageOps
+          ids = ['8034578','5623066','12689071','3933101','12918910','3932867']
+          def retrieve(i):
+              url = 'https://images.pexels.com/photos/'+i+'/pexels-photo-'+i+'.jpeg?auto=compress&cs=tinysrgb&w=1400'
+              req = urllib.request.Request(url, headers={'User-Agent':'Mozilla/5.0','Accept':'image/jpeg'})
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  raw = r.read(15000000)
+              with Image.open(io.BytesIO(raw)) as im:
+                  if im.format != 'JPEG':
+                      raise ValueError('Not a JPEG: '+i)
+                  im.load()
+                  im = ImageOps.exif_transpose(im).convert('RGB')
+                  im.thumbnail((1200,1200))
+                  out=io.BytesIO()
+                  im.save(out,format='JPEG',quality=82,optimize=True)
+                  data=out.getvalue()
+                  if min(im.size)<400 or len(data)<10000:
+                      raise ValueError('Unexpected dimensions or size: '+i)
+                  return i, im.size, data
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              results=list(pool.map(retrieve, ids))
+          for i, size, data in results:
+              print('PHOTO_META',i,size,len(data),hashlib.sha256(data).hexdigest(),hashlib.sha1(b'blob '+str(len(data)).encode()+b'\x00'+data).hexdigest(),flush=True)
+              b=base64.b64encode(data).decode('ascii')
+              for n in range(0,len(b),1600):
+                  print('PHOTO_CHUNK',i,n//1600,b[n:n+1600],flush=True)
+              print('PHOTO_END',i,flush=True)
+          PY
