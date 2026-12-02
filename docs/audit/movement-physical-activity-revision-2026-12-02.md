@@ -7,3 +7,7 @@ Source comparisons: Xing and Wu (2025) publisher text, Lei (2026) and Wang (2026
 The previous audit tracker entry documents the historical October review only. The new comparison and owner approval are documented here; no new fully completed independent human audit asserted. Photo source IDs, licensing, authors, intended context and local paths documented in the editorial provenance register. CI will download and validate the images using the established prebuild script. Five inline photographs plus a different cover. No custom typography or layout changes.
 
 Publication is not established by this commit alone. Validate and verify deployment and public route.
+
+## Deployment recovery
+
+The content commit `900dcacd26e718713b531f4629ceab3199035a83` is present on main, but the Actions API reported no workflow run for that revision. This follow-up contents API commit requests the normal push-triggered deployment without changing the approved article or bypassing validation. Public availability remains to be confirmed from the deployment and live page.
