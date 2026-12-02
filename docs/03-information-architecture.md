@@ -350,7 +350,7 @@ The visible 01–05 sequence is an educational navigation order. Differential an
 
 ## 10. About and trust pages
 
-The main About page is a concise public overview with the mission, the need addressed, five content areas, editorial principles, a regional vision and ways to contribute. A results/impact report is not part of the main About page. Do not imply unverified results or confirmed partnerships.
+The main About page is a concise public overview with a clear value proposition, mission, factual resource counts, the need addressed, five content areas, values, editorial workflow, regional vision and specific opportunities to collaborate. Resource counts are computed from genuinely published locale-specific reviews and clearly distinguish Russian availability from missing translations. Counts do not measure clinical effectiveness, unique users or social impact. A results/impact report is not part of the main About page. Do not imply unverified results or confirmed partnerships. As approved on 2 December 2026, keep the existing Our Team and Our Experts sections, profiles, labels and routes unchanged during this overview update.
 
 Dedicated localized pages provide team profiles, confirmed expert profiles, contact routes, and the full project policies.
 

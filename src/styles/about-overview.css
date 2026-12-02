@@ -83,3 +83,35 @@
   .about-overview__mission-mark { margin-bottom: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { .about-overview__offer { transition: none; } }
+
+/* About positioning: metrics, editorial workflow and brand hierarchy. */
+.about-overview__metrics { margin-top: clamp(2rem, 4vw, 3rem); padding-top: 1.5rem; border-top: 1px solid var(--about-border); }
+.about-overview__metrics h2 { font-size: var(--type-h3); }
+.about-overview__metrics-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 0; }
+.about-overview__metric { display: flex; flex-direction: column; min-width: 0; padding: 1rem; border: 1px solid var(--about-border); border-radius: .7rem; background: #fff; }
+.about-overview__metric dt { color: var(--about-muted); font-size: var(--type-small); overflow-wrap: anywhere; }
+.about-overview__metric dt a { color: var(--about-blue); text-underline-offset: .15em; }
+.about-overview__metric-value { order: -1; margin: 0 0 .45rem; color: var(--about-ink); font-size: var(--type-h2); font-weight: 720; font-variant-numeric: tabular-nums; }
+.about-overview__metric-note { margin: .4rem 0 0; color: var(--about-muted); font-size: var(--type-meta); }
+.about-overview__metric-caption { margin: .75rem 0 0; color: var(--about-muted); font-size: var(--type-small); }
+.about-overview__text-link { display: inline-flex; align-items: center; gap: .5rem; color: var(--about-blue); font-weight: 650; text-underline-offset: .2em; }
+.about-overview__mission .about-overview__text-link { margin-top: 1rem; }
+.about-overview__statement h3, .about-overview__process-grid h3 { font-size: var(--type-subhead); }
+.about-overview__statement p { margin-top: .5rem; font-weight: 500; }
+.about-overview__process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; gap: 1rem; margin: 1.5rem 0; padding: 0; }
+.about-overview__process-grid li { min-width: 0; padding: 1rem; border: 1px solid var(--about-border); border-radius: .7rem; background: #fff; }
+.about-overview__process-grid h3 { margin-top: .65rem; overflow-wrap: anywhere; }
+.about-overview__process-grid p { margin-top: .5rem; color: var(--about-muted); line-height: 1.65; }
+.about-overview__editorial-limit { max-width: 56rem; padding-left: 1rem; border-left: .2rem solid #b48a43; color: var(--about-muted); line-height: 1.65; }
+.about-overview__section--editorial { background: #f6fafc; }
+.about-overview__brand-list { display: grid; gap: .8rem; margin: 1.5rem 0 0; }
+.about-overview__brand-list > div { padding: .8rem 1rem; border-left: .2rem solid var(--about-blue); background: #fff; }
+.about-overview__brand-list dt { color: var(--about-ink); font-weight: 700; overflow-wrap: anywhere; }
+.about-overview__brand-list dd { margin: .35rem 0 0; font-size: var(--type-small); }
+@media (max-width: 56rem) {
+  .about-overview__metrics-grid, .about-overview__process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .about-overview__process-grid { grid-template-columns: 1fr; }
+  .about-overview__metric { padding: .75rem; }
+}

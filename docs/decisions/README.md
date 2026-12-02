@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-02: About positioning and editorial transparency](2026-12-02-about-positioning.md). Improve the public overview, dynamic localized resource counts, editorial workflow and collaboration options. Team and expert pages, profiles and labels remain unchanged.
+
 - [2026-12-02: Country flags in Professional Guidelines](2026-12-02-professional-directory-country-flags.md). Replace seven country-folder number badges with matching existing plain flags; keep the introduction numbered and preserve navigation.
 
 - [2026-11-28: Kazakhstan document return navigation](2026-11-28-kazakhstan-document-return.md). Return links reopen the inline five-category catalogue rather than the separate card overview, retaining all canonical article and category URLs.

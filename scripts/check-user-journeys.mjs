@@ -438,11 +438,11 @@ try {
         return {
           open: Boolean(disclosure?.open),
           links: links.map(link => link.getAttribute('href')),
-          counts: links.map(link => Number(link.querySelector('small')?.textContent?.trim().split(/\\s+/)[0])),
+          counts: links.map(link => Number(link.querySelector('small')?.textContent?.trim().split(/\s+/)[0])),
           visible: links.every(link => link.getBoundingClientRect().height > 0),
           overflow: document.documentElement.scrollWidth - innerWidth,
           hash: location.hash,
-          count: Number(disclosure?.querySelector('summary small')?.textContent?.trim().split(/\\s+/)[0]),
+          count: Number(disclosure?.querySelector('summary small')?.textContent?.trim().split(/\s+/)[0]),
         };
       });
       verify(returned.open && returned.visible && returned.hash === '#professional-guidelines', marker + ': return did not reopen inline groups');
@@ -456,6 +456,32 @@ try {
         if (disclosure) disclosure.open = false;
         return true;
       });
+    }
+  }
+
+  // About overview: actual page at every locale and viewport, without modifying team/expert routes.
+  for (const locale of locales) {
+    for (const width of widths) {
+      const marker = 'About overview ' + locale + ' ' + width;
+      await navigate(base + '/kz/' + locale + '/about/', width);
+      const state = await evaluate(() => {
+        const root = document.querySelector('.about-overview');
+        const metrics = [...(root?.querySelectorAll('[data-about-metric]') || [])].map(item => ({id:item.dataset.aboutMetric, value:Number(item.querySelector('.about-overview__metric-value')?.textContent)}));
+        return {
+          h1: root?.querySelectorAll('h1').length,
+          metrics,
+          workflow: root?.querySelectorAll('.about-overview__process-grid > li').length,
+          offers: root?.querySelectorAll('.about-overview__offer').length,
+          links: [...(root?.querySelectorAll('.about-overview__join-links a') || [])].map(link => link.getAttribute('href')),
+          overflow: document.documentElement.scrollWidth - innerWidth,
+        };
+      });
+      verify(state.h1 === 1 && state.workflow === 4 && state.offers === 5, marker + ': structure missing');
+      verify(state.metrics.length === 4 && state.metrics.every(item => Number.isInteger(item.value) && item.value >= 0), marker + ': missing metric');
+      verify(state.links.join('|') === ['team','experts','contact'].map(page => base + '/kz/' + locale + '/about/' + page + '/').join('|'), marker + ': About navigation changed');
+      verify(state.overflow <= 3, marker + ': horizontal overflow');
+      await screenshot(locale, width, 'about-overview');
+      console.log('USER_JOURNEY_ABOUT ' + locale + ' ' + width + ' ' + JSON.stringify(state));
     }
   }
 

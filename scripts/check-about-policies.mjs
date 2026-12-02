@@ -30,6 +30,27 @@ for (const locale of locales) {
   inspect((overview.match(/<h1\b/g) || []).length === 1, 'expected one About H1');
   inspect(overview.includes('about-overview__hero') && overview.includes('about-overview__offer-grid'), 'compact public overview missing');
   inspect(!overview.includes('about-policies__grid'), 'full policies must not crowd the About overview');
+
+  // Count actual published review links in the existing canonical category pages.
+  const professionalBase = '/central-asia-autism-hub/kz/' + locale + '/professionals/';
+  const categories = ['education-support', 'healthcare-diagnosis', 'psychological-practice', 'social-support', 'rights-and-data'];
+  const countries = ['uk', 'us', 'au', 'ca', 'fr', 'nz'];
+  let kzCount = 0, intlCount = 0;
+  for (const category of categories) {
+    const html = await readFile(path.join('dist', 'kz', locale, 'professionals', 'kazakhstan-documents', category, 'index.html'), 'utf8');
+    kzCount += (html.match(/class="kz-documents__article-link"/g) || []).length;
+  }
+  for (const country of countries) {
+    const html = await readFile(path.join('dist', 'kz', locale, 'professionals', 'international-guidelines', country, 'index.html'), 'utf8');
+    intlCount += [...html.matchAll(/<a\b[^>]*class="international-guidelines__link"[^>]*href="([^"]+)"/g)].filter(m => m[1].startsWith(professionalBase)).length;
+  }
+  const metric = key => Number(overview.match(new RegExp('data-about-metric="' + key + '"[^>]*>[\\s\\S]*?<dd class="about-overview__metric-value">(\\d+)</dd>'))?.[1] ?? NaN);
+  inspect(metric('kz') === kzCount, 'Kazakhstan metric differs from actual localized reviews');
+  inspect(metric('international') === intlCount, 'international metric differs from actual localized reviews');
+  inspect(metric('areas') === 5 && metric('languages') === locales.length, 'incorrect area or language metric');
+  inspect(overview.includes('id="about-editorial-process"') && overview.includes('about-overview__process-grid'), 'editorial workflow missing');
+  inspect(overview.includes('Central Asia Autism Hub') && overview.includes('Autism School Kazakhstan'), 'brand hierarchy missing');
+  inspect(overview.includes('about-overview__section--join'), 'collaboration block missing');
   inspect(!overview.includes('Что уже сделано и куда мы движемся'), 'removed results section resurfaced');
   for (const segment of ['team', 'experts', 'contact']) {
     inspect(overview.includes('/about/' + segment + '/'), 'missing about navigation to ' + segment);

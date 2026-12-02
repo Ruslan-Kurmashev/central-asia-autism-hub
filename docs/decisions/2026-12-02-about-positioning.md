@@ -1,0 +1,7 @@
+# About positioning and editorial transparency
+
+Owner-approved editorial scope, 2026-12-02: improve the About overview value proposition, mission, values, five existing areas, editorial workflow, regional vision and future collaboration options. The existing Our Team and Our Experts pages, links, labels and profile registries are outside the scope and must remain unchanged.
+
+Use actual published localized Kazakhstan and international document reviews to compute the counts. Show Russian availability separately when relevant. Count resources, not beneficiaries or impact. Keep the existing three-level brand architecture, WHO and UNICEF sources and medical/privacy boundaries. Do not claim government affiliation, current regional operation, independent review, registered charitable status or confirmed partnerships without evidence. The policy and contact pages remain separate and unchanged. This refines the public overview description in section 10 of the information architecture; other policies remain in force.
+
+Implementation: AboutOverview, scoped CSS, localized metadata, static and Chromium QA. Maintain the existing team, expert and contact navigation. Correct the existing double-escaped whitespace regex in the unrelated return-navigation count assertion without weakening the assertion. This bounded QA correction was identified during the About audit. No content article dates, review statuses or sources change. Deployment and live verification are distinct release stages.

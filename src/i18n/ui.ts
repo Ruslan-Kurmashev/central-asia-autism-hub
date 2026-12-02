@@ -213,7 +213,7 @@ const BASE_UI: Record<Locale, LocaleCopy> = {
       about: {
         title: 'О проекте',
         description:
-          'Наша миссия, зачем создан Autism Hub Kazakhstan, материалы для семей и специалистов, принципы работы и возможности сотрудничества.',
+          'Миссия Autism Hub Kazakhstan, научно обоснованная информация об аутизме, ресурсы для семей и специалистов в Казахстане, редакционная работа и сотрудничество.',
         topics: [
           { id: 'mission', title: 'Миссия и структура брендов', description: 'Central Asia Autism Hub, Autism Hub Kazakhstan и Autism School Kazakhstan.' },
           { id: 'editorial', title: 'Редакционная политика', description: 'Как один автор фиксирует источники, проверку, обновления, исправления и личную ответственность.' },
@@ -336,7 +336,7 @@ const BASE_UI: Record<Locale, LocaleCopy> = {
       },
       about: {
         title: 'Жоба туралы',
-        description: 'Autism Hub Kazakhstan миссиясы, отбасылар мен мамандарға арналған ресурстар, жұмыс қағидаттары және ынтымақтастық мүмкіндіктері.',
+        description: 'Autism Hub Kazakhstan миссиясы, аутизм туралы ғылыми негізделген ақпарат, Қазақстандағы отбасылар мен мамандарға арналған ресурстар, редакциялық жұмыс және ынтымақтастық.',
         topics: [
           { id: 'mission', title: 'Миссия және бренд құрылымы', description: 'Central Asia Autism Hub, Autism Hub Kazakhstan және Autism School Kazakhstan.' },
           { id: 'editorial', title: 'Редакциялық саясат', description: 'Бір автор дереккөздерді, тексеруді, жаңартуларды, түзетулерді және жеке жауапкершілікті қалай тіркейді.' },
@@ -455,7 +455,7 @@ const BASE_UI: Record<Locale, LocaleCopy> = {
       },
       about: {
         title: 'About',
-        description: 'Discover the mission of Autism Hub Kazakhstan, its resources for families and professionals, guiding principles and ways to collaborate.',
+        description: 'Autism Hub Kazakhstan: evidence-informed autism information, resources for families and professionals in Kazakhstan, editorial practices and collaboration.',
         topics: [
           { id: 'mission', title: 'Mission and brand structure', description: 'Central Asia Autism Hub, Autism Hub Kazakhstan, and Autism School Kazakhstan.' },
           { id: 'editorial', title: 'Editorial policy', description: 'How one author records sources, checks, updates, corrections, and personal responsibility.' },

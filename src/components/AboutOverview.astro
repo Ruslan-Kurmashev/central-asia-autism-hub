@@ -1,139 +1,197 @@
 ---
-import { localePath, sectionPath } from '../lib/urls';
-import type { Locale } from '../site.config';
+import { getCollection } from 'astro:content';
+import { localePath, sectionPath, kazakhstanDocumentsPath } from '../lib/urls';
+import { kazakhstanDocumentGroups } from '../data/kazakhstan-professional-documents';
+import { publishedGuidelineKeys } from '../data/international-professional-guidelines';
+import { SUPPORTED_LOCALES, type Locale } from '../site.config';
 import '../styles/about-overview.css';
 
+interface Item { title: string; description: string }
 interface AboutCopy {
   breadcrumb: string; eyebrow: string; tagline: string; intro: string; missionTitle: string; mission: string;
-  parentsLink: string; professionalsLink: string;
+  parentsLink: string; professionalsLink: string; collaborateLink: string;
+  statsTitle: string; statsNote: string; statsRu: string; statsKz: string; statsInternational: string; statsAreas: string; statsLanguages: string;
   whyTitle: string; whyIntro: string; whyDetail: string; whyConclusion: string; whoNote: string;
   sourceLabel: string; whoLabel: string; unicefLabel: string;
-  offerTitle: string; offerLead: string;
-  offers: { title: string; description: string; section: string }[];
-  difference: string; principlesTitle: string;
-  principles: { title: string; description: string }[];
-  visionTitle: string; visionLead: string; visionDetail: string;
-  togetherTitle: string; togetherLead: string; togetherDetail: string;
+  offerTitle: string; offerLead: string; offers: (Item & { section: string })[];
+  differenceTitle: string; difference: string; principlesTitle: string; principles: Item[];
+  editorialTitle: string; editorialLead: string; editorialSteps: Item[]; editorialLimit: string; correctionLabel: string;
+  visionTitle: string; visionLead: string; visionDetail: string; brands: Item[];
+  togetherTitle: string; togetherLead: string; togetherDetail: string; collaborations: Item[];
   teamLabel: string; expertsLabel: string; contactLabel: string;
-  policiesTitle: string; editorial: string; privacy: string; accessibility: string; medical: string;
-  boundary: string;
+  policiesTitle: string; editorial: string; privacy: string; accessibility: string; medical: string; boundary: string;
 }
 
 const { locale } = Astro.props as { locale: Locale };
 const translations: Record<Locale, AboutCopy> = {
   ru: {
     breadcrumb: 'Главная', eyebrow: 'О проекте',
-    tagline: 'Достоверная информация об аутизме. Понятные шаги для семей в Казахстане.',
-    intro: 'Autism Hub Kazakhstan - независимая информационно-образовательная платформа для родителей, семей и специалистов. Мы объединяем научные знания, практические материалы, профессиональные рекомендации и информацию о доступной поддержке в Казахстане.',
+    tagline: 'От научных знаний к практической поддержке',
+    intro: 'Autism Hub Kazakhstan - независимая информационно-образовательная платформа для аутичных людей, семей и специалистов. Мы объединяем научные знания об аутизме, практические материалы, профессиональные рекомендации и информацию о системе поддержки в Казахстане.',
     missionTitle: 'Наша миссия',
-    mission: 'Помогать семьям ориентироваться в вопросах аутизма, находить надёжную информацию и понимать доступные пути получения поддержки. Мы стремимся сделать качественные знания понятнее и доступнее независимо от места проживания и языка.',
-    parentsLink: 'Материалы для родителей', professionalsLink: 'Специалистам',
-    whyTitle: 'Почему это важно',
-    whyIntro: 'Когда у родителей возникают вопросы о развитии ребёнка или аутизме, бывает непросто понять, с чего начать. Медицинская, образовательная и социальная информация находится в разных источниках, а научные публикации не всегда легко понять.',
-    whyDetail: 'Всемирная организация здравоохранения подчёркивает необходимость доступности, инклюзии и поддержки аутичных людей и их семей. В Казахстане UNICEF также изучал системные барьеры доступа к вспомогательным технологиям в инклюзивном образовании.',
-    whyConclusion: 'Мы хотим помочь сократить расстояние между достоверными знаниями и людьми, которым они необходимы. Платформа не заменяет существующие службы: она помогает находить сведения, понимать возможности и обдумывать дальнейшие шаги.',
-    whoNote: 'Исследование UNICEF посвящено вспомогательным технологиям и инклюзивному образованию в целом, а не исключительно аутизму.',
-    sourceLabel: 'Источники', whoLabel: 'ВОЗ: Аутизм, 2025', unicefLabel: 'UNICEF Kazakhstan: исследование инклюзивного образования, 2025',
-    offerTitle: 'Что мы предлагаем', offerLead: 'Пять направлений, объединённых на одной платформе.',
+    mission: 'Повышать доступность научно обоснованных знаний об аутизме и помогать семьям и специалистам ориентироваться в возможностях образования, развития и поддержки.',
+    parentsLink: 'Изучить материалы', professionalsLink: 'Специалистам', collaborateLink: 'Сотрудничество',
+    statsTitle: 'Платформа сегодня', statsNote: 'Это объём опубликованных ресурсов в выбранной языковой версии, а не число пользователей или показатель эффективности помощи. Переводы добавляются постепенно.', statsRu: 'На русском языке:',
+    statsKz: 'Обзоры документов Казахстана', statsInternational: 'Обзоры международных руководств', statsAreas: 'Основных направлений', statsLanguages: 'Языка интерфейса',
+    whyTitle: 'Почему мы создали AutismHub',
+    whyIntro: 'Семьям приходится искать ответы сразу в нескольких областях: здоровье и развитие ребёнка, образование, социальная поддержка и права. Научные публикации и нормативные документы не всегда написаны языком, понятным неспециалисту.',
+    whyDetail: 'ВОЗ подчёркивает важность доступной поддержки аутичных людей и участия самих аутичных людей в её разработке. Исследование UNICEF Kazakhstan за декабрь 2025 года выявляет системные пробелы в сфере вспомогательных технологий для инклюзивного образования.',
+    whyConclusion: 'Наша задача - сделать эти знания доступнее и помочь разобраться в дальнейших шагах. Платформа дополняет существующие службы, но не заменяет их.',
+    whoNote: 'Исследование UNICEF охватывает вспомогательные технологии и инклюзивное образование в целом, а не исключительно аутизм.',
+    sourceLabel: 'Источники', whoLabel: 'ВОЗ: Аутизм, 17 сентября 2025', unicefLabel: 'UNICEF Kazakhstan: оценка потребностей во вспомогательных технологиях, декабрь 2025',
+    offerTitle: 'Что мы предлагаем', offerLead: 'Пять направлений для разных информационных и образовательных потребностей.',
     offers: [
-      { title: 'Родителям', section: 'parents', description: 'Понятные материалы об аутизме, развитии, коммуникации и повседневной поддержке.' },
-      { title: 'Помощь в Казахстане', section: 'help-kazakhstan', description: 'Сведения об оценке и диагностике, образовании, правах и возможных маршрутах получения помощи.' },
-      { title: 'Наука простыми словами', section: 'research', description: 'Разборы исследований с объяснением результатов, неопределённости и ограничений доказательств.' },
-      { title: 'Обучение', section: 'learning', description: 'Курсы и образовательные ресурсы. Здесь же развивается программа Autism School Kazakhstan.' },
-      { title: 'Специалистам', section: 'professionals', description: 'Международные рекомендации, документы Казахстана и профессиональные инструменты.' },
+      { title: 'Родителям', section: 'parents', description: 'Понятные материалы об аутизме, развитии, коммуникации и повседневной поддержке, с практическими примерами и инструментами.' },
+      { title: 'Помощь в Казахстане', section: 'help-kazakhstan', description: 'Информация о маршрутах оценки и диагностики, образовании, правах и социальной поддержке с учётом местной системы.' },
+      { title: 'Наука простыми словами', section: 'research', description: 'Объяснение исследований, их результатов, ограничений и значения для практики. Научные гипотезы отделены от установленных фактов.' },
+      { title: 'Обучение', section: 'learning', description: 'Каталог бесплатных для обучения внешних курсов и образовательные ресурсы. Здесь же развивается программа Autism School Kazakhstan.' },
+      { title: 'Специалистам', section: 'professionals', description: 'Обзоры международных руководств и документов Казахстана, профессиональные материалы, рабочие инструменты и шаблоны.' },
     ],
-    difference: 'Мы соединяем научную информацию, практическую навигацию, местный контекст и многоязычный доступ в одном ресурсе.',
-    principlesTitle: 'Наши принципы',
-    principles: [
-      { title: 'Научная обоснованность', description: 'Приоритет надёжных исследований, профессиональных рекомендаций и официальных документов с учётом ограничений доказательств.' },
-      { title: 'Доступность', description: 'Понятный язык и развитие русской, казахской и английской версий. Материалы переводятся и проверяются постепенно.' },
-      { title: 'Практическая польза', description: 'Информация, которая помогает понять доступные ресурсы и подготовиться к разговору со специалистами.' },
-      { title: 'Прозрачность и ответственность', description: 'Источники, даты и обозначение неопределённости. Независимая проверка указывается только тогда, когда она действительно проводилась.' },
+    differenceTitle: 'Наш подход', difference: 'Мы соединяем научную информацию, повседневную практику и местный контекст. Не переносим зарубежные рекомендации на Казахстан без учёта различий в законодательстве и системе помощи.',
+    principlesTitle: 'Наши ценности', principles: [
+      { title: 'Доказательность', description: 'Опираемся на надёжные исследования, рекомендации и официальные документы, учитывая их ограничения.' },
+      { title: 'Уважение', description: 'Учитываем достоинство, автономию и индивидуальные потребности аутичных людей. Стремимся слышать их мнение и опыт семей.' },
+      { title: 'Доступность', description: 'Развиваем понятные материалы на русском, казахском и английском языках. Отсутствие перевода обозначаем честно.' },
+      { title: 'Ответственность', description: 'Указываем источники, авторство, даты и ограничения. Исправляем обнаруженные неточности.' },
+      { title: 'Образование', description: 'Помогаем понимать научные данные и развивать знания и практические навыки без обещаний клинических результатов.' },
+      { title: 'Сотрудничество', description: 'Открыты к содержательному участию семей, специалистов, исследователей и организаций.' },
     ],
-    visionTitle: 'Наше видение',
-    visionLead: 'От информационной платформы для Казахстана к более широкому региональному сотрудничеству.',
-    visionDetail: 'Autism Hub Kazakhstan развивается как первая национальная версия инициативы Central Asia Autism Hub. В дальнейшем мы хотим создать модель, которую можно адаптировать для других стран Центральной Азии с учётом местных языков, законодательства и систем поддержки. Мы стремимся учитывать опыт родителей, аутичных людей и специалистов, чтобы улучшать содержание и доступность ресурсов.',
-    togetherTitle: 'Развиваем проект вместе',
-    togetherLead: 'Качественная информация становится полезнее, когда над её созданием работают люди с разными знаниями и опытом.',
-    togetherDetail: 'Мы открыты к сотрудничеству с исследователями, специалистами, образовательными и общественными организациями, а также фондами, разделяющими цели доступности достоверных знаний и поддержки семей.',
+    editorialTitle: 'Как мы работаем с информацией', editorialLead: 'Редакционная политика описывает, как готовятся материалы, оцениваются источники и вносятся исправления.',
+    editorialSteps: [
+      { title: 'Источники', description: 'Подбираем профильные руководства, исследования и официальные документы, проверяем применимость к теме.' },
+      { title: 'Подготовка', description: 'Объясняем содержание своими словами, отделяем факты от гипотез и учитываем местный контекст.' },
+      { title: 'Редакционная проверка', description: 'Сверяем существенные утверждения, ссылки, формулировки и ограничения перед публикацией.' },
+      { title: 'Обновление', description: 'Показываем даты, планируем пересмотр и рассматриваем сообщения об ошибках.' },
+    ], editorialLimit: 'Публикация не означает независимой медицинской, научной или юридической экспертизы. Указываем её только для конкретных материалов, если такая проверка действительно проводилась.', correctionLabel: 'Сообщить об ошибке',
+    visionTitle: 'Наше видение', visionLead: 'Устойчивая информационно-образовательная платформа, поддерживающая информированный и инклюзивный подход к аутизму.',
+    visionDetail: 'Сегодня проект сосредоточен на Казахстане. В перспективе мы хотим адаптировать эту модель для других стран Центральной Азии с учётом их языков, законодательства и систем поддержки. Региональное расширение является целью, а не заявлением о действующей сети.',
+    brands: [
+      { title: 'Central Asia Autism Hub', description: 'Долгосрочная региональная инициатива.' },
+      { title: 'Autism Hub Kazakhstan', description: 'Первая страновая реализация, действующая информационная платформа.' },
+      { title: 'Autism School Kazakhstan', description: 'Развиваемая образовательная программа для родителей и семей.' },
+    ],
+    togetherTitle: 'Развиваем проект вместе', togetherLead: 'Приглашаем исследователей, специалистов, образовательные и общественные организации к сотрудничеству.',
+    togetherDetail: 'Каждое предложение обсуждается отдельно. Указанные направления - возможности для будущей совместной работы, а не перечень действующих партнёрств.',
+    collaborations: [
+      { title: 'Научное', description: 'Обзоры исследований, интерпретация данных и научно-образовательные проекты.' },
+      { title: 'Профессиональное', description: 'Предметные консультации, документированная проверка материалов и разработка рабочих ресурсов.' },
+      { title: 'Образовательное', description: 'Курсы, вебинары, материалы для семей и специалистов.' },
+      { title: 'Организационное', description: 'Развитие доступности, переводов, цифровых инструментов и устойчивой инфраструктуры.' },
+    ],
     teamLabel: 'Наша команда', expertsLabel: 'Наши эксперты', contactLabel: 'Контакты для связи',
     policiesTitle: 'Документы и прозрачность', editorial: 'Редакционная политика', privacy: 'Приватность и данные', accessibility: 'Доступность', medical: 'Медицинские ограничения',
     boundary: 'Autism Hub Kazakhstan - независимый информационно-образовательный ресурс, а не государственный портал или медицинская организация. Мы не проводим диагностику, не назначаем лечение и не заменяем консультацию квалифицированного специалиста.',
   },
   kk: {
     breadcrumb: 'Басты бет', eyebrow: 'Жоба туралы',
-    tagline: 'Аутизм туралы сенімді ақпарат. Қазақстандағы отбасылар үшін түсінікті келесі қадамдар.',
-    intro: 'Autism Hub Kazakhstan - ата-аналарға, отбасыларға және мамандарға арналған тәуелсіз ақпараттық-білім беру платформасы. Біз ғылыми білімді, практикалық материалдарды, кәсіби ұсынымдарды және Қазақстандағы қолдау мүмкіндіктері туралы ақпаратты бір жерге жинаймыз.',
-    missionTitle: 'Біздің миссиямыз',
-    mission: 'Отбасыларға аутизм мәселелерін түсінуге, сенімді ақпарат табуға және қолдау алудың қолжетімді жолдарын білуге көмектесу. Біз сапалы білімді тұрғылықты жері мен тіліне қарамастан түсініктірек әрі қолжетімді етуді көздейміз.',
-    parentsLink: 'Ата-аналарға', professionalsLink: 'Мамандарға',
-    whyTitle: 'Бұл неге маңызды',
-    whyIntro: 'Баланың дамуы немесе аутизм туралы сұрақтар туындағанда, неден бастау керегін түсіну оңай емес. Медициналық, білім беру және әлеуметтік ақпарат әртүрлі дереккөздерде орналасқан, ал ғылыми жарияланымдарды түсіну кейде қиын.',
-    whyDetail: 'Дүниежүзілік денсаулық сақтау ұйымы аутист адамдар мен олардың отбасылары үшін қолжетімді орта, инклюзия және қолдаудың маңызын атап көрсетеді. Қазақстанда UNICEF инклюзивті білім беруде көмекші технологияларға қол жеткізудегі жүйелік кедергілерді де зерттеді.',
-    whyConclusion: 'Біз сенімді білім мен оған мұқтаж адамдар арасындағы алшақтықты азайтқымыз келеді. Платформа қолданыстағы қызметтерді алмастырмайды: ол ақпарат табуға, мүмкіндіктерді түсінуге және келесі қадамдарды ойластыруға көмектеседі.',
+    tagline: 'Ғылыми білімнен күнделікті қолдауға',
+    intro: 'Autism Hub Kazakhstan - аутист адамдарға, отбасыларға және мамандарға арналған тәуелсіз ақпараттық-білім беру платформасы. Біз аутизм туралы ғылыми білімді, практикалық материалдарды, кәсіби ұсынымдарды және Қазақстандағы қолдау жүйесі туралы ақпаратты біріктіреміз.',
+    missionTitle: 'Біздің миссиямыз', mission: 'Аутизм туралы ғылыми негізделген білімді қолжетімді ету және отбасылар мен мамандарға білім беру, даму және қолдау мүмкіндіктерін түсінуге көмектесу.',
+    parentsLink: 'Материалдарды қарау', professionalsLink: 'Мамандарға', collaborateLink: 'Ынтымақтастық',
+    statsTitle: 'Платформаның қазіргі жағдайы', statsNote: 'Бұл таңдалған тілде жарияланған ресурстардың саны. Ол пайдаланушылар санын немесе көмектің тиімділігін білдірмейді. Аудармалар кезең-кезеңімен қосылады.', statsRu: 'Орыс тілінде:',
+    statsKz: 'Қазақстан құжаттарына шолулар', statsInternational: 'Халықаралық нұсқаулықтарға шолулар', statsAreas: 'Негізгі бағыт', statsLanguages: 'Интерфейс тілі',
+    whyTitle: 'AutismHub жобасын не үшін құрдық',
+    whyIntro: 'Отбасылар баланың денсаулығы мен дамуы, білім беру, әлеуметтік қолдау және құқықтар туралы ақпаратты әртүрлі жерден іздейді. Ғылыми жарияланымдар мен нормативтік құжаттардың тілі маман емес адамға әрдайым түсінікті бола бермейді.',
+    whyDetail: 'ДДҰ аутист адамдарға қолжетімді қолдау көрсетудің және қолдауды әзірлеуге аутист адамдардың өздерін қатыстырудың маңызын атап өтеді. UNICEF Kazakhstan ұйымының 2025 жылғы желтоқсандағы зерттеуі инклюзивті білім берудегі көмекші технологиялар саласындағы жүйелік олқылықтарды анықтайды.',
+    whyConclusion: 'Біздің міндетіміз - осы білімді қолжетімді ету және келесі қадамдарды түсінуге көмектесу. Платформа қолданыстағы қызметтерді толықтырады, бірақ оларды алмастырмайды.',
     whoNote: 'UNICEF зерттеуі тек аутизмге емес, жалпы көмекші технологиялар мен инклюзивті білім беруге арналған.',
-    sourceLabel: 'Дереккөздер', whoLabel: 'ДДҰ: Аутизм, 2025', unicefLabel: 'UNICEF Kazakhstan: инклюзивті білім беру зерттеуі, 2025',
-    offerTitle: 'Біз не ұсынамыз', offerLead: 'Бір платформада біріктірілген бес бағыт.',
+    sourceLabel: 'Дереккөздер', whoLabel: 'ДДҰ: Аутизм, 2025 жылғы 17 қыркүйек', unicefLabel: 'UNICEF Kazakhstan: көмекші технологияларға қажеттілікті бағалау, 2025 жылғы желтоқсан',
+    offerTitle: 'Біз не ұсынамыз', offerLead: 'Ақпараттық және білім беру қажеттіліктеріне арналған бес бағыт.',
     offers: [
-      { title: 'Ата-аналарға', section: 'parents', description: 'Аутизм, даму, қарым-қатынас және күнделікті қолдау туралы түсінікті материалдар.' },
-      { title: 'Қазақстандағы көмек', section: 'help-kazakhstan', description: 'Бағалау мен диагностика, білім беру, құқықтар және көмекке жүгінудің ықтимал жолдары туралы мәлімет.' },
-      { title: 'Ғылым қарапайым тілмен', section: 'research', description: 'Зерттеу нәтижелерін, белгісіздік пен ғылыми дәлелдердің шектеулерін түсіндіру.' },
-      { title: 'Оқу', section: 'learning', description: 'Курстар мен білім беру ресурстары. Мұнда Autism School Kazakhstan бағдарламасы да дамып жатыр.' },
-      { title: 'Мамандарға', section: 'professionals', description: 'Халықаралық ұсынымдар, Қазақстан құжаттары және кәсіби жұмыс құралдары.' },
+      { title: 'Ата-аналарға', section: 'parents', description: 'Аутизм, даму, қарым-қатынас және күнделікті қолдау туралы түсінікті материалдар, практикалық мысалдар мен құралдар.' },
+      { title: 'Қазақстандағы көмек', section: 'help-kazakhstan', description: 'Жергілікті жүйені ескере отырып, бағалау, диагностика, білім беру, құқықтар және әлеуметтік қолдау жолдары туралы ақпарат.' },
+      { title: 'Ғылым қарапайым тілмен', section: 'research', description: 'Зерттеу нәтижелерін, шектеулерін және практика үшін маңызын түсіндіру. Ғылыми болжамдарды анықталған фактілерден ажыратамыз.' },
+      { title: 'Оқу', section: 'learning', description: 'Оқу мазмұны тегін сыртқы курстар каталогі және білім беру ресурстары. Autism School Kazakhstan бағдарламасы да осы бағытта дамып келеді.' },
+      { title: 'Мамандарға', section: 'professionals', description: 'Халықаралық нұсқаулықтар мен Қазақстан құжаттарына шолулар, кәсіби материалдар, жұмыс құралдары мен үлгілер.' },
     ],
-    difference: 'Біз ғылыми ақпаратты, практикалық бағыт-бағдарды, жергілікті жағдайды және бірнеше тілдегі қолжетімділікті бір ресурста біріктіреміз.',
-    principlesTitle: 'Біздің қағидаттарымыз',
-    principles: [
-      { title: 'Ғылыми негізділік', description: 'Сенімді зерттеулерге, кәсіби ұсынымдарға және ресми құжаттарға басымдық береміз, дәлелдердің шектеулерін ескереміз.' },
-      { title: 'Қолжетімділік', description: 'Түсінікті тіл және қазақ, орыс, ағылшын тілдеріндегі нұсқаларды дамыту. Материалдар кезең-кезеңімен аударылып, тексеріледі.' },
-      { title: 'Практикалық пайда', description: 'Қолжетімді ресурстарды түсінуге және мамандармен сөйлесуге дайындалуға көмектесетін ақпарат.' },
-      { title: 'Ашықтық пен жауапкершілік', description: 'Дереккөздерді, күндерді және белгісіздіктерді көрсетеміз. Тәуелсіз сараптама шынымен жүргізілген жағдайда ғана белгіленеді.' },
+    differenceTitle: 'Біздің тәсіліміз', difference: 'Ғылыми ақпаратты, күнделікті практиканы және жергілікті жағдайды байланыстырамыз. Шетелдік ұсынымдарды Қазақстанның заңнамасы мен қолдау жүйесінің ерекшеліктерін ескермей қолданбаймыз.',
+    principlesTitle: 'Біздің құндылықтарымыз', principles: [
+      { title: 'Дәлелділік', description: 'Сенімді зерттеулерге, ұсынымдарға және ресми құжаттарға сүйеніп, олардың шектеулерін ескереміз.' },
+      { title: 'Құрмет', description: 'Аутист адамдардың қадір-қасиетін, дербестігін және жеке қажеттіліктерін құрметтейміз. Олардың пікірін және отбасылардың тәжірибесін ескеруге ұмтыламыз.' },
+      { title: 'Қолжетімділік', description: 'Қазақ, орыс және ағылшын тілдерінде түсінікті материалдар әзірлейміз. Аударма жоқ болса, оны ашық көрсетеміз.' },
+      { title: 'Жауапкершілік', description: 'Дереккөздерді, авторлықты, күндерді және шектеулерді көрсетеміз. Анықталған қателерді түзетеміз.' },
+      { title: 'Білім беру', description: 'Клиникалық нәтижелерге уәде бермей, ғылыми деректерді түсінуге, білім мен практикалық дағдыларды дамытуға көмектесеміз.' },
+      { title: 'Ынтымақтастық', description: 'Отбасылардың, мамандардың, зерттеушілердің және ұйымдардың мазмұнды қатысуына ашықпыз.' },
     ],
-    visionTitle: 'Біздің көзқарасымыз',
-    visionLead: 'Қазақстанға арналған ақпараттық платформадан кеңірек өңірлік ынтымақтастыққа.',
-    visionDetail: 'Autism Hub Kazakhstan - Central Asia Autism Hub бастамасының алғашқы ұлттық нұсқасы. Болашақта жергілікті тілдерді, заңнаманы және қолдау жүйелерін ескере отырып, Орталық Азияның басқа елдеріне бейімдеуге болатын модель жасауды көздейміз. Ресурстарды жақсарту үшін ата-аналардың, аутист адамдардың және мамандардың тәжірибесін ескеруге ұмтыламыз.',
-    togetherTitle: 'Жобаны бірге дамытайық',
-    togetherLead: 'Ақпаратты әртүрлі білімі мен тәжірибесі бар адамдар бірге әзірлегенде, оның пайдасы арта түседі.',
-    togetherDetail: 'Біз зерттеушілермен, мамандармен, білім беру және қоғамдық ұйымдармен, сондай-ақ сенімді білімнің қолжетімділігін және отбасыларды қолдауды маңызды санайтын қорлармен ынтымақтастыққа ашықпыз.',
+    editorialTitle: 'Ақпаратпен қалай жұмыс істейміз', editorialLead: 'Редакциялық саясат материалдарды әзірлеу, дереккөздерді бағалау және түзету тәртібін сипаттайды.',
+    editorialSteps: [
+      { title: 'Дереккөздер', description: 'Бейінді нұсқаулықтарды, зерттеулерді және ресми құжаттарды таңдап, тақырыпқа сәйкестігін тексереміз.' },
+      { title: 'Дайындау', description: 'Мазмұнды өз сөзімізбен түсіндіріп, фактілерді болжамдардан ажыратамыз және жергілікті жағдайды ескереміз.' },
+      { title: 'Редакциялық тексеру', description: 'Жариялар алдында маңызды тұжырымдарды, сілтемелерді, мәтінді және шектеулерді салыстырып тексереміз.' },
+      { title: 'Жаңарту', description: 'Күндерді көрсетіп, қайта қарауды жоспарлаймыз және қате туралы хабарламаларды қараймыз.' },
+    ], editorialLimit: 'Жарияланым тәуелсіз медициналық, ғылыми немесе құқықтық сараптамадан өтті дегенді білдірмейді. Мұндай тексеру нақты материал бойынша шынымен жүргізілгенде ғана көрсетіледі.', correctionLabel: 'Қате туралы хабарлау',
+    visionTitle: 'Біздің көзқарасымыз', visionLead: 'Аутизмге қатысты ақпаратқа негізделген инклюзивті тәсілді қолдайтын тұрақты ақпараттық-білім беру платформасы.',
+    visionDetail: 'Қазір жоба Қазақстанға бағытталған. Болашақта осы үлгіні Орталық Азияның басқа елдеріне олардың тілін, заңнамасын және қолдау жүйелерін ескере отырып бейімдеуді көздейміз. Өңірлік кеңею - мақсат, қазір жұмыс істеп тұрған желі туралы мәлімдеме емес.',
+    brands: [
+      { title: 'Central Asia Autism Hub', description: 'Ұзақ мерзімді өңірлік бастама.' },
+      { title: 'Autism Hub Kazakhstan', description: 'Бастаманың Қазақстандағы алғашқы іске асырылуы, жұмыс істеп тұрған ақпараттық платформа.' },
+      { title: 'Autism School Kazakhstan', description: 'Ата-аналар мен отбасыларға арналған әзірленіп жатқан білім беру бағдарламасы.' },
+    ],
+    togetherTitle: 'Жобаны бірге дамытайық', togetherLead: 'Зерттеушілерді, мамандарды, білім беру және қоғамдық ұйымдарды ынтымақтастыққа шақырамыз.',
+    togetherDetail: 'Әр ұсыныс жеке талқыланады. Төмендегі бағыттар - болашақ бірлескен жұмыс мүмкіндіктері, қазіргі серіктестер тізімі емес.',
+    collaborations: [
+      { title: 'Ғылыми', description: 'Зерттеулерге шолу, деректерді түсіндіру және ғылыми-білім беру жобалары.' },
+      { title: 'Кәсіби', description: 'Бейінді консультациялар, материалдарды құжатталған тексеру және жұмыс ресурстарын әзірлеу.' },
+      { title: 'Білім беру', description: 'Курстар, вебинарлар, отбасылар мен мамандарға арналған материалдар.' },
+      { title: 'Ұйымдастырушылық', description: 'Қолжетімділікті, аудармаларды, цифрлық құралдарды және тұрақты инфрақұрылымды дамыту.' },
+    ],
     teamLabel: 'Біздің команда', expertsLabel: 'Біздің сарапшылар', contactLabel: 'Байланыс',
     policiesTitle: 'Құжаттар және ашықтық', editorial: 'Редакциялық саясат', privacy: 'Құпиялық және деректер', accessibility: 'Қолжетімділік', medical: 'Медициналық шектеулер',
     boundary: 'Autism Hub Kazakhstan - мемлекеттік портал немесе медициналық ұйым емес, тәуелсіз ақпараттық-білім беру ресурсы. Біз диагноз қоймаймыз, ем тағайындамаймыз және білікті маман кеңесін алмастырмаймыз.',
   },
   en: {
     breadcrumb: 'Home', eyebrow: 'About the project',
-    tagline: 'Reliable autism information. Clear next steps for families in Kazakhstan.',
-    intro: 'Autism Hub Kazakhstan is an independent information and education platform for parents, families and professionals. We bring together scientific knowledge, practical resources, professional guidance and information about support options in Kazakhstan.',
-    missionTitle: 'Our mission',
-    mission: 'To help families navigate questions about autism, find trustworthy information and understand available pathways to support. We aim to make reliable knowledge clearer and more accessible, regardless of where families live or which language they use.',
-    parentsLink: 'For parents', professionalsLink: 'For professionals',
-    whyTitle: 'Why this matters',
-    whyIntro: 'When parents have questions about a child’s development or autism, knowing where to start can be difficult. Medical, educational and social information is spread across different sources, and research findings are not always easy to interpret.',
-    whyDetail: 'The World Health Organization highlights the importance of accessibility, inclusion and support for autistic people and their families. In Kazakhstan, UNICEF has also examined systemic barriers to access to assistive technology in inclusive education.',
-    whyConclusion: 'We want to narrow the gap between reliable knowledge and those who need it. The platform does not replace existing services: it helps people locate information, understand options and consider possible next steps.',
+    tagline: 'From scientific knowledge to practical support',
+    intro: 'Autism Hub Kazakhstan is an independent information and education platform for autistic people, families and professionals. We bring together autism research, practical resources, professional guidance and information about support systems in Kazakhstan.',
+    missionTitle: 'Our mission', mission: 'To improve access to scientifically grounded knowledge about autism and help families and professionals understand opportunities for education, development and support.',
+    parentsLink: 'Explore resources', professionalsLink: 'For professionals', collaborateLink: 'Collaborate with us',
+    statsTitle: 'The platform today', statsNote: 'These figures count published resources in the selected language, not users or outcomes. Translations are added progressively.', statsRu: 'In Russian:',
+    statsKz: 'Kazakhstan document reviews', statsInternational: 'International guideline reviews', statsAreas: 'Main areas', statsLanguages: 'Interface languages',
+    whyTitle: 'Why we created AutismHub',
+    whyIntro: 'Families often need information across several areas: health and child development, education, social support and rights. Research publications and legal documents are not always easy for non-specialists to understand.',
+    whyDetail: 'WHO emphasises accessible support and the participation of autistic people in its design. UNICEF Kazakhstan’s December 2025 study identifies systemic gaps in assistive technology for inclusive education.',
+    whyConclusion: 'Our aim is to make this knowledge easier to access and help people understand possible next steps. The platform complements existing services rather than replacing them.',
     whoNote: 'The UNICEF report addresses assistive technology and inclusive education broadly, not autism alone.',
-    sourceLabel: 'Sources', whoLabel: 'WHO: Autism, 2025', unicefLabel: 'UNICEF Kazakhstan: inclusive education assessment, 2025',
-    offerTitle: 'What we offer', offerLead: 'Five connected areas in one platform.',
+    sourceLabel: 'Sources', whoLabel: 'WHO: Autism, 17 September 2025', unicefLabel: 'UNICEF Kazakhstan: assistive technology needs assessment, December 2025',
+    offerTitle: 'What we offer', offerLead: 'Five connected areas for different information and learning needs.',
     offers: [
-      { title: 'For parents', section: 'parents', description: 'Clear resources on autism, development, communication and everyday support.' },
-      { title: 'Help in Kazakhstan', section: 'help-kazakhstan', description: 'Information on assessment and diagnosis, education, rights and possible support pathways.' },
-      { title: 'Research explained', section: 'research', description: 'Research summaries that explain findings, uncertainty and the limits of the evidence.' },
-      { title: 'Learning', section: 'learning', description: 'Courses and educational resources, including the developing Autism School Kazakhstan programme.' },
-      { title: 'For professionals', section: 'professionals', description: 'International guidance, Kazakhstan documents and professional reference tools.' },
+      { title: 'For parents', section: 'parents', description: 'Accessible information on autism, development, communication and daily support, with practical examples and tools.' },
+      { title: 'Help in Kazakhstan', section: 'help-kazakhstan', description: 'Information on assessment, diagnosis, education, rights and social support in the local system.' },
+      { title: 'Research explained', section: 'research', description: 'Explanations of research findings, limitations and practical relevance. Scientific hypotheses are distinguished from established facts.' },
+      { title: 'Learning', section: 'learning', description: 'A catalogue of free-to-learn external courses and educational resources, including the developing Autism School Kazakhstan programme.' },
+      { title: 'For professionals', section: 'professionals', description: 'Reviews of international guidelines and Kazakhstan documents, professional resources, tools and templates.' },
     ],
-    difference: 'We combine scientific information, practical navigation, Kazakhstan-specific context and multilingual access in one resource.',
-    principlesTitle: 'Our principles',
-    principles: [
-      { title: 'Evidence-informed', description: 'We prioritise reliable research, professional guidelines and official documents while acknowledging evidence limitations.' },
-      { title: 'Accessible', description: 'Plain language and Russian, Kazakh and English versions. Materials are translated and checked progressively.' },
-      { title: 'Useful in practice', description: 'Information that helps visitors understand available resources and prepare for conversations with professionals.' },
-      { title: 'Transparent and accountable', description: 'Sources, dates and uncertainty are visible. Independent review is only claimed when it has actually taken place.' },
+    differenceTitle: 'Our approach', difference: 'We connect research, everyday practice and local context. International recommendations are not assumed to apply in Kazakhstan without considering differences in law and support systems.',
+    principlesTitle: 'Our values', principles: [
+      { title: 'Evidence', description: 'We draw on reliable research, guidelines and official documents while recognising their limitations.' },
+      { title: 'Respect', description: 'We respect autistic people’s dignity, autonomy and individual needs, and aim to listen to their perspectives and families’ experiences.' },
+      { title: 'Accessibility', description: 'We develop clear resources in Kazakh, Russian and English and disclose when translations are unavailable.' },
+      { title: 'Accountability', description: 'We identify sources, authorship, dates and limitations, and correct identified inaccuracies.' },
+      { title: 'Education', description: 'We help people understand research and develop knowledge and practical skills without promising clinical outcomes.' },
+      { title: 'Collaboration', description: 'We welcome meaningful contributions from families, professionals, researchers and organisations.' },
     ],
-    visionTitle: 'Our vision',
-    visionLead: 'From a Kazakhstan-focused information platform towards broader regional collaboration.',
-    visionDetail: 'Autism Hub Kazakhstan is being developed as the first country implementation of the Central Asia Autism Hub initiative. In the longer term, we hope to create a model adaptable to other Central Asian countries, reflecting their languages, laws and support systems. We aim to learn from parents, autistic people and professionals to improve the relevance and accessibility of resources.',
-    togetherTitle: 'Build with us',
-    togetherLead: 'Information becomes more useful when people with different knowledge and experiences help shape it.',
-    togetherDetail: 'We welcome collaboration with researchers, professionals, educational and community organisations, and funders who share the goal of improving access to reliable knowledge and support for families.',
+    editorialTitle: 'How we work with information', editorialLead: 'Our editorial policy describes how materials are prepared, sources are assessed and corrections are handled.',
+    editorialSteps: [
+      { title: 'Sources', description: 'Select relevant guidelines, research and official documents and assess their applicability.' },
+      { title: 'Preparation', description: 'Explain material in our own words, distinguish facts from hypotheses and consider local context.' },
+      { title: 'Editorial checks', description: 'Check substantive claims, links, wording and limitations before publication.' },
+      { title: 'Updates', description: 'Display dates, schedule reassessment and consider reports of errors.' },
+    ], editorialLimit: 'Publication does not imply independent medical, scientific or legal review. We identify independent review only for specific materials where it has actually taken place.', correctionLabel: 'Report an error',
+    visionTitle: 'Our vision', visionLead: 'A sustainable information and education platform supporting an informed, inclusive approach to autism.',
+    visionDetail: 'Our current focus is Kazakhstan. In the future, we aim to adapt this model to other Central Asian countries, considering their languages, laws and support systems. Regional expansion is an ambition, not a claim that a regional network is already operating.',
+    brands: [
+      { title: 'Central Asia Autism Hub', description: 'The long-term regional initiative.' },
+      { title: 'Autism Hub Kazakhstan', description: 'The first country implementation and operating information platform.' },
+      { title: 'Autism School Kazakhstan', description: 'The developing parent and family education programme.' },
+    ],
+    togetherTitle: 'Build with us', togetherLead: 'We invite researchers, professionals, educational and community organisations to collaborate.',
+    togetherDetail: 'Each proposal is discussed separately. These are possible areas of future collaboration, not a list of existing partnerships.',
+    collaborations: [
+      { title: 'Research', description: 'Research reviews, data interpretation and scientific education projects.' },
+      { title: 'Professional', description: 'Subject-specific consultation, documented review and development of practical resources.' },
+      { title: 'Education', description: 'Courses, webinars and resources for families and professionals.' },
+      { title: 'Organisational', description: 'Accessibility, translations, digital tools and sustainable infrastructure.' },
+    ],
     teamLabel: 'Our team', expertsLabel: 'Our experts', contactLabel: 'Contact us',
     policiesTitle: 'Policies and transparency', editorial: 'Editorial policy', privacy: 'Privacy and data', accessibility: 'Accessibility', medical: 'Medical boundaries',
     boundary: 'Autism Hub Kazakhstan is an independent information and education resource, not a government portal or healthcare provider. It does not diagnose autism, prescribe treatment or replace consultation with a qualified professional.',
@@ -143,14 +201,21 @@ const c = translations[locale];
 const who = locale === 'ru' ? 'https://www.who.int/ru/news-room/fact-sheets/detail/autism-spectrum-disorders' : 'https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders';
 const unicef = locale === 'ru' ? 'https://www.unicef.org/kazakhstan/Отчеты/оценка-потребностей-ребенка-в-ассистивных-технологиях-и-экосистемы-в-казахстане' : 'https://www.unicef.org/kazakhstan/en/reports/assistive-technologies-childs-needs-assessment-and-ecosystem-kazakhstan';
 const policies = localePath(locale, 'about/policies');
+const published = await getCollection('pages', ({ data }) => data.section === 'professionals' && !data.draft && data.translationStatus !== 'pending' && Boolean(data.publishedAt) && Boolean(data.updatedAt));
+const kzKeys = new Set(kazakhstanDocumentGroups.flatMap(group => group.documents.map(document => document.translationKey)));
+const countReviews = (lang: Locale, keys: Set<string>) => new Set(published.filter(({ data }) => data.language === lang && keys.has(data.translationKey)).map(({ data }) => data.translationKey)).size;
+const stats = [
+  { id: 'kz', value: countReviews(locale, kzKeys), ru: countReviews('ru', kzKeys), label: c.statsKz, href: kazakhstanDocumentsPath(locale) },
+  { id: 'international', value: countReviews(locale, publishedGuidelineKeys), ru: countReviews('ru', publishedGuidelineKeys), label: c.statsInternational, href: sectionPath(locale, 'professionals') + '#professional-guidelines' },
+  { id: 'areas', value: c.offers.length, label: c.statsAreas },
+  { id: 'languages', value: SUPPORTED_LOCALES.length, label: c.statsLanguages },
+];
 ---
 <article class="about-overview">
   <header class="about-overview__hero">
     <div class="container">
       <nav class="about-overview__breadcrumb" aria-label={c.eyebrow}>
-        <a href={localePath(locale)}>{c.breadcrumb}</a>
-        <span aria-hidden="true"> / </span>
-        <span aria-current="page">{c.eyebrow}</span>
+        <a href={localePath(locale)}>{c.breadcrumb}</a><span aria-hidden="true"> / </span><span aria-current="page">{c.eyebrow}</span>
       </nav>
       <div class="about-overview__hero-grid">
         <div>
@@ -159,93 +224,97 @@ const policies = localePath(locale, 'about/policies');
           <p class="about-overview__tagline">{c.tagline}</p>
           <p class="about-overview__intro">{c.intro}</p>
           <div class="about-overview__actions">
-            <a class="about-overview__button about-overview__button--primary" href={sectionPath(locale, 'parents')}>{c.parentsLink} <span aria-hidden="true">↗</span></a>
-            <a class="about-overview__button about-overview__button--outline" href={sectionPath(locale, 'professionals')}>{c.professionalsLink} <span aria-hidden="true">↗</span></a>
+            <a class="about-overview__button about-overview__button--primary" href={sectionPath(locale, 'parents')}>{c.parentsLink} <span aria-hidden="true">→</span></a>
+            <a class="about-overview__button about-overview__button--outline" href={localePath(locale, 'about/contact')}>{c.collaborateLink} <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <aside class="about-overview__mission" aria-label={c.missionTitle}>
-          <div class="about-overview__mission-mark" aria-hidden="true"><span></span><span></span><span></span></div>
-          <h2>{c.missionTitle}</h2>
-          <p>{c.mission}</p>
+          <h2>{c.missionTitle}</h2><p>{c.mission}</p>
+          <a class="about-overview__text-link" href={sectionPath(locale, 'professionals')}>{c.professionalsLink} <span aria-hidden="true">→</span></a>
         </aside>
       </div>
+      <section class="about-overview__metrics" aria-labelledby="about-metrics">
+        <h2 id="about-metrics">{c.statsTitle}</h2>
+        <dl class="about-overview__metrics-grid">
+          {stats.map(stat => (
+            <div class="about-overview__metric" data-about-metric={stat.id}>
+              <dt>{stat.href ? <a href={stat.href}>{stat.label}</a> : stat.label}</dt>
+              <dd class="about-overview__metric-value">{stat.value}</dd>
+              {locale !== 'ru' && stat.ru !== undefined && stat.ru > stat.value && <dd class="about-overview__metric-note">{c.statsRu} {stat.ru}</dd>}
+            </div>
+          ))}
+        </dl>
+        <p class="about-overview__metric-caption">{c.statsNote}</p>
+      </section>
     </div>
   </header>
-
   <section class="about-overview__section about-overview__section--why" aria-labelledby="about-why">
     <div class="container about-overview__split">
-      <div class="about-overview__section-label">
-        <p class="about-overview__eyebrow">01</p>
-        <h2 id="about-why">{c.whyTitle}</h2>
-      </div>
+      <div class="about-overview__section-label"><h2 id="about-why">{c.whyTitle}</h2></div>
       <div class="about-overview__prose">
-        <p>{c.whyIntro}</p>
-        <p>{c.whyDetail}</p>
-        <p class="about-overview__emphasis">{c.whyConclusion}</p>
+        <p>{c.whyIntro}</p><p>{c.whyDetail}</p><p class="about-overview__emphasis">{c.whyConclusion}</p>
         <div class="about-overview__sources">
           <strong>{c.sourceLabel}</strong>
           <a href={who} rel="external">{c.whoLabel} <span aria-hidden="true">↗</span></a>
-          <a href={unicef} rel="external">{c.unicefLabel} <span aria-hidden="true">↗</span></a>
-          <p>{c.whoNote}</p>
+          <a href={unicef} rel="external">{c.unicefLabel} <span aria-hidden="true">↗</span></a><p>{c.whoNote}</p>
         </div>
       </div>
     </div>
   </section>
-
   <section class="about-overview__section about-overview__section--offers" aria-labelledby="about-offers">
     <div class="container">
-      <p class="about-overview__eyebrow">02</p>
-      <h2 id="about-offers">{c.offerTitle}</h2>
-      <p class="about-overview__section-lead">{c.offerLead}</p>
+      <h2 id="about-offers">{c.offerTitle}</h2><p class="about-overview__section-lead">{c.offerLead}</p>
       <div class="about-overview__offer-grid">
         {c.offers.map((offer, index) => (
           <a class="about-overview__offer" href={localePath(locale, offer.section)}>
             <span class="about-overview__offer-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-            <h3>{offer.title}</h3>
-            <p>{offer.description}</p>
-            <span class="about-overview__arrow" aria-hidden="true">↗</span>
+            <h3>{offer.title}</h3><p>{offer.description}</p><span class="about-overview__arrow" aria-hidden="true">↗</span>
           </a>
         ))}
       </div>
-      <p class="about-overview__statement">{c.difference}</p>
+      <div class="about-overview__statement"><h3>{c.differenceTitle}</h3><p>{c.difference}</p></div>
     </div>
   </section>
-
   <section class="about-overview__section about-overview__section--principles" aria-labelledby="about-principles">
     <div class="container">
-      <p class="about-overview__eyebrow">03</p>
       <h2 id="about-principles">{c.principlesTitle}</h2>
       <div class="about-overview__principles-grid">
-        {c.principles.map((principle, index) => (
-          <div class="about-overview__principle">
-            <span class="about-overview__principle-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-            <h3>{principle.title}</h3>
-            <p>{principle.description}</p>
-          </div>
-        ))}
+        {c.principles.map(principle => <div class="about-overview__principle"><h3>{principle.title}</h3><p>{principle.description}</p></div>)}
       </div>
     </div>
   </section>
-
+  <section class="about-overview__section about-overview__section--editorial" aria-labelledby="about-editorial-process">
+    <div class="container">
+      <h2 id="about-editorial-process">{c.editorialTitle}</h2><p class="about-overview__section-lead">{c.editorialLead}</p>
+      <ol class="about-overview__process-grid">
+        {c.editorialSteps.map((step, index) => <li><span class="about-overview__principle-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><h3>{step.title}</h3><p>{step.description}</p></li>)}
+      </ol>
+      <p class="about-overview__editorial-limit">{c.editorialLimit}</p>
+      <div class="about-overview__actions">
+        <a class="about-overview__button about-overview__button--outline" href={policies + '#editorial'}>{c.editorial} <span aria-hidden="true">→</span></a>
+        <a class="about-overview__text-link" href={localePath(locale, 'about/contact')}>{c.correctionLabel} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
   <section class="about-overview__section about-overview__section--vision" aria-labelledby="about-vision">
     <div class="container about-overview__split">
-      <div class="about-overview__section-label">
-        <p class="about-overview__eyebrow">04</p>
-        <h2 id="about-vision">{c.visionTitle}</h2>
-      </div>
+      <div class="about-overview__section-label"><h2 id="about-vision">{c.visionTitle}</h2></div>
       <div class="about-overview__prose">
-        <p class="about-overview__vision-lead">{c.visionLead}</p>
-        <p>{c.visionDetail}</p>
+        <p class="about-overview__vision-lead">{c.visionLead}</p><p>{c.visionDetail}</p>
+        <dl class="about-overview__brand-list">
+          {c.brands.map(brand => <div><dt>{brand.title}</dt><dd>{brand.description}</dd></div>)}
+        </dl>
       </div>
     </div>
   </section>
-
   <section class="about-overview__section about-overview__section--join" aria-labelledby="about-join">
     <div class="container">
-      <p class="about-overview__eyebrow">05</p>
-      <h2 id="about-join">{c.togetherTitle}</h2>
-      <p class="about-overview__section-lead">{c.togetherLead}</p>
+      <h2 id="about-join">{c.togetherTitle}</h2><p class="about-overview__section-lead">{c.togetherLead}</p>
+      <div class="about-overview__principles-grid">
+        {c.collaborations.map(item => <div class="about-overview__principle"><h3>{item.title}</h3><p>{item.description}</p></div>)}
+      </div>
       <p class="about-overview__join-detail">{c.togetherDetail}</p>
+      <div class="about-overview__actions"><a class="about-overview__button about-overview__button--primary" href={localePath(locale, 'about/contact')}>{c.collaborateLink} <span aria-hidden="true">→</span></a></div>
       <div class="about-overview__join-links">
         <a href={localePath(locale, 'about/team')}>{c.teamLabel} <span aria-hidden="true">↗</span></a>
         <a href={localePath(locale, 'about/experts')}>{c.expertsLabel} <span aria-hidden="true">↗</span></a>
@@ -253,7 +322,6 @@ const policies = localePath(locale, 'about/policies');
       </div>
     </div>
   </section>
-
   <aside class="about-overview__trust">
     <div class="container">
       <nav aria-label={c.policiesTitle}>
