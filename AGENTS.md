@@ -52,6 +52,7 @@ Read only the documents relevant to the task, but read each selected document co
 - Do not change routes, schemas, translation keys, slugs, publication filtering, or evaluation logic incidentally.
 
 - Professional document reviews use plain national flags under `docs/decisions/2026-11-25-professional-document-flags.md`. Shared flags are allowed only for matching document jurisdictions. No flag artwork changes or decorative additions.
+- The seven country folders in Professional Guidelines use the same local plain SVG flags instead of number badges. Keep the introductory article numbered 1 and preserve all other numbering, counts, links and disclosure behavior. See `docs/decisions/2026-12-02-professional-directory-country-flags.md`.
 
 ## Mandatory typography and publication law (all changes)
 

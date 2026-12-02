@@ -368,6 +368,14 @@ try {
         const numberedRows = [...document.querySelectorAll('#professional-guidelines .professional-directory__list > li.professional-directory__item')];
         const order = numberedRows.map(row => row.contains(disclosure) ? 'kz' : row.querySelector('a[href]')?.getAttribute('href')?.split('/').filter(Boolean).pop() || 'intro');
         const counters = numberedRows.map(row => getComputedStyle(row).counterIncrement);
+        const markers = numberedRows.map(row => getComputedStyle(row, '::before').content);
+        const flags = numberedRows.map(row => {
+          const img = row.querySelector(':scope > img.professional-directory__country-flag');
+          if (!img) return null;
+          const box = img.getBoundingClientRect();
+          const style = getComputedStyle(img);
+          return { src: img.getAttribute('src'), loaded: img.complete && img.naturalWidth > 0, visible: box.width > 0 && box.height > 0, fit: style.objectFit, alt: img.getAttribute('alt') };
+        });
         summary?.click();
         const links = [...(disclosure?.querySelectorAll('a.professional-directory__kz-category-link[href]') || [])];
         const opened = Boolean(disclosure?.open);
@@ -378,7 +386,7 @@ try {
         summary?.click();
         summary?.focus();
         return {
-          initiallyClosed, opened, closedAgain, visible, overflow, order, counters,
+          initiallyClosed, opened, closedAgain, visible, overflow, order, counters, markers, flags,
           unchanged: before === location.href,
           links: links.map(link => link.getAttribute('href')),
           focused: document.activeElement === summary,
@@ -392,9 +400,12 @@ try {
         marker + ': five visible canonical category links missing or out of order');
       verify(state.overflow <= 3, marker + ': horizontal overflow');
       verify(state.order.length === 8 && state.order[0] !== 'kz' && JSON.stringify(state.order.slice(1)) === JSON.stringify(['kz', 'uk', 'us', 'au', 'ca', 'fr', 'nz']),
-        marker + ': incorrect numbered sequence (intro, Kazakhstan, six international countries)');
+        marker + ': incorrect folder sequence (intro, Kazakhstan, six international countries)');
       verify(state.counters.every(counter => counter === 'professional-item 1'),
-        marker + ': automatic sequential numbering missing');
+        marker + ': introductory numbering or list structure changed');
+      const flagCodes = ['kz', 'gb', 'us', 'au', 'ca', 'fr', 'nz'];
+      verify(state.markers[0] !== 'none' && state.markers[0] !== 'normal' && state.markers.slice(1).every(content => content === 'none'), marker + ': country numeric badges must be replaced, introduction must retain its number');
+      verify(state.flags[0] === null && state.flags.slice(1).length === flagCodes.length && state.flags.slice(1).every((flag, index) => flag && flag.src === base + '/images/editorial/guideline-flag-' + flagCodes[index] + '.svg' && flag.loaded && flag.visible && flag.fit === 'contain' && flag.alt === ''), marker + ': country flag missing, broken, distorted or out of order');
       verify(state.focused, marker + ': summary cannot receive keyboard focus');
       if (state.focused) {
         // Chromium dispatches native summary activation through the character event.

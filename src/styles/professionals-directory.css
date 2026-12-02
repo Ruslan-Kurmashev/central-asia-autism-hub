@@ -342,7 +342,17 @@
 .professional-directory__item--disclosure {
   align-items: flex-start;
 }
-.professional-directory__item--disclosure::before {
+.professional-directory__item--folder::before {
+  content: none;
+}
+.professional-directory__country-flag {
+  display: block;
+  flex: none;
+  width: 2.6rem;
+  height: 2.6rem;
+  object-fit: contain;
+}
+.professional-directory__item--disclosure > .professional-directory__country-flag {
   margin-top: 0.2rem;
 }
 .professional-directory__kz-disclosure {

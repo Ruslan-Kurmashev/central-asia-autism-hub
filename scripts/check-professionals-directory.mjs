@@ -258,7 +258,14 @@ for (const [locale, copy] of Object.entries(expected)) {
       : 'Multidisciplinary coordination and family referral pathways';
   assert.ok(guidelinesPanel && toolsPanel, locale + ': resource panels missing');
   assert.ok(!guidelinesPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must not appear under standards');
-  assert.ok(!guidelinesPanel.includes('guideline-flag-gb.svg'), locale + ': unrelated article assets should not appear in directory');
+  const countryFlags = [...guidelinesPanel.matchAll(/<img\b[^>]*class="professional-directory__country-flag"[^>]*>/g)].map(match => match[0]);
+  const flagCodes = ['kz', 'gb', 'us', 'au', 'ca', 'fr', 'nz'];
+  assert.equal(countryFlags.length, flagCodes.length, locale + ': expected seven country flags');
+  flagCodes.forEach((code, index) => {
+    assert.ok(countryFlags[index].includes('src="/central-asia-autism-hub/images/editorial/guideline-flag-' + code + '.svg"'), locale + ': wrong country flag or order: ' + code);
+    assert.ok(countryFlags[index].includes('alt=""'), locale + ': redundant announcement of flag: ' + code);
+  });
+  assert.equal((html.match(/class="professional-directory__country-flag"/g) ?? []).length, 7, locale + ': flags must remain scoped to country folders');
   assert.ok(!guidelinesPanel.includes('Клинические протоколы Казахстана</h4>'), locale + ': separate Kazakhstan clinical-protocol subgroup must not appear');
   assert.ok(toolsPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must appear under tools');
   const introductoryLabel = locale === 'ru'
@@ -293,7 +300,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.ok(introIndex >= 0 && introIndex < kazakhstanIndex && kazakhstanIndex < internationalIndex,
     locale + ': expected introductory article, Kazakhstan documents, then international guidelines');
   const orderedFolders = [...guidelinesPanel.matchAll(/<li\b[^>]*class="[^"]*professional-directory__item--folder[^"]*"[^>]*>/g)];
-  assert.equal(orderedFolders.length, 7, locale + ': expected seven numbered folders');
+  assert.equal(orderedFolders.length, 7, locale + ': expected seven country folders');
   assert.ok(orderedFolders[0][0].includes('professional-directory__item--disclosure'),
     locale + ': Kazakhstan folder must be first, before the country folders');
   assert.match(kzDisclosure, /<summary\b/, locale + ': disclosure must use a native summary');
