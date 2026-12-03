@@ -69,6 +69,7 @@ const photos = [
   ['parent-daily-participation-setting-table.jpg', '5990733'],
   ['parent-occupational-fine-motor-beads.jpg', '5200772'],
   ['parent-lfk-exercise-mats.jpg', '6339731'],
+  ['parent-lfk-guided-exercise-7207353.jpg', '7207353'],
   ['parent-lfk-ball-3992594.jpg', '3992594'],
   ['parent-lfk-assessment-5998449.jpg', '5998449'],
   ['parent-lfk-supervised-31234755.jpg', '31234755'],

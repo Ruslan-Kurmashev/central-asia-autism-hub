@@ -1698,3 +1698,7 @@ Owner approved the revised article and five stock illustrations. Pexels license:
 ### 2026-12-03: LFK figure correction
 
 Owner requested replacement of the adult rehabilitation image in section 4 of `therapeutic-exercise-lfk.md`. Reuse the previously licensed and validated body image `photos/parent-movement-balance-12689071.jpg` (Vidal Balielo Jr., https://www.pexels.com/photo/child-during-game-12689071/, https://www.pexels.com/license/). The figure illustrates a balance task with adult support, not a clinical treatment or a diagnosis. No new download is needed. The historical attribution for Andrea Prochilo, Pexels 31234755, remains above.
+
+### 2026-12-03: LFK unique replacement photograph
+
+Owner requested a different photograph not already used in the project. Replaced the reused balance-beam image in section 4 with `photos/parent-lfk-guided-exercise-7207353.jpg`, cottonbro studio, Pexels 7207353: https://www.pexels.com/photo/a-male-physical-education-teacher-coaching-his-students-7207353/. Source listing identifies an instructor supervising children stretching in a sports hall. License: https://www.pexels.com/license/ (checked 2026-12-03). This is an ordinary guided exercise illustration, not a clinical physiotherapy session or an autism diagnosis. No identifiable person is represented as an AutismHub patient. The image ID was absent from the existing photo registry and download list before this change. JPEG acquisition remains subject to mandatory existing CI checks. Retain all historical attribution entries.
