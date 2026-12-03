@@ -1671,3 +1671,15 @@ Owner approved five article-specific Pexels stock photos as editorial examples. 
 ### 2026-12-03: unavailable balance photograph
 
 Production build 46996854354 returned HTTP 404 on all three attempts for Pexels 32818153. The other four new photos and the existing `parent-afk-equipment.jpg` (Pavel Danilyuk, Pexels 6339719) were downloaded and validated successfully in that same run. Retire only the unavailable photo reference and reuse the article's original licensed equipment photograph in the session-organisation section. The balance skill remains illustrated by the existing video example. Historical source entry above retained for provenance. No new download ID or change to validation logic.
+
+### 2026-12-03: parent physical therapy revision
+
+Owner approved the parent-facing revision and five editorial photo examples. Pexels license: https://www.pexels.com/license/ (checked 2026-12-03). Existing cover 30483062 and movement photo 12689071 reused without editing. Three new JPEG assets acquired by the existing build downloader, subject to mandatory validation. Source pages and creator metadata checked 2026-12-03. Stock subjects are not identified as autistic or as AutismHub patients. No change to download validation or licensing terms.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Editorial context |
+| --- | --- | --- | --- |
+| `parent-pt-stairs-7938058.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/father-help-walking-down-by-stairs-7938058/ | Parent supports a child on stairs |
+| `parent-pt-mobility-13731099.jpg` | Q. Hưng Phạm | https://www.pexels.com/photo/laughing-boy-walking-with-walking-frame-13731099/ | Mobility equipment in daily life |
+| `parent-pt-medical-check-18830315.jpg` | Muziyan Du | https://www.pexels.com/photo/a-boy-at-the-doctor-18830315/ | Medical assessment before exercise when indicated |
+| `parent-physical-therapy-balance-board.jpg` | Cansu Hangül | https://www.pexels.com/photo/physiotherapy-balance-training-session-30483062/ | Existing cover |
+| `parent-movement-balance-12689071.jpg` | Vidal Balielo Jr. | https://www.pexels.com/photo/child-during-game-12689071/ | Existing balance task photo reused in body |
