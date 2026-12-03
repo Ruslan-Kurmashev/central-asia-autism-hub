@@ -35,7 +35,6 @@ const photos = [
   ['kz-help-008.jpg', '8815849'],
   ['parent-afk-equipment.jpg', '6339719'],
   ['parent-afk-coach-7207366.jpg', '7207366'],
-  ['parent-afk-balance-32818153.jpg', '32818153'],
   ['parent-afk-cones-2128220.jpg', '2128220'],
   ['parent-afk-ball-12955786.jpg', '12955786'],
   ['parent-afk-group-7207550.jpg', '7207550'],

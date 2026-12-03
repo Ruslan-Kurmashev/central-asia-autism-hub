@@ -1667,3 +1667,7 @@ Owner approved five article-specific Pexels stock photos as editorial examples. 
 | `parent-afk-cones-2128220.jpg` | Ruslan Alekso | https://www.pexels.com/photo/training-equipment-on-grass-field-2128220/ | Конусы помогают обозначить маршрут и границы игровой зоны. |
 | `parent-afk-ball-12955786.jpg` | Atlantic Ambience | https://www.pexels.com/photo/a-boy-catching-a-ball-12955786/ | Размер мяча и расстояние до партнёра можно подбирать под возможности ребёнка. |
 | `parent-afk-group-7207550.jpg` | cottonbro studio | https://www.pexels.com/photo/coach-and-children-standing-at-the-gym-7207550/ | В групповых занятиях важно, чтобы инструкции и правила были доступны каждому ребёнку. |
+
+### 2026-12-03: unavailable balance photograph
+
+Production build 46996854354 returned HTTP 404 on all three attempts for Pexels 32818153. The other four new photos and the existing `parent-afk-equipment.jpg` (Pavel Danilyuk, Pexels 6339719) were downloaded and validated successfully in that same run. Retire only the unavailable photo reference and reuse the article's original licensed equipment photograph in the session-organisation section. The balance skill remains illustrated by the existing video example. Historical source entry above retained for provenance. No new download ID or change to validation logic.

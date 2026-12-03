@@ -17,3 +17,7 @@ Reuse the existing click-to-load article player documented in `docs/youtube-stim
 ## Release scope
 
 The approved parent text replaces the previous academic presentation, retains six existing research references and adds two official safety sources already used in the movement overview. No new numerical efficacy claim or legal eligibility claim is added. No independent clinical review is asserted. Five stock photo IDs are pinned in the existing photo downloader. Technical and visual checks remain required.
+
+## Release correction, 2026-12-03
+
+Build 46996854354 failed at the editorial JPEG download step for Pexels 32818153 (HTTP 404). Four remaining new images and existing equipment photo 6339719 passed JPEG validation. Removed the unavailable ID from the downloader and substituted the previously used, licensed equipment photo in section 4. Five photos including cover, ten main sections, eight sources and two click-to-load video examples remain. No other editorial changes or validation bypass. Actual playback and visual QA remain outstanding.
