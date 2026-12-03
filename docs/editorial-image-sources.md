@@ -1694,3 +1694,7 @@ Owner approved the revised article and five stock illustrations. Pexels license:
 | `parent-lfk-assessment-5998449.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/a-doctor-examining-a-child-patient-5998449/ | Medical examination, not autism diagnosis |
 | `parent-lfk-supervised-31234755.jpg` | Andrea Prochilo | https://www.pexels.com/photo/physical-therapist-assisting-patient-in-rehab-session-31234755/ | General supervised rehabilitation, not autism-specific |
 | `parent-lfk-home-4473622.jpg` | Ketut Subiyanto | https://www.pexels.com/photo/woman-exercising-with-her-daughter-4473622/ | Shared movement at home, not a medical procedure |
+
+### 2026-12-03: LFK figure correction
+
+Owner requested replacement of the adult rehabilitation image in section 4 of `therapeutic-exercise-lfk.md`. Reuse the previously licensed and validated body image `photos/parent-movement-balance-12689071.jpg` (Vidal Balielo Jr., https://www.pexels.com/photo/child-during-game-12689071/, https://www.pexels.com/license/). The figure illustrates a balance task with adult support, not a clinical treatment or a diagnosis. No new download is needed. The historical attribution for Andrea Prochilo, Pexels 31234755, remains above.

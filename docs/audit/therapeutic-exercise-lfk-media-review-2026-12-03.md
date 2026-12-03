@@ -40,3 +40,9 @@
 ## Release update, 2026-12-03
 
 Owner approved this revision for publication. The article preserves the original publication date and route. Four photo references registered in the existing downloader and provenance ledger. The OUH official page was re-opened and confirms both educational video titles and descriptions. Direct JPEG access and actual video playback remain unconfirmed; the existing CI must validate image downloads and page rendering. Four pending evidence register entries were added using the existing ASD-XXXX identifier schema, exact dates from the same source records and verbatim source notes. Independent clinical review is not claimed. Current complete Kazakhstan legal text remains unconfirmed and the article discloses this limitation.
+
+## Owner-requested visual and presentation correction, 2026-12-03
+
+The owner rejected the adult rehabilitation photograph (Pexels 31234755) as unsuitable for the child-focused article. Replaced that figure and caption with the previously licensed and build-validated Pexels 12689071 photograph by Vidal Balielo Jr., showing a child on a balance beam with an adult nearby. It is an illustrative movement task, not a clinical protocol. The previous source record is retained for historical attribution. At the owner's request, removed the optional public version-note field only from this article. Original publication date, last update date, sources, evidence notes, disclaimers, videos, and all other article content remain unchanged. The previous public version note is preserved here for editorial transparency:
+
+versionNote: "3 декабря 2026: статья адаптирована для родителей, добавлены практические примеры, таблицы, фотографии и внешние видеоматериалы. Уточнены ограничения доказательств и нормативного контекста."
