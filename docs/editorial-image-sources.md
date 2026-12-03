@@ -1683,3 +1683,14 @@ Owner approved the parent-facing revision and five editorial photo examples. Pex
 | `parent-pt-medical-check-18830315.jpg` | Muziyan Du | https://www.pexels.com/photo/a-boy-at-the-doctor-18830315/ | Medical assessment before exercise when indicated |
 | `parent-physical-therapy-balance-board.jpg` | Cansu Hangül | https://www.pexels.com/photo/physiotherapy-balance-training-session-30483062/ | Existing cover |
 | `parent-movement-balance-12689071.jpg` | Vidal Balielo Jr. | https://www.pexels.com/photo/child-during-game-12689071/ | Existing balance task photo reused in body |
+
+### 2026-12-03: parent therapeutic exercise (LFK) revision
+
+Owner approved the revised article and five stock illustrations. Pexels license: https://www.pexels.com/license/ (checked 2026-12-03 in the editorial preparation). The existing equipment photo `parent-lfk-exercise-mats.jpg` (Pavel Danilyuk, Pexels 6339731) moves into the body; retain its existing attribution and downloader entry. Four new photos are registered below, with no modification to the stock assets. Source page and creator metadata were checked during editorial preparation. Direct JPEG availability and actual rendered images remain subject to the existing build and browser QA. Stock subjects are not represented as AutismHub patients or as having autism.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Editorial context |
+| --- | --- | --- | --- |
+| `parent-lfk-ball-3992594.jpg` | Lena Helfinger | https://www.pexels.com/photo/girl-in-white-shirt-and-black-pants-lying-on-blue-exercise-ball-3992594/ | Child with exercise ball, cover |
+| `parent-lfk-assessment-5998449.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/a-doctor-examining-a-child-patient-5998449/ | Medical examination, not autism diagnosis |
+| `parent-lfk-supervised-31234755.jpg` | Andrea Prochilo | https://www.pexels.com/photo/physical-therapist-assisting-patient-in-rehab-session-31234755/ | General supervised rehabilitation, not autism-specific |
+| `parent-lfk-home-4473622.jpg` | Ketut Subiyanto | https://www.pexels.com/photo/woman-exercising-with-her-daughter-4473622/ | Shared movement at home, not a medical procedure |
