@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-04: Two provisional Lada announcements](2026-12-04-lada-provisional-announcements.md). Owner expressly requested all three selected events after disclosure of the remaining uncertainties. The two Lada notices are individually allowed with visible provisional labels, without marking them source-verified.
+
 - [2026-12-04: Permanent announcement archive](2026-12-04-announcement-archive.md). Retain verified published notices after expiry, label them as past events, and paginate the complete chronological list.
 
 - [2026-12-02: About positioning and editorial transparency](2026-12-02-about-positioning.md). Improve the public overview, dynamic localized resource counts, editorial workflow and collaboration options. Team and expert pages, profiles and labels remain unchanged.

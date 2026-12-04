@@ -179,6 +179,8 @@ try {
           const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Almaty',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
           const expected=[...cards].sort((a,b)=>Number(a.dataset.eventExpires<today)-Number(b.dataset.eventExpires<today)||b.dataset.eventBegins.localeCompare(a.dataset.eventBegins)||a.dataset.eventId.localeCompare(b.dataset.eventId));
           const correctOrder=cards.every((card,i)=>card===expected[i]);
+          const provisional=cards.filter(card=>card.dataset.eventVerification==='provisional');
+          const provisionalCorrect=JSON.stringify(provisional.map(card=>card.dataset.eventId).sort())===JSON.stringify(['lada-development-education-2026-12-09','lada-family-school-mediation-2026-12-10']) && provisional.every(card=>Boolean(card.querySelector('[data-event-provisional-label]')?.textContent?.trim()) && !card.querySelector('.home-v2__event-pill--free'));
           const correctStates=cards.every(card=>{
             const archived=card.dataset.eventExpires<today;
             return card.dataset.eventState===(archived?'archived':'current') && card.querySelector('[data-event-archive-label]')?.hidden===!archived && card.querySelector('[data-event-archive-note]')?.hidden===!archived;
@@ -201,12 +203,12 @@ try {
           const visible=[...board.querySelectorAll('[data-event-kind]')].filter(el=>!el.hidden);
           const types=visible.map(el=>el.dataset.eventKind);
           all.click();
-          return {present:true,active,types,all:all.getAttribute('aria-pressed'),correctOrder,correctStates,initial,visited,lastDisabled,backWorks,total:cards.length,expected:expected.map(card=>card.dataset.eventId),reset:visibleIds(),archiveCount:cards.filter(card=>card.dataset.eventState==='archived').length};
+          return {present:true,active,types,all:all.getAttribute('aria-pressed'),correctOrder,correctStates,provisionalCorrect,initial,visited,lastDisabled,backWorks,total:cards.length,expected:expected.map(card=>card.dataset.eventId),reset:visibleIds(),archiveCount:cards.filter(card=>card.dataset.eventState==='archived').length};
         });
         verify(eventTest.present&&eventTest.active==='true'&&eventTest.all==='true',
           marker+': event category controls do not react');
         verify(eventTest.types?.every(x=>x==='webinar'),marker+': event filter shows another event type');
-        verify(eventTest.total===12&&eventTest.correctOrder&&eventTest.correctStates,marker+': archive missing, incorrect order or date labels');
+        verify(eventTest.total===14&&eventTest.correctOrder&&eventTest.correctStates&&eventTest.provisionalCorrect,marker+': archive missing, incorrect order or date labels');
         verify(eventTest.visited?.every(page=>page.length<=3)&&JSON.stringify(eventTest.visited.flat())===JSON.stringify(eventTest.expected),marker+': pagination must expose every current and archived notice once');
         verify(eventTest.lastDisabled&&eventTest.backWorks&&JSON.stringify(eventTest.reset)===JSON.stringify(eventTest.initial),marker+': archive pagination navigation or filter reset broken');
         console.log('USER_JOURNEY_EVENT_ARCHIVE '+marker+' '+JSON.stringify(eventTest));

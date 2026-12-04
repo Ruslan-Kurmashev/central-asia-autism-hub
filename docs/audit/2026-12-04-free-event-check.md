@@ -21,3 +21,13 @@ Scope: three additional candidates approved by the owner from the 4 December sea
 - Do not publish either event until primary registration, date, time zone and eligibility are confirmed.
 
 Historical announcements retained unchanged. Paid and unknown-cost new candidates excluded. Static and browser QA expected count increased from 11 to 12, preserving archive and sorting checks. CI and live page verification are separate release steps.
+
+## Owner-directed provisional publication (4 December 2026)
+
+The owner explicitly requested publication of all three selected notices after the missing organiser confirmation and conflicting dates were disclosed. The two Lada entries are displayed as provisional notices, not as verified events. sourceVerified remains false. The specific IDs are allow-listed, with visible localized warnings and source links identified as third-party listings.
+
+- More recent 9 December listing: https://spontanno.space/onlayn/lectures/onlayn-intensiv-dlya-spetsialistov--4pw3qmd3 and corroborating updated schedule https://spontanno.space/onlayn/lectures/onlayn-intensiv-dlya-spetsialistov--2c347tm4. Earlier listing https://spontanno.space/onlayn/lectures/onlayn-intensiv-dlya-spetsialistov--df6k47dn and https://votkuda.ru/event/onlayn-intensiv-dlya-specialistov-10634/ give 8 December. Both dates are disclosed, with 9 December used provisionally for ordering and expiry. Topic concerns growing up, sexuality education and personal boundaries, not an autism-specific clinical intervention.
+- 10 December listing: https://spontanno.space/onlayn/lectures/tsikl-vebinarov-podderzhka-detey-s-osobennostyami-razvitiya--fgzxnk7t and earlier series listing https://spontanno.space/onlayn/lectures/tsikl-vebinarov-podderzhka-detey-s-osobennostyami-razvitiya--2xs23njb. Both identify the school-family mediation session.
+- Indexed listing text retrieved on 4 December 2026. Direct opening was unavailable in the research tool. Both notices are advertised as free online events. Time-zone, organiser registration and eligibility from Kazakhstan remain unconfirmed. Advertised times are not converted to Kazakhstan time without a verified source time zone. No registration was performed.
+- RU/KK/EN summaries retain all uncertainties. Human native-language review has not been performed. Existing documented Pexels photographs are illustrative, not event photos. The 27 December UchMet notice is unchanged.
+- Expected count: 14 published listings, including exactly two provisional notices. Unverified or withdrawn records outside this exception remain excluded. See the dated owner decision.

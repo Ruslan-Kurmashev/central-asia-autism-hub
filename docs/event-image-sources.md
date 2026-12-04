@@ -17,3 +17,8 @@ The supplied SATR logo is a local version-controlled SVG, not a stock photograph
 | Event | Image shown | Provenance |
 | --- | --- | --- |
 | UchMet inclusive preschool support webinar, 27 December 2026 | `public/images/editorial/photos/parent-special-educator-classroom.jpg` | Existing Pexels photo 8923153 by Mikhail Nilov, https://www.pexels.com/photo/a-woman-sitting-by-the-table-with-children-8923153/, https://www.pexels.com/license/ checked 2026-12-04. The existing sync script provides this file. Illustrative classroom scene, not event participants, a clinical setting or endorsement. Already used as an article illustration, not on another current event card. |
+
+| Lada growing-up and sexuality education webinar, provisionally 9 December 2026 | `public/images/editorial/photos/parent-psychological-family-talk-7055095.jpg` | Existing Pexels photo 7055095 by Pavel Danilyuk, https://www.pexels.com/photo/a-daughter-and-her-mother-talking-7055095/. Mother-daughter conversation, illustrative only. Existing photo sync and documented provenance, not actual participants. |
+| Lada family-school mediation webinar, provisionally 10 December 2026 | `public/images/editorial/photos/parent-cbt-discussion-23495751.jpg` | Existing Pexels photo 23495751 by Vitaly Gariev, https://www.pexels.com/photo/two-people-sitting-in-a-living-room-talking-23495751/. General conversation illustration, not an actual mediation meeting. Existing photo sync and documented provenance. |
+
+Both assets use the existing Pexels licence and build-time acquisition process, https://www.pexels.com/license/. No new external image asset or official event poster is claimed.

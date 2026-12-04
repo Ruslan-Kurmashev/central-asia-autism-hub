@@ -121,6 +121,8 @@ for (const lang of locales) {
     ['2026-11-10', 'mgppu.ru/project/305/news/18234', 'kz-help-005.jpg'],
     ['2026-12-05', 'uchmet.ru/events/item/4216544', 'parent-communication-cards.jpg'],
     ['2026-12-27', 'uchmet.ru/events/item/4224351', 'parent-special-educator-classroom.jpg'],
+    ['2026-12-09', 'spontanno.space/onlayn/lectures/onlayn-intensiv-dlya-spetsialistov--4pw3qmd3', 'parent-psychological-family-talk-7055095.jpg'],
+    ['2026-12-10', 'spontanno.space/onlayn/lectures/tsikl-vebinarov-podderzhka-detey-s-osobennostyami-razvitiya--fgzxnk7t', 'parent-cbt-discussion-23495751.jpg'],
     ['2026-11-18', 'autism.org/webinar/using-multimodal-communication', 'event-ari-gestures-sign-language.jpg'],
     ['2026-12-02', 'autism.org/webinar/2026-research-updates-gi-symptoms-behavior', 'event-ari-gi-anatomical-model.jpg'],
   ];
@@ -130,14 +132,19 @@ for (const lang of locales) {
     id + ': unpublished October webinar must not appear in the archive');
   check(!html.includes('aba-kurs.com/services/course/106268'), id + ': unverified course must not appear in the archive');
   check(eventCards.length === expectedEvents.length,
-    id + ': expected ' + expectedEvents.length + ' published verified events including archive, found ' + eventCards.length);
+    id + ': expected ' + expectedEvents.length + ' published events and approved provisional notices including archive, found ' + eventCards.length);
   const renderedEvents = eventCards.map(([tag]) => ({
     id: tag.match(/data-event-id="([^"]+)"/)?.[1],
     begins: tag.match(/data-event-begins="([^"]+)"/)?.[1] ?? '',
     expires: tag.match(/data-event-expires="([^"]+)"/)?.[1] ?? '',
     state: tag.match(/data-event-state="([^"]+)"/)?.[1],
+    verification: tag.match(/data-event-verification="([^"]+)"/)?.[1],
   }));
   check(renderedEvents.every(row => row.begins && row.expires && row.state === (row.expires < todayInKazakhstan ? 'archived' : 'current')), id + ': event archive state incorrect');
+  const provisional = renderedEvents.filter(row => row.verification === 'provisional').map(row => row.id).sort();
+  check(JSON.stringify(provisional) === JSON.stringify(['lada-development-education-2026-12-09','lada-family-school-mediation-2026-12-10']), id + ': only the two approved notices may be provisional');
+  check(renderedEvents.every(row => ['verified','provisional'].includes(row.verification ?? '')), id + ': missing event verification status');
+  check((html.match(/data-event-provisional-label(?:[\s=>])/g) || []).length === 2, id + ': both provisional notices require localized labels');
   const ordered = [...renderedEvents].sort((a,b) => Number(a.state === 'archived') - Number(b.state === 'archived') || b.begins.localeCompare(a.begins) || (a.id ?? '').localeCompare(b.id ?? ''));
   check(JSON.stringify(renderedEvents) === JSON.stringify(ordered), id + ': current events must precede archived events, newest first within each group');
   check((html.match(/data-event-archive-label(?:[\s=>])/g) || []).length === expectedEvents.length, id + ': every card must have a localized archive label');

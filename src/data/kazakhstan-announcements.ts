@@ -1,7 +1,9 @@
 import type { Locale } from '../site.config';
 
 /** Verified Kazakhstan and international online announcements only. Never publish unverified
- * dates, organisers, registration links or translations.
+ * dates, organisers, registration links or translations as confirmed facts.
+ * Two expressly approved December 2026 provisional notices are the only exception;
+ * see the dated decision and retain sourceVerified=false.
  * ISO dates follow the Asia/Almaty calendar; expiresOn is the final useful day.
  * Published verified records remain visible after expiry with an archive label.
  * Expiry describes the listing's useful period, not proof that the event took place.
@@ -29,9 +31,11 @@ export interface KazakhstanAnnouncement {
   imageKind: 'official-brand' | 'organiser-logo' | 'organiser-image' | 'editorial-illustration' | 'owner-supplied-photo' | 'stock-photo';
   isPublished: boolean;
   sourceVerified: boolean;
+  /** Limited owner-approved exception; not proof of organiser confirmation. */
+  ownerApprovedProvisional?: true;
 }
 
-/** Only published after verification against each organiser's primary source. */
+/** Primary-source verified records plus two separately identified provisional notices. */
 export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
   {
     id: 'divergent-autism-education-webinar-2026-10-27',
@@ -488,5 +492,75 @@ export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
     "imageKind": "stock-photo",
     "isPublished": true,
     "sourceVerified": true
+  },
+  {
+    "id": "lada-development-education-2026-12-09",
+    "kind": "webinar",
+    "audience": "professionals",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2026-12-09",
+    "expiresOn": "2026-12-09",
+    "title": {
+      "ru": "Взросление и половое воспитание детей с особенностями развития",
+      "kk": "Даму ерекшеліктері бар балалардың есеюі және жыныстық тәрбиесі",
+      "en": "Growing up and sexuality education for children with developmental differences"
+    },
+    "summary": {
+      "ru": "Вебинар цикла семейного центра «Лада» для специалистов, сопровождающих семьи. Темы: взросление, личные границы и разговор с ребёнком о телесности. В более свежей афише указано 9 декабря, 10:00-11:30, в ранней версии указано 8 декабря. Участие заявлено бесплатным. Дата, часовой пояс, регистрация и доступ из Казахстана требуют подтверждения у организатора. Язык русский.",
+      "kk": "Отбасыларды қолдайтын мамандарға арналған «Лада» отбасылық орталығының вебинарлар топтамасындағы сабақ. Тақырыптары: есею, жеке шекара және баламен дене туралы әңгімелесу. Жаңа хабарландыруда 9 желтоқсан, 10:00-11:30, ал бұрынғы нұсқада 8 желтоқсан көрсетілген. Қатысу тегін деп жарияланған. Күнін, уақыт белдеуін, тіркелу тәртібін және Қазақстаннан қатысу мүмкіндігін ұйымдастырушыдан нақтылаңыз. Тілі орысша.",
+      "en": "A webinar in the Lada Family Centre series for professionals supporting families. Topics include growing up, personal boundaries and conversations with children about their bodies. The more recent listing gives 9 December, 10:00-11:30, while an earlier version gives 8 December. Advertised as free. Confirm the date, time zone, registration and access from Kazakhstan with the organiser. In Russian."
+    },
+    "organiser": {
+      "ru": "Семейный центр «Лада»",
+      "kk": "«Лада» отбасылық орталығы",
+      "en": "Lada Family Centre"
+    },
+    "sourceUrl": "https://spontanno.space/onlayn/lectures/onlayn-intensiv-dlya-spetsialistov--4pw3qmd3",
+    "imageSrc": "images/editorial/photos/parent-psychological-family-talk-7055095.jpg",
+    "imageAlt": {
+      "ru": "Тематическая стоковая фотография Pexels: мама разговаривает с дочерью. Не фотография участников мероприятия.",
+      "kk": "Pexels тақырыптық сток фотосуреті: анасы қызымен әңгімелесіп отыр. Іс-шара қатысушыларының фотосуреті емес.",
+      "en": "Illustrative Pexels stock photograph of a mother talking with her daughter, not event participants."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": false,
+    "ownerApprovedProvisional": true
+  },
+  {
+    "id": "lada-family-school-mediation-2026-12-10",
+    "kind": "webinar",
+    "audience": "everyone",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2026-12-10",
+    "expiresOn": "2026-12-10",
+    "title": {
+      "ru": "Родители и школа: от взаимных претензий к медиативному соглашению",
+      "kk": "Ата-аналар мен мектеп: өзара наразылықтан медиациялық келісімге дейін",
+      "en": "Parents and schools: from disagreement to a mediated agreement"
+    },
+    "summary": {
+      "ru": "Вебинар семейного центра «Лада» для родителей и специалистов. В анонсе указаны активное слушание, организация медиативной встречи и фиксация договорённостей между семьёй и школой. Заявлены 10 декабря, 19:00-20:30, и бесплатное участие. Часовой пояс, первичная регистрация и доступ из Казахстана требуют подтверждения у организатора. Язык русский.",
+      "kk": "Ата-аналар мен мамандарға арналған «Лада» отбасылық орталығының вебинары. Хабарландыруда белсенді тыңдау, медиациялық кездесу ұйымдастыру және отбасы мен мектеп арасындағы келісімдерді бекіту тақырыптары көрсетілген. 10 желтоқсан, 19:00-20:30 және тегін қатысу жарияланған. Уақыт белдеуін, ресми тіркелу тәртібін және Қазақстаннан қатысу мүмкіндігін ұйымдастырушыдан нақтылаңыз. Тілі орысша.",
+      "en": "A Lada Family Centre webinar for parents and professionals. The listing describes active listening, structuring a mediation meeting and recording agreements between families and schools. Advertised for 10 December, 19:00-20:30, with free attendance. Confirm the time zone, official registration and access from Kazakhstan with the organiser. In Russian."
+    },
+    "organiser": {
+      "ru": "Семейный центр «Лада»",
+      "kk": "«Лада» отбасылық орталығы",
+      "en": "Lada Family Centre"
+    },
+    "sourceUrl": "https://spontanno.space/onlayn/lectures/tsikl-vebinarov-podderzhka-detey-s-osobennostyami-razvitiya--fgzxnk7t",
+    "imageSrc": "images/editorial/photos/parent-cbt-discussion-23495751.jpg",
+    "imageAlt": {
+      "ru": "Тематическая стоковая фотография Pexels: два человека беседуют сидя. Не фотография медиативной встречи или вебинара.",
+      "kk": "Pexels тақырыптық сток фотосуреті: екі адам отырып әңгімелесіп жатыр. Медиациялық кездесу немесе вебинар фотосуреті емес.",
+      "en": "Illustrative Pexels stock photograph of two people sitting and talking, not an actual mediation meeting or webinar."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": false,
+    "ownerApprovedProvisional": true
   },
 ];

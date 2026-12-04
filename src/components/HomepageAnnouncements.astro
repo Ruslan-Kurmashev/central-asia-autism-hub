@@ -9,6 +9,7 @@ type Copy = {
   formatLabel: string; source: string; filterLabel: string; noResults: string;
   paginationLabel: string; previousPage: string; nextPage: string; pageLabel: string;
   pageStatus: string; archiveLabel: string; archiveNote: string;
+  provisionalLabel: string; provisionalFree: string; provisionalSource: string;
   filters: Record<'all' | AnnouncementKind, string>;
   kinds: Record<AnnouncementKind, string>;
   audience: Record<AnnouncementAudience, string>;
@@ -20,8 +21,9 @@ const translations: Record<Locale, Copy> = {
     kicker: 'СОБЫТИЯ И ВОЗМОЖНОСТИ', title: 'Афиша и объявления',
     lead: 'Мероприятия в Казахстане и международные онлайн-вебинары для семей и специалистов. Актуальные объявления идут первыми, прошедшие остаются в архиве.',
     archiveLabel: 'Прошедшее мероприятие', archiveNote: 'Срок объявления истёк. Ссылка сохранена для справки.',
+    provisionalLabel: 'Предварительный анонс', provisionalFree: 'Бесплатно по анонсу', provisionalSource: 'Анонс в сторонней афише (не сайт организатора)',
     noTitle: 'Пока нет подтверждённых объявлений',
-    noText: 'Мы формируем афишу. Здесь появятся только события с проверенными датами, организатором и официальной ссылкой.',
+    noText: 'Мы формируем афишу. Проверенные мероприятия и отдельно обозначенные предварительные анонсы появятся здесь.',
     illustration: 'Тематическая иллюстрация',
     organiserLabel: 'Организатор', audienceLabel: 'Для кого', costLabel: 'Участие',
     formatLabel: 'Формат', source: 'Страница организатора',
@@ -38,8 +40,9 @@ const translations: Record<Locale, Copy> = {
     kicker: 'ІС-ШАРАЛАР МЕН МҮМКІНДІКТЕР', title: 'Іс-шаралар мен хабарландырулар',
     lead: 'Отбасылар мен мамандарға арналған Қазақстандағы іс-шаралар және халықаралық онлайн вебинарлар. Өзекті хабарландырулар бірінші көрсетіледі, мерзімі өткендері мұрағатта сақталады.',
     archiveLabel: 'Өткен іс-шара', archiveNote: 'Хабарландыру мерзімі аяқталды. Сілтеме анықтама үшін сақталған.',
+    provisionalLabel: 'Алдын ала хабарландыру', provisionalFree: 'Хабарландыру бойынша тегін', provisionalSource: 'Үшінші тарап афишасындағы хабарландыру (ұйымдастырушының сайты емес)',
     noTitle: 'Әзірге расталған хабарландыру жоқ',
-    noText: 'Афишаны дайындап жатырмыз. Күні, ұйымдастырушысы және ресми сілтемесі тексерілген іс-шаралар ғана жарияланады.',
+    noText: 'Афишаны дайындап жатырмыз. Мұнда тексерілген іс-шаралар және бөлек белгіленген алдын ала хабарландырулар көрсетіледі.',
     illustration: 'Тақырыптық иллюстрация',
     organiserLabel: 'Ұйымдастырушы', audienceLabel: 'Кімге арналған', costLabel: 'Қатысу',
     formatLabel: 'Формат', source: 'Ұйымдастырушы парақшасы',
@@ -56,8 +59,9 @@ const translations: Record<Locale, Copy> = {
     kicker: 'EVENTS AND OPPORTUNITIES', title: 'Events and announcements',
     lead: 'Events in Kazakhstan and international online webinars for families and professionals. Current notices appear first, with past events retained in the archive.',
     archiveLabel: 'Past event', archiveNote: 'This listing has expired. The link is retained for reference.',
+    provisionalLabel: 'Provisional notice', provisionalFree: 'Advertised as free', provisionalSource: 'Third-party event listing (not the organiser website)',
     noTitle: 'No confirmed announcements yet',
-    noText: 'We are building the noticeboard. Only events with verified dates, organisers and official links will appear.',
+    noText: 'We are building the noticeboard. Verified events and separately labelled provisional notices will appear here.',
     illustration: 'Editorial illustration',
     organiserLabel: 'Organiser', audienceLabel: 'Audience', costLabel: 'Cost',
     formatLabel: 'Format', source: 'Organiser website',
@@ -75,8 +79,11 @@ const t = translations[locale];
 const today = new Intl.DateTimeFormat('sv-SE', {
   timeZone: 'Asia/Almaty', year: 'numeric', month: '2-digit', day: '2-digit',
 }).format(new Date());
+// The owner expressly approved publication of these two specific notices despite incomplete primary-source confirmation.
+// This does not grant a general exception for unverified events.
+const provisionalIds = new Set(['lada-development-education-2026-12-09', 'lada-family-school-mediation-2026-12-10']);
 const announcements = KZ_ANNOUNCEMENTS
-  .filter((a) => a.isPublished && a.sourceVerified && /^https:\/\//i.test(a.sourceUrl)
+  .filter((a) => a.isPublished && (a.sourceVerified || (a.ownerApprovedProvisional === true && provisionalIds.has(a.id) && a.cost === 'free')) && /^https:\/\//i.test(a.sourceUrl)
     && /^\d{4}-\d{2}-\d{2}$/.test(a.beginsOn)
     && /^\d{4}-\d{2}-\d{2}$/.test(a.expiresOn)
     && a.expiresOn >= a.beginsOn && ['ru', 'kk', 'en'].every((l) =>
@@ -108,7 +115,7 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
 
     <div class="home-v2__event-list" data-event-list hidden={announcements.length === 0}>
       {announcements.map((event) => (
-        <article class="home-v2__event" data-event-id={event.id} data-event-kind={event.kind} data-event-begins={event.beginsOn} data-event-expires={event.expiresOn} data-event-state={event.expiresOn < today ? 'archived' : 'current'}>
+        <article class="home-v2__event" data-event-id={event.id} data-event-kind={event.kind} data-event-begins={event.beginsOn} data-event-expires={event.expiresOn} data-event-state={event.expiresOn < today ? 'archived' : 'current'} data-event-verification={event.sourceVerified ? 'verified' : 'provisional'}>
           <figure class:list={[
             'home-v2__event-media',
             event.imageKind === 'official-brand' && 'home-v2__event-media--brand',
@@ -128,7 +135,8 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
             <div class="home-v2__event-tags">
               <span class="home-v2__event-audience">{t.audience[event.audience]}</span>
               <span class="home-v2__event-pill">{t.format[event.format]}</span>
-              <span class:list={['home-v2__event-pill', event.cost === 'free' && 'home-v2__event-pill--free']}>{t.cost[event.cost]}</span>
+              <span class:list={['home-v2__event-pill', event.cost === 'free' && event.sourceVerified && 'home-v2__event-pill--free']}>{event.sourceVerified ? t.cost[event.cost] : t.provisionalFree}</span>
+              {!event.sourceVerified && <span class="home-v2__event-pill" data-event-provisional-label>{t.provisionalLabel}</span>}
               <span class="home-v2__event-pill" data-event-archive-label hidden={event.expiresOn >= today}>{t.archiveLabel}</span>
             </div>
             <h3><a href={event.sourceUrl} rel="external noopener noreferrer" target="_blank">{event.title[locale]}</a></h3>
@@ -137,7 +145,7 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
             <div class="home-v2__event-bottom">
               <span><strong>{t.organiserLabel}:</strong> {event.organiser[locale]}</span>
               <time datetime={event.beginsOn}>{dateFormat.format(new Date(event.beginsOn + 'T12:00:00Z'))}</time>
-              <a href={event.sourceUrl} class="home-v2__event-source" target="_blank" rel="external noopener noreferrer" aria-label={t.source + ': ' + event.title[locale]}><span aria-hidden="true">↗</span></a>
+              <a href={event.sourceUrl} class="home-v2__event-source" target="_blank" rel="external noopener noreferrer" aria-label={(event.sourceVerified ? t.source : t.provisionalSource) + ': ' + event.title[locale]}><span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
