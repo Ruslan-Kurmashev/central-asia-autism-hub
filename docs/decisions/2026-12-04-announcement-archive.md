@@ -1,0 +1,5 @@
+# Permanent announcement archive
+
+Owner decision, 2026-12-04: retain previously published verified events on the homepage instead of suppressing them after their listing expiry date. Keep the existing three-card pagination and category filters. Sort current listings before archived listings, then descending event start date and stable ID. A localized past-event badge and reference-only notice clarify expired listings. Calculate expiry in the Asia/Almaty calendar on build and browser refresh. Listing expiry does not confirm the event took place or guarantee continued access to its source URL.
+
+This supersedes the expiry suppression rule in section 4 of the information architecture. Do not republish withdrawn or unverified records. Preserve all existing event content, dates, source links, image provenance, and page routes. Applies to RU, KK and EN. No registration, new external services, or data collection. Update the homepage component, registry comment and static/browser QA. Deployment and live verification remain separate release steps.

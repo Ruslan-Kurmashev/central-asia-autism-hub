@@ -116,26 +116,36 @@ for (const lang of locales) {
     ['2026-10-28', 'twinkl.co.uk/events/teachmeet/Conduit-Festival-of-Learning-Day-Three', 'teachmeet-fb-events-profile-image-1615892637.jpg'],
     ['2026-10-31', 'uchmet.ru/events/item/4197389', '680x300.png'],
     ['2026-10-30', 'conference-satr.kz', 'satr-logo.svg'],
-    ['2026-11-08', 'aba-kurs.com/services/course/106268', 'parent-task-analysis-notes.jpg'],
     ['2026-11-15', 'umai-center.kz/services/training/sensory-integration-almaty-november-2026', 'parent-sensory-headphones.jpg'],
     ['2026-11-02', 'iro18.ru/announce-events/view.php', 'parent-development-shape-sorter.jpg'],
     ['2026-11-10', 'mgppu.ru/project/305/news/18234', 'kz-help-005.jpg'],
     ['2026-12-05', 'uchmet.ru/events/item/4216544', 'parent-communication-cards.jpg'],
     ['2026-11-18', 'autism.org/webinar/using-multimodal-communication', 'event-ari-gestures-sign-language.jpg'],
     ['2026-12-02', 'autism.org/webinar/2026-research-updates-gi-symptoms-behavior', 'event-ari-gi-anatomical-model.jpg'],
-  ].filter(([expires]) => expires >= todayInKazakhstan);
+  ];
   // This event finished on 27 October and its ticket URL now returns 404.
   // Keep the negative regression check, rather than lowering coverage.
   check(!html.includes('humanitix.com/autism-in-education-learn-teach-and-thrive-differently'),
-    id + ': completed October webinar must not appear as an upcoming event');
+    id + ': unpublished October webinar must not appear in the archive');
+  check(!html.includes('aba-kurs.com/services/course/106268'), id + ': unverified course must not appear in the archive');
   check(eventCards.length === expectedEvents.length,
-    id + ': expected ' + expectedEvents.length + ' valid unexpired events, found ' + eventCards.length);
+    id + ': expected ' + expectedEvents.length + ' published verified events including archive, found ' + eventCards.length);
+  const rendered = eventCards.map(([tag]) => ({
+    id: tag.match(/data-event-id="([^"]+)"/)?.[1],
+    begins: tag.match(/data-event-begins="([^"]+)"/)?.[1] ?? '',
+    expires: tag.match(/data-event-expires="([^"]+)"/)?.[1] ?? '',
+    state: tag.match(/data-event-state="([^"]+)"/)?.[1],
+  }));
+  check(rendered.every(row => row.begins && row.expires && row.state === (row.expires < todayInKazakhstan ? 'archived' : 'current')), id + ': event archive state incorrect');
+  const ordered = [...rendered].sort((a,b) => Number(a.state === 'archived') - Number(b.state === 'archived') || b.begins.localeCompare(a.begins) || (a.id ?? '').localeCompare(b.id ?? ''));
+  check(JSON.stringify(rendered) === JSON.stringify(ordered), id + ': current events must precede archived events, newest first within each group');
+  check((html.match(/data-event-archive-label(?:[\s=>])/g) || []).length === expectedEvents.length, id + ': every card must have a localized archive label');
   for (const [, organiserDomain, imageFilename] of expectedEvents) {
     check(html.includes(organiserDomain) && html.includes(imageFilename),
       id + ': missing correct event source or relevant visual ' + imageFilename);
   }
   check((html.match(/class="home-v2__event-media(?: home-v2__event-media--(?:brand|logo))?"/g) || []).length === expectedEvents.length,
-    id + ': each live event must have an image with an alt description');
+    id + ': each published event must have an image with an alt description');
   if (expectedEvents.some(([, domain]) => domain === 'conference-satr.kz')) {
     check(html.includes('home-v2__event-media--logo'), id + ': SATR logo must be fully visible, not cropped as a stock photo');
   }
@@ -144,7 +154,7 @@ for (const lang of locales) {
   if (expectedEvents.length > 3) {
     check(html.includes('data-event-page="2"'), id + ': additional event pages must be available when more than three events exist');
   }
-  check(html.includes('home-v2__events-empty'), id + ': empty state must remain available after expiry');
+  check(html.includes('home-v2__events-empty'), id + ': empty state must remain available when no records are published');
   check(html.includes('home-v2__materials-description'), id + ': update section intro missing');
   const brand = html.match(/<a\b[^>]*class="brand"[^>]*>[\s\S]*?<\/a>/)?.[0] ?? '';
   check(brand.includes('Autism Hub Kazakhstan'), id + ': site name missing from header');

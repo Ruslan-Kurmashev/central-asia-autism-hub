@@ -8,7 +8,7 @@ type Copy = {
   illustration: string; organiserLabel: string; audienceLabel: string; costLabel: string;
   formatLabel: string; source: string; filterLabel: string; noResults: string;
   paginationLabel: string; previousPage: string; nextPage: string; pageLabel: string;
-  pageStatus: string;
+  pageStatus: string; archiveLabel: string; archiveNote: string;
   filters: Record<'all' | AnnouncementKind, string>;
   kinds: Record<AnnouncementKind, string>;
   audience: Record<AnnouncementAudience, string>;
@@ -17,14 +17,15 @@ type Copy = {
 };
 const translations: Record<Locale, Copy> = {
   ru: {
-    kicker: 'БЛИЖАЙШИЕ СОБЫТИЯ', title: 'Афиша и объявления',
-    lead: 'Мероприятия в Казахстане и международные онлайн-вебинары для семей и специалистов.',
+    kicker: 'СОБЫТИЯ И ВОЗМОЖНОСТИ', title: 'Афиша и объявления',
+    lead: 'Мероприятия в Казахстане и международные онлайн-вебинары для семей и специалистов. Актуальные объявления идут первыми, прошедшие остаются в архиве.',
+    archiveLabel: 'Прошедшее мероприятие', archiveNote: 'Срок объявления истёк. Ссылка сохранена для справки.',
     noTitle: 'Пока нет подтверждённых объявлений',
     noText: 'Мы формируем афишу. Здесь появятся только события с проверенными датами, организатором и официальной ссылкой.',
     illustration: 'Тематическая иллюстрация',
     organiserLabel: 'Организатор', audienceLabel: 'Для кого', costLabel: 'Участие',
     formatLabel: 'Формат', source: 'Страница организатора',
-    filterLabel: 'Тип мероприятия', noResults: 'По этому фильтру пока нет актуальных объявлений.',
+    filterLabel: 'Тип мероприятия', noResults: 'По этому фильтру пока нет объявлений.',
     paginationLabel: 'Страницы афиши', previousPage: 'Предыдущая страница', nextPage: 'Следующая страница',
     pageLabel: 'Страница', pageStatus: 'Показаны {from}-{to} из {total} мероприятий',
     filters: { all: 'Все', webinar: 'Вебинары', event: 'Мероприятия', course: 'Обучение', announcement: 'Объявления' },
@@ -34,14 +35,15 @@ const translations: Record<Locale, Copy> = {
     cost: { free: 'Бесплатно', paid: 'Платно', unknown: 'Уточняйте у организатора' },
   },
   kk: {
-    kicker: 'АЛДАҒЫ ІС-ШАРАЛАР', title: 'Іс-шаралар мен хабарландырулар',
-    lead: 'Отбасылар мен мамандарға арналған Қазақстандағы іс-шаралар және халықаралық онлайн вебинарлар.',
+    kicker: 'ІС-ШАРАЛАР МЕН МҮМКІНДІКТЕР', title: 'Іс-шаралар мен хабарландырулар',
+    lead: 'Отбасылар мен мамандарға арналған Қазақстандағы іс-шаралар және халықаралық онлайн вебинарлар. Өзекті хабарландырулар бірінші көрсетіледі, мерзімі өткендері мұрағатта сақталады.',
+    archiveLabel: 'Өткен іс-шара', archiveNote: 'Хабарландыру мерзімі аяқталды. Сілтеме анықтама үшін сақталған.',
     noTitle: 'Әзірге расталған хабарландыру жоқ',
     noText: 'Афишаны дайындап жатырмыз. Күні, ұйымдастырушысы және ресми сілтемесі тексерілген іс-шаралар ғана жарияланады.',
     illustration: 'Тақырыптық иллюстрация',
     organiserLabel: 'Ұйымдастырушы', audienceLabel: 'Кімге арналған', costLabel: 'Қатысу',
     formatLabel: 'Формат', source: 'Ұйымдастырушы парақшасы',
-    filterLabel: 'Іс-шара түрі', noResults: 'Бұл санатта әзірге өзекті хабарландыру жоқ.',
+    filterLabel: 'Іс-шара түрі', noResults: 'Бұл санатта әзірге хабарландыру жоқ.',
     paginationLabel: 'Іс-шаралар беттері', previousPage: 'Алдыңғы бет', nextPage: 'Келесі бет',
     pageLabel: 'Бет', pageStatus: '{total} іс-шараның {from}-{to} көрсетілген',
     filters: { all: 'Барлығы', webinar: 'Вебинарлар', event: 'Іс-шаралар', course: 'Оқу', announcement: 'Хабарландырулар' },
@@ -51,14 +53,15 @@ const translations: Record<Locale, Copy> = {
     cost: { free: 'Тегін', paid: 'Ақылы', unknown: 'Ұйымдастырушыдан нақтылаңыз' },
   },
   en: {
-    kicker: 'UPCOMING EVENTS', title: 'Events and announcements',
-    lead: 'Events in Kazakhstan and international online webinars for families and professionals.',
+    kicker: 'EVENTS AND OPPORTUNITIES', title: 'Events and announcements',
+    lead: 'Events in Kazakhstan and international online webinars for families and professionals. Current notices appear first, with past events retained in the archive.',
+    archiveLabel: 'Past event', archiveNote: 'This listing has expired. The link is retained for reference.',
     noTitle: 'No confirmed announcements yet',
     noText: 'We are building the noticeboard. Only events with verified dates, organisers and official links will appear.',
     illustration: 'Editorial illustration',
     organiserLabel: 'Organiser', audienceLabel: 'Audience', costLabel: 'Cost',
     formatLabel: 'Format', source: 'Organiser website',
-    filterLabel: 'Event category', noResults: 'No current announcements in this category.',
+    filterLabel: 'Event category', noResults: 'No announcements in this category.',
     paginationLabel: 'Event pages', previousPage: 'Previous page', nextPage: 'Next page',
     pageLabel: 'Page', pageStatus: 'Showing {from}-{to} of {total} events',
     filters: { all: 'All', webinar: 'Webinars', event: 'Events', course: 'Learning', announcement: 'Notices' },
@@ -76,9 +79,10 @@ const announcements = KZ_ANNOUNCEMENTS
   .filter((a) => a.isPublished && a.sourceVerified && /^https:\/\//i.test(a.sourceUrl)
     && /^\d{4}-\d{2}-\d{2}$/.test(a.beginsOn)
     && /^\d{4}-\d{2}-\d{2}$/.test(a.expiresOn)
-    && a.expiresOn >= today && ['ru', 'kk', 'en'].every((l) =>
+    && a.expiresOn >= a.beginsOn && ['ru', 'kk', 'en'].every((l) =>
       Boolean(a.title[l as Locale]?.trim() && a.summary[l as Locale]?.trim() && a.organiser[l as Locale]?.trim())))
-  .sort((a, b) => a.beginsOn.localeCompare(b.beginsOn));
+  .sort((a, b) => Number(a.expiresOn < today) - Number(b.expiresOn < today)
+    || b.beginsOn.localeCompare(a.beginsOn) || a.id.localeCompare(b.id));
 const dateFormat = new Intl.DateTimeFormat(locale === 'ru' ? 'ru-KZ' : locale === 'kk' ? 'kk-KZ' : 'en-GB', {
   day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Almaty',
 });
@@ -104,7 +108,7 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
 
     <div class="home-v2__event-list" data-event-list hidden={announcements.length === 0}>
       {announcements.map((event) => (
-        <article class="home-v2__event" data-event-id={event.id} data-event-kind={event.kind} data-event-expires={event.expiresOn}>
+        <article class="home-v2__event" data-event-id={event.id} data-event-kind={event.kind} data-event-begins={event.beginsOn} data-event-expires={event.expiresOn} data-event-state={event.expiresOn < today ? 'archived' : 'current'}>
           <figure class:list={[
             'home-v2__event-media',
             event.imageKind === 'official-brand' && 'home-v2__event-media--brand',
@@ -125,9 +129,11 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
               <span class="home-v2__event-audience">{t.audience[event.audience]}</span>
               <span class="home-v2__event-pill">{t.format[event.format]}</span>
               <span class:list={['home-v2__event-pill', event.cost === 'free' && 'home-v2__event-pill--free']}>{t.cost[event.cost]}</span>
+              <span class="home-v2__event-pill" data-event-archive-label hidden={event.expiresOn >= today}>{t.archiveLabel}</span>
             </div>
             <h3><a href={event.sourceUrl} rel="external noopener noreferrer" target="_blank">{event.title[locale]}</a></h3>
             <p class="home-v2__event-summary">{event.summary[locale]}</p>
+            <p class="home-v2__event-summary" data-event-archive-note hidden={event.expiresOn >= today}>{t.archiveNote}</p>
             <div class="home-v2__event-bottom">
               <span><strong>{t.organiserLabel}:</strong> {event.organiser[locale]}</span>
               <time datetime={event.beginsOn}>{dateFormat.format(new Date(event.beginsOn + 'T12:00:00Z'))}</time>
@@ -181,8 +187,19 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
       const today = new Intl.DateTimeFormat('sv-SE', {
         timeZone: 'Asia/Almaty', year: 'numeric', month: '2-digit', day: '2-digit',
       }).format(new Date());
-      const fresh = cards.filter(card => (card.dataset.eventExpires ?? '') >= today);
-      const matched = fresh.filter(card => active === 'all' || card.dataset.eventKind === active);
+      for (const card of cards) {
+        const archived = (card.dataset.eventExpires ?? '') < today;
+        card.dataset.eventState = archived ? 'archived' : 'current';
+        for (const element of card.querySelectorAll<HTMLElement>('[data-event-archive-label], [data-event-archive-note]')) element.hidden = !archived;
+      }
+      const ordered = [...cards].sort((a, b) =>
+        Number(a.dataset.eventState === 'archived') - Number(b.dataset.eventState === 'archived')
+        || (b.dataset.eventBegins ?? '').localeCompare(a.dataset.eventBegins ?? '')
+        || (a.dataset.eventId ?? '').localeCompare(b.dataset.eventId ?? ''));
+      if (list && ordered.some((card, index) => list.children[index] !== card)) {
+        for (const card of ordered) list.appendChild(card);
+      }
+      const matched = ordered.filter(card => active === 'all' || card.dataset.eventKind === active);
       const totalPages = Math.ceil(matched.length / pageSize);
       currentPage = Math.max(1, Math.min(currentPage, totalPages || 1));
       const firstIndex = (currentPage - 1) * pageSize;
@@ -192,10 +209,10 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
       });
 
       if (list) list.hidden = matched.length === 0;
-      if (empty) empty.hidden = fresh.length !== 0;
-      if (noMatches) noMatches.hidden = fresh.length === 0 || matched.length !== 0;
+      if (empty) empty.hidden = cards.length !== 0;
+      if (noMatches) noMatches.hidden = cards.length === 0 || matched.length !== 0;
       for (const filter of filters) {
-        filter.hidden = fresh.length === 0;
+        filter.hidden = cards.length === 0;
         filter.setAttribute('aria-pressed', String(filter.dataset.eventFilter === active));
       }
       if (pagination) pagination.hidden = totalPages <= 1;

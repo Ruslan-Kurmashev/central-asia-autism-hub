@@ -3,7 +3,8 @@ import type { Locale } from '../site.config';
 /** Verified Kazakhstan and international online announcements only. Never publish unverified
  * dates, organisers, registration links or translations.
  * ISO dates follow the Asia/Almaty calendar; expiresOn is the final useful day.
- * The homepage suppresses expired records at build and on the visitor's device.
+ * Published verified records remain visible after expiry with an archive label.
+ * Expiry describes the listing's useful period, not proof that the event took place.
  */
 export type AnnouncementKind = 'webinar' | 'event' | 'course' | 'announcement';
 export type AnnouncementAudience = 'parents' | 'professionals' | 'everyone';

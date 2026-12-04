@@ -169,22 +169,47 @@ try {
         verify(toggled.open&&toggled.visible,marker+': mobile navigation did not open');
       }
       await screenshot(locale,width);
-      if(width===360){
+      {
         const eventTest=await evaluate(()=>{
           const board=document.querySelector('[data-events-board]');
           const webinar=board?.querySelector('[data-event-filter="webinar"]');
           const all=board?.querySelector('[data-event-filter="all"]');
           if(!board||!webinar||!all)return {present:false};
+          const cards=[...board.querySelectorAll('[data-event-kind]')];
+          const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Almaty',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+          const expected=[...cards].sort((a,b)=>Number(a.dataset.eventExpires<today)-Number(b.dataset.eventExpires<today)||b.dataset.eventBegins.localeCompare(a.dataset.eventBegins)||a.dataset.eventId.localeCompare(b.dataset.eventId));
+          const correctOrder=cards.every((card,i)=>card===expected[i]);
+          const correctStates=cards.every(card=>{
+            const archived=card.dataset.eventExpires<today;
+            return card.dataset.eventState===(archived?'archived':'current') && card.querySelector('[data-event-archive-label]')?.hidden===!archived && card.querySelector('[data-event-archive-note]')?.hidden===!archived;
+          });
+          const visibleIds=()=>[...board.querySelectorAll('[data-event-kind]')].filter(el=>!el.hidden).map(el=>el.dataset.eventId);
+          const initial=visibleIds();
+          const visited=[];
+          const next=board.querySelector('[data-event-next]');
+          const prev=board.querySelector('[data-event-prev]');
+          const pageCount=Math.ceil(cards.length/3);
+          for(let page=1;page<=pageCount;page++){
+            visited.push(visibleIds());
+            if(page<pageCount)next?.click();
+          }
+          const lastDisabled=Boolean(next?.disabled);
+          prev?.click();
+          const backWorks=pageCount<=1 || JSON.stringify(visibleIds())===JSON.stringify(visited[pageCount-2]);
           webinar.click();
           const active=webinar.getAttribute('aria-pressed');
           const visible=[...board.querySelectorAll('[data-event-kind]')].filter(el=>!el.hidden);
           const types=visible.map(el=>el.dataset.eventKind);
           all.click();
-          return {present:true,active,types,all:all.getAttribute('aria-pressed')};
+          return {present:true,active,types,all:all.getAttribute('aria-pressed'),correctOrder,correctStates,initial,visited,lastDisabled,backWorks,total:cards.length,expected:expected.map(card=>card.dataset.eventId),reset:visibleIds(),archiveCount:cards.filter(card=>card.dataset.eventState==='archived').length};
         });
         verify(eventTest.present&&eventTest.active==='true'&&eventTest.all==='true',
           marker+': event category controls do not react');
         verify(eventTest.types?.every(x=>x==='webinar'),marker+': event filter shows another event type');
+        verify(eventTest.total===11&&eventTest.correctOrder&&eventTest.correctStates,marker+': archive missing, incorrect order or date labels');
+        verify(eventTest.visited?.every(page=>page.length<=3)&&JSON.stringify(eventTest.visited.flat())===JSON.stringify(eventTest.expected),marker+': pagination must expose every current and archived notice once');
+        verify(eventTest.lastDisabled&&eventTest.backWorks&&JSON.stringify(eventTest.reset)===JSON.stringify(eventTest.initial),marker+': archive pagination navigation or filter reset broken');
+        console.log('USER_JOURNEY_EVENT_ARCHIVE '+marker+' '+JSON.stringify(eventTest));
       }
       // Static catalogue and in-browser filtering across all three languages.
       await navigate(base+'/kz/'+locale+'/learning/',width);
