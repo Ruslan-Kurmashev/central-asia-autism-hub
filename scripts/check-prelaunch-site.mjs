@@ -130,15 +130,15 @@ for (const lang of locales) {
   check(!html.includes('aba-kurs.com/services/course/106268'), id + ': unverified course must not appear in the archive');
   check(eventCards.length === expectedEvents.length,
     id + ': expected ' + expectedEvents.length + ' published verified events including archive, found ' + eventCards.length);
-  const rendered = eventCards.map(([tag]) => ({
+  const renderedEvents = eventCards.map(([tag]) => ({
     id: tag.match(/data-event-id="([^"]+)"/)?.[1],
     begins: tag.match(/data-event-begins="([^"]+)"/)?.[1] ?? '',
     expires: tag.match(/data-event-expires="([^"]+)"/)?.[1] ?? '',
     state: tag.match(/data-event-state="([^"]+)"/)?.[1],
   }));
-  check(rendered.every(row => row.begins && row.expires && row.state === (row.expires < todayInKazakhstan ? 'archived' : 'current')), id + ': event archive state incorrect');
-  const ordered = [...rendered].sort((a,b) => Number(a.state === 'archived') - Number(b.state === 'archived') || b.begins.localeCompare(a.begins) || (a.id ?? '').localeCompare(b.id ?? ''));
-  check(JSON.stringify(rendered) === JSON.stringify(ordered), id + ': current events must precede archived events, newest first within each group');
+  check(renderedEvents.every(row => row.begins && row.expires && row.state === (row.expires < todayInKazakhstan ? 'archived' : 'current')), id + ': event archive state incorrect');
+  const ordered = [...renderedEvents].sort((a,b) => Number(a.state === 'archived') - Number(b.state === 'archived') || b.begins.localeCompare(a.begins) || (a.id ?? '').localeCompare(b.id ?? ''));
+  check(JSON.stringify(renderedEvents) === JSON.stringify(ordered), id + ': current events must precede archived events, newest first within each group');
   check((html.match(/data-event-archive-label(?:[\s=>])/g) || []).length === expectedEvents.length, id + ': every card must have a localized archive label');
   for (const [, organiserDomain, imageFilename] of expectedEvents) {
     check(html.includes(organiserDomain) && html.includes(imageFilename),
