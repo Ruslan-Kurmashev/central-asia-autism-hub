@@ -1718,3 +1718,15 @@ Owner approved this article revision for publication. Source pages, creators and
 | `parent-psychological-assessment-8654102.jpg` | Mikhail Nilov | https://www.pexels.com/photo/a-child-receiving-a-counseling-8654102/ | Consultation context |
 | `parent-psychological-emotion-cards-7447266.jpg` | Gustavo Fring | https://www.pexels.com/photo/photograph-of-a-therapist-showing-emotions-to-a-child-7447266/ | Emotion discussion |
 | `parent-psychological-reading-earphones-12886809.jpg` | Mizuno K | https://www.pexels.com/photo/boy-in-shirt-with-earphones-12886809/ | Individual preferences and information access |
+
+### 2026-12-04: cognitive behavioral therapy article
+
+Owner approved this article revision for publication. Source pages, creators and Pexels licensing were checked during editorial preparation: https://www.pexels.com/license/. These are neutral stock illustrations, not patient photographs or evidence of any diagnosis or intervention effect. All five IDs were absent from the source registry and download list before this change. Direct JPEG acquisition and rendered appearance remain subject to normal CI and visual QA. Preserve the old cover.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-cbt-consultation-3958416.jpg` | Polina Zimmerman | https://www.pexels.com/photo/young-woman-talking-with-therapist-3958416/ | Consultation context, cover |
+| `parent-cbt-discussion-23495751.jpg` | Vitaly Gariev | https://www.pexels.com/photo/two-people-sitting-in-a-living-room-talking-23495751/ | Discussion |
+| `parent-cbt-session-notes-7176323.jpg` | SHVETS production | https://www.pexels.com/photo/crop-counselor-writing-in-diary-while-talking-to-patient-7176323/ | Session notes |
+| `parent-cbt-written-materials-7694988.jpg` | Ksenia Chernaya | https://www.pexels.com/photo/a-teenager-writing-on-a-paper-7694988/ | Written materials |
+| `parent-cbt-bus-32178982.jpg` | Allan Carvalho | https://www.pexels.com/photo/young-man-listening-to-music-on-a-bus-ride-32178982/ | Everyday travel goal |
