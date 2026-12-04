@@ -206,7 +206,7 @@ try {
         verify(eventTest.present&&eventTest.active==='true'&&eventTest.all==='true',
           marker+': event category controls do not react');
         verify(eventTest.types?.every(x=>x==='webinar'),marker+': event filter shows another event type');
-        verify(eventTest.total===11&&eventTest.correctOrder&&eventTest.correctStates,marker+': archive missing, incorrect order or date labels');
+        verify(eventTest.total===12&&eventTest.correctOrder&&eventTest.correctStates,marker+': archive missing, incorrect order or date labels');
         verify(eventTest.visited?.every(page=>page.length<=3)&&JSON.stringify(eventTest.visited.flat())===JSON.stringify(eventTest.expected),marker+': pagination must expose every current and archived notice once');
         verify(eventTest.lastDisabled&&eventTest.backWorks&&JSON.stringify(eventTest.reset)===JSON.stringify(eventTest.initial),marker+': archive pagination navigation or filter reset broken');
         console.log('USER_JOURNEY_EVENT_ARCHIVE '+marker+' '+JSON.stringify(eventTest));

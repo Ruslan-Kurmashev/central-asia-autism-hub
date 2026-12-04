@@ -120,6 +120,7 @@ for (const lang of locales) {
     ['2026-11-02', 'iro18.ru/announce-events/view.php', 'parent-development-shape-sorter.jpg'],
     ['2026-11-10', 'mgppu.ru/project/305/news/18234', 'kz-help-005.jpg'],
     ['2026-12-05', 'uchmet.ru/events/item/4216544', 'parent-communication-cards.jpg'],
+    ['2026-12-27', 'uchmet.ru/events/item/4224351', 'parent-special-educator-classroom.jpg'],
     ['2026-11-18', 'autism.org/webinar/using-multimodal-communication', 'event-ari-gestures-sign-language.jpg'],
     ['2026-12-02', 'autism.org/webinar/2026-research-updates-gi-symptoms-behavior', 'event-ari-gi-anatomical-model.jpg'],
   ];

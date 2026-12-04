@@ -455,4 +455,38 @@ export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
     isPublished: true,
     sourceVerified: true,
   },
+  {
+    "id": "uchmet-inclusive-preschool-support-2026-12-27",
+    "kind": "webinar",
+    "audience": "professionals",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2026-12-27",
+    "expiresOn": "2026-12-27",
+    "title": {
+      "ru": "Психолого-педагогическое сопровождение детей с ОВЗ в инклюзивном дошкольном образовании",
+      "kk": "Инклюзивті мектепке дейінгі білім беруде ерекше білім беру қажеттіліктері бар балаларды психологиялық-педагогикалық қолдау",
+      "en": "Psychological and educational support for children with additional learning needs in inclusive preschool education"
+    },
+    "summary": {
+      "ru": "27 декабря, 12:00-13:30 по Москве (14:00-15:30 в Казахстане). Вебинар о взаимодействии специалистов, организации образовательной среды и работе с семьями в дошкольных группах с учётом российских образовательных стандартов. Прямой эфир бесплатный, сертификат (200 рублей) и доступ к записи платные. Язык русский. Условия регистрации из Казахстана уточняйте у организатора.",
+      "kk": "27 желтоқсан, Мәскеу уақытымен 12:00-13:30 (Қазақстанда 14:00-15:30). Ресейдің білім беру стандарттары аясында мектепке дейінгі топтардағы мамандардың өзара жұмысы, білім беру ортасын ұйымдастыру және отбасылармен жұмыс туралы вебинар. Тікелей эфир тегін, сертификат (200 рубль) пен бейнежазбаға қол жеткізу ақылы. Тілі орысша. Қазақстаннан тіркелу шарттарын ұйымдастырушыдан нақтылаңыз.",
+      "en": "27 December, 12:00-13:30 Moscow time (14:00-15:30 Kazakhstan time). A webinar on staff collaboration, educational environments and working with families in preschool groups, in the context of Russian education standards. Live attendance is free. The certificate (RUB 200) and recording access are paid. In Russian. Confirm registration from Kazakhstan with the organiser."
+    },
+    "organiser": {
+      "ru": "УчМет / Издательство «Учитель»",
+      "kk": "УчМет / «Учитель» баспасы",
+      "en": "UchMet / Uchitel Publishing House"
+    },
+    "sourceUrl": "https://www.uchmet.ru/events/item/4224351/",
+    "imageSrc": "images/editorial/photos/parent-special-educator-classroom.jpg",
+    "imageAlt": {
+      "ru": "Тематическая стоковая фотография Pexels: педагог и дети занимаются за столом. Не фотография вебинара.",
+      "kk": "Pexels тақырыптық сток фотосуреті: педагог пен балалар үстел басында сабақ өткізіп жатыр. Вебинардың фотосуреті емес.",
+      "en": "Illustrative Pexels stock photograph of a teacher and children learning around a table, not a photograph of the webinar."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
 ];

@@ -11,3 +11,9 @@ All event graphics are visually relevant to the named event. Editorial photos ar
 The Beyim photograph is stored directly in the repository, not fetched from Pexels. It is shown unlabelled in the image area, with descriptive alternative text clarifying that the image is illustrative and not an official photo of the course. The former Pexels image is no longer part of the site image registry.
 
 The supplied SATR logo is a local version-controlled SVG, not a stock photograph or a graphic invented by the editor. It is presented uncropped on a pale background. The old SATR audience stock photograph is no longer used or downloaded.
+
+## 4 December 2026 addition
+
+| Event | Image shown | Provenance |
+| --- | --- | --- |
+| UchMet inclusive preschool support webinar, 27 December 2026 | `public/images/editorial/photos/parent-special-educator-classroom.jpg` | Existing Pexels photo 8923153 by Mikhail Nilov, https://www.pexels.com/photo/a-woman-sitting-by-the-table-with-children-8923153/, https://www.pexels.com/license/ checked 2026-12-04. The existing sync script provides this file. Illustrative classroom scene, not event participants, a clinical setting or endorsement. Already used as an article illustration, not on another current event card. |
