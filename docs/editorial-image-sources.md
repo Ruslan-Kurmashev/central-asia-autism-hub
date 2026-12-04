@@ -1706,3 +1706,15 @@ Owner requested a different photograph not already used in the project. Replaced
 ### 2026-12-04: movement subgroup duplicate removal
 
 Owner requested the final corrections across all four Russian movement articles. Replace the repeated balance photograph only in section 5 of `physical-therapy-physiotherapy.md` with `photos/parent-pt-movement-demonstration-6951998.jpg`, Artem Podrez, Pexels 6951998: https://www.pexels.com/photo/a-woman-and-boy-doing-exercise-together-6951998/. Source listing describes a woman and boy exercising indoors. Pexels license: https://www.pexels.com/license/ (checked 2026-12-04). Illustrates adult demonstration of movement, not a medical procedure or diagnosis. ID absent from previous registry and downloader. Keep historical attribution and the original balance photograph in the overview. The new JPEG must pass existing download validation. Added missing inline credits in the LFK article, no other asset changed.
+
+### 2026-12-04: psychological and mental health support article
+
+Owner approved this article revision for publication. Source pages, creators and Pexels licensing were checked during editorial preparation: https://www.pexels.com/license/ and https://www.pexels.com/terms-of-service/. These are neutral stock illustrations, not patient photographs or evidence of any diagnosis or intervention effect. All five IDs were absent from the source registry and download list before this change. Direct JPEG acquisition and rendered appearance remain subject to normal CI and visual QA. Preserve the old cover because other articles use it.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-psychological-consultation-4100661.jpg` | cottonbro studio | https://www.pexels.com/photo/man-in-black-suit-jacket-sitting-on-brown-wooden-armchair-4100661/ | Consultation context, cover |
+| `parent-psychological-family-talk-7055095.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/a-daughter-and-her-mother-talking-7055095/ | Family discussion |
+| `parent-psychological-assessment-8654102.jpg` | Mikhail Nilov | https://www.pexels.com/photo/a-child-receiving-a-counseling-8654102/ | Consultation context |
+| `parent-psychological-emotion-cards-7447266.jpg` | Gustavo Fring | https://www.pexels.com/photo/photograph-of-a-therapist-showing-emotions-to-a-child-7447266/ | Emotion discussion |
+| `parent-psychological-reading-earphones-12886809.jpg` | Mizuno K | https://www.pexels.com/photo/boy-in-shirt-with-earphones-12886809/ | Individual preferences and information access |
