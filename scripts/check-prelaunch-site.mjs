@@ -106,7 +106,7 @@ for (const lang of locales) {
     html.includes('id="materials"') &&
     html.indexOf('id="announcements"') < html.indexOf('id="materials"'),
     id + ': events must appear above the site update feed');
-  const eventCards = [...html.matchAll(/<article\b[^>]*class="home-v2__event"[^>]*data-event-kind=/g)];
+  const eventCards = [...html.matchAll(/<article\b[^>]*class="home-v2__event"[^>]*data-event-kind="[^"]+"[^>]*>/g)];
   const todayInKazakhstan = new Intl.DateTimeFormat('sv-SE', {
     timeZone: 'Asia/Almaty', year: 'numeric', month: '2-digit', day: '2-digit',
   }).format(new Date());
