@@ -76,6 +76,7 @@ const photos = [
   ['parent-lfk-home-4473622.jpg', '4473622'],
   ['parent-physical-therapy-balance-board.jpg', '30483062'],
   ['parent-pt-stairs-7938058.jpg', '7938058'],
+  ['parent-pt-movement-demonstration-6951998.jpg', '6951998'],
   ['parent-pt-mobility-13731099.jpg', '13731099'],
   ['parent-pt-medical-check-18830315.jpg', '18830315'],
   ['parent-sensory-swing.jpg', '6035613'],

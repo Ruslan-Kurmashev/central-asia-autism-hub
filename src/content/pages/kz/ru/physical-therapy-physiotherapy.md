@@ -20,10 +20,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Конфликт интересов не заявлен."
 publishedAt: "2026-09-30T17:22:00+01:00"
-updatedAt: 2026-12-03
+updatedAt: 2026-12-04
 reviewDueAt: 2027-03-30
 draft: false
-versionNote: "3 декабря 2026: текст адаптирован для родителей, добавлены практические примеры, фотографии и два внешних видеоматериала. Уточнены ограничения доказательств."
 keyPoints:
   - "Физическая терапия помогает решать конкретные проблемы движения и мобильности, но не лечит аутизм."
   - "Не каждому ребёнку с аутизмом нужна физическая терапия."
@@ -154,9 +153,9 @@ Physical Therapy, или Physiotherapy, в англоязычных страна
 | Безопаснее ходить | Задания, подобранные с учётом походки и мобильности |
 | Увереннее пользоваться лестницей | Практику движения по ступеням с необходимой поддержкой |
 
-![Ребёнок проходит по дорожке для равновесия рядом со взрослым.](/central-asia-autism-hub/images/editorial/photos/parent-movement-balance-12689071.jpg)
+![Женщина и мальчик выполняют упражнения вместе в помещении.](/central-asia-autism-hub/images/editorial/photos/parent-pt-movement-demonstration-6951998.jpg)
 
-*Задания на равновесие могут выглядеть как игра. Условия и поддержку подбирают для конкретного ребёнка. Фото: [Vidal Balielo Jr. / Pexels](https://www.pexels.com/photo/child-during-game-12689071/).*
+*Ребёнку может быть проще понять задание, когда взрослый показывает движение. На фото совместная физическая активность, а не клиническая процедура. Фото: [Artem Podrez / Pexels](https://www.pexels.com/photo/a-woman-and-boy-doing-exercise-together-6951998/).*
 
 Чтобы ребёнку было проще участвовать, специалист может показать движение вместо длинной устной инструкции, предложить знакомое упражнение, снизить шум в помещении или дать возможность отдохнуть. Ребёнок должен иметь доступ к привычному способу общения, в том числе [AAC](/kz/ru/parents/aac/), и возможность отказаться от задания.
 
@@ -172,7 +171,7 @@ Physical Therapy, или Physiotherapy, в англоязычных страна
       <span class="article-video-embed__privacy-hint">Внешний плеер YouTube загрузится только после нажатия</span>
     </button>
   </div>
-  <figcaption>Walking up and down steps and stairs, HSE Ireland, серия Move and Grow. Общий материал по развитию навыка у детей, на английском языке. <a href="https://www.youtube.com/watch?v=UgnViAb6sDo" target="_blank" rel="noopener noreferrer external">Открыть оригинал на YouTube</a>.</figcaption>
+  <figcaption>Внешний образовательный материал: Walking up and down steps and stairs, HSE Ireland, серия Move and Grow. Видео на английском языке. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=UgnViAb6sDo" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
 </figure>
 
 ### Пример: развитие крупных движений у маленьких детей
@@ -185,7 +184,7 @@ Physical Therapy, или Physiotherapy, в англоязычных страна
       <span class="article-video-embed__privacy-hint">Внешний плеер YouTube загрузится только после нажатия</span>
     </button>
   </div>
-  <figcaption>Gross motor skills for toddlers, HSE Ireland, серия Move and Grow. Общий материал для родителей маленьких детей, на английском языке. <a href="https://www.youtube.com/watch?v=0xbf4Yi8e5k" target="_blank" rel="noopener noreferrer external">Открыть оригинал на YouTube</a>.</figcaption>
+  <figcaption>Внешний образовательный материал: Gross motor skills for toddlers, HSE Ireland, серия Move and Grow. Видео на английском языке. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=0xbf4Yi8e5k" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
 </figure>
 
 ## 6. Что нужно знать о физиопроцедурах

@@ -20,7 +20,7 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Конфликт интересов не заявлен."
 publishedAt: "2026-09-30T17:22:00+01:00"
-updatedAt: 2026-12-03
+updatedAt: 2026-12-04
 reviewDueAt: 2027-03-30
 draft: false
 keyPoints:
@@ -108,7 +108,7 @@ sources:
 
 ![Врач осматривает ребёнка в медицинском кабинете.](/central-asia-autism-hub/images/editorial/photos/parent-lfk-assessment-5998449.jpg)
 
-*При наличии жалоб или медицинских ограничений сначала важно выяснить их причину. Фото иллюстрирует медицинский осмотр, а не специальную диагностику аутизма.*
+*При наличии жалоб или медицинских ограничений сначала важно выяснить их причину. Фото иллюстрирует медицинский осмотр, а не специальную диагностику аутизма. Фото: [Pavel Danilyuk / Pexels](https://www.pexels.com/photo/a-doctor-examining-a-child-patient-5998449/).*
 
 Если ребёнок свободно двигается, участвует в интересных ему занятиях и не имеет реабилитационной задачи, отдельная ЛФК может не понадобиться. Необычная манера движения сама по себе не требует коррекции.
 
@@ -138,7 +138,7 @@ sources:
 
 ![Дети выполняют упражнения на растяжку в спортивном зале под наблюдением инструктора.](/central-asia-autism-hub/images/editorial/photos/parent-lfk-guided-exercise-7207353.jpg)
 
-*Пример двигательного занятия под наблюдением инструктора. В ЛФК упражнения подбирают индивидуально с учётом медицинских ограничений и целей ребёнка.*
+*Пример двигательного занятия под наблюдением инструктора. В ЛФК упражнения подбирают индивидуально с учётом медицинских ограничений и целей ребёнка. Фото: [cottonbro studio / Pexels](https://www.pexels.com/photo/a-male-physical-education-teacher-coaching-his-students-7207353/).*
 
 Продолжительность занятия, интенсивность, количество повторений и необходимость физической поддержки определяются индивидуально. Если ребёнок пользуется вспомогательными средствами, специалист учитывает и их.
 
@@ -156,7 +156,7 @@ sources:
 
 ![Свёрнутые коврики и гантели в помещении для упражнений.](/central-asia-autism-hub/images/editorial/photos/parent-lfk-exercise-mats.jpg)
 
-*Оборудование подбирают под цель и возможности ребёнка. Само наличие тренажёров не означает, что программа будет эффективной.*
+*Оборудование подбирают под цель и возможности ребёнка. Само наличие тренажёров не означает, что программа будет эффективной. Фото: [Pavel Danilyuk / Pexels](https://www.pexels.com/photo/rolled-yoga-mats-beside-a-pair-of-red-dumbbells-6339731/).*
 
 ### Видео: упражнения для ног
 
@@ -168,7 +168,7 @@ sources:
       <span class="article-video-embed__privacy-hint">Внешний плеер YouTube загрузится только после нажатия</span>
     </button>
   </div>
-  <figcaption>Внешний образовательный материал детской ортопедической службы Oxford University Hospitals NHS Foundation Trust. Видео на английском языке. <a href="https://www.ouh.nhs.uk/paediatricorthopaedics/information/leaflets/" target="_blank" rel="noopener noreferrer external">Страница источника</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=jKca2SaCn24" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
+  <figcaption>Внешний образовательный материал: Level 1 lower limb exercises, Oxford University Hospitals NHS Foundation Trust. Видео на английском языке. <a href="https://www.ouh.nhs.uk/paediatricorthopaedics/information/leaflets/" target="_blank" rel="noopener noreferrer external">Страница источника</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=jKca2SaCn24" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
 </figure>
 
 ### Видео: упражнения для равновесия
@@ -181,7 +181,7 @@ sources:
       <span class="article-video-embed__privacy-hint">Внешний плеер YouTube загрузится только после нажатия</span>
     </button>
   </div>
-  <figcaption>Внешний материал Oxford University Hospitals NHS Foundation Trust о тренировке равновесия. Видео на английском языке. <a href="https://www.ouh.nhs.uk/paediatricorthopaedics/information/leaflets/" target="_blank" rel="noopener noreferrer external">Страница источника</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=vSvr2E8NhyY" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
+  <figcaption>Внешний образовательный материал: Proprioceptive exercises, Oxford University Hospitals NHS Foundation Trust. Видео на английском языке. <a href="https://www.ouh.nhs.uk/paediatricorthopaedics/information/leaflets/" target="_blank" rel="noopener noreferrer external">Страница источника</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=vSvr2E8NhyY" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
 </figure>
 
 Оба видео показывают общие реабилитационные упражнения. Они не разработаны как универсальная программа при аутизме. Не следует копировать нагрузку, повторения или способы поддержки без согласования с лечащим специалистом.
@@ -227,7 +227,7 @@ sources:
 
 ![Мать и дочь выполняют движения вместе в домашней обстановке.](/central-asia-autism-hub/images/editorial/photos/parent-lfk-home-4473622.jpg)
 
-*Дом может быть удобным местом для закрепления уже согласованных со специалистом навыков. На фото обычная совместная физическая активность, а не медицинское занятие.*
+*Дом может быть удобным местом для закрепления уже согласованных со специалистом навыков. На фото обычная совместная физическая активность, а не медицинское занятие. Фото: [Ketut Subiyanto / Pexels](https://www.pexels.com/photo/woman-exercising-with-her-daughter-4473622/).*
 
 Домашние упражнения нужны не всегда. Если они входят в план, попросите специалиста показать безопасное выполнение, объяснить допустимую помощь и признаки, при которых следует прекратить упражнение. При отсутствии полезных изменений стоит обсудить пересмотр цели или программы.
 

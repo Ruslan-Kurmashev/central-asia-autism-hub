@@ -20,10 +20,9 @@ riskLevel: moderate
 disclaimerType: informational
 conflictOfInterest: "Конфликт интересов не заявлен."
 publishedAt: "2026-09-30T17:22:00+01:00"
-updatedAt: 2026-12-02
+updatedAt: 2026-12-04
 reviewDueAt: 2027-03-30
 draft: false
-versionNote: "2 декабря 2026: текст адаптирован для родителей, добавлены практические примеры, стоковые фотографии и два внешних видеопримера. Сохранены исходные научные источники и предупреждения о безопасности."
 keyPoints:
   - "АФК помогает адаптировать физические упражнения, игры и спортивные занятия под возможности ребёнка."
   - "Не каждому ребёнку с аутизмом нужны отдельные занятия АФК."
@@ -148,7 +147,7 @@ sources:
       <span class="article-video-embed__privacy-hint">Внешний плеер YouTube загрузится только после нажатия</span>
     </button>
   </div>
-  <figcaption>Внешний материал программы Young Athletes, Special Olympics Pennsylvania. Видео на английском языке. Дополнительные материалы: <a href="https://resources.specialolympics.org/sports-essentials/young-athletes/balance-and-jumping" target="_blank" rel="noopener noreferrer external">официальная страница программы</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=3vx3sa8g_bw" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
+  <figcaption>Внешний образовательный материал: Young Athletes - Balance and Jumping, Special Olympics Pennsylvania. Видео на английском языке. <a href="https://resources.specialolympics.org/sports-essentials/young-athletes/balance-and-jumping" target="_blank" rel="noopener noreferrer external">Страница источника</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=3vx3sa8g_bw" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
 </figure>
 
 Обратите внимание на способы организации упражнений и используемое оборудование.
@@ -194,7 +193,7 @@ sources:
       <span class="article-video-embed__privacy-hint">Внешний плеер YouTube загрузится только после нажатия</span>
     </button>
   </div>
-  <figcaption>Внешний видеопример Aut Fitness. Источник подбора: <a href="https://autism-frc.ru/life-in-society/sports/1248" target="_blank" rel="noopener noreferrer external">материалы Федерального ресурсного центра МГППУ</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=6qRsA_EZ7T4" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
+  <figcaption>Внешний образовательный материал: Aut Fitness, построение полосы препятствий на занятиях АФК. Источник подбора: ФРЦ МГППУ. <a href="https://autism-frc.ru/life-in-society/sports/1248" target="_blank" rel="noopener noreferrer external">Страница источника</a>. Если плеер недоступен, <a href="https://www.youtube.com/watch?v=6qRsA_EZ7T4" target="_blank" rel="noopener noreferrer external">откройте оригинал на YouTube</a>.</figcaption>
 </figure>
 
 Обратите внимание на последовательность упражнений и то, как разные двигательные действия могут объединяться в одно занятие.
