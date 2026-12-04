@@ -1730,3 +1730,12 @@ Owner approved this article revision for publication. Source pages, creators and
 | `parent-cbt-session-notes-7176323.jpg` | SHVETS production | https://www.pexels.com/photo/crop-counselor-writing-in-diary-while-talking-to-patient-7176323/ | Session notes |
 | `parent-cbt-written-materials-7694988.jpg` | Ksenia Chernaya | https://www.pexels.com/photo/a-teenager-writing-on-a-paper-7694988/ | Written materials |
 | `parent-cbt-bus-32178982.jpg` | Allan Carvalho | https://www.pexels.com/photo/young-man-listening-to-music-on-a-bus-ride-32178982/ | Everyday travel goal |
+
+### 2026-12-04: psychological support article photograph replacements
+
+Two owner-requested visual replacements in sections 3 and 8. Pexels source listings identify the creators and describe the scenes. License: https://www.pexels.com/license/. Use unmodified stock images as illustrations of consultation and individual information-access preferences, without implying a diagnosis or actual treatment. Both source IDs are new to the photo registry and downloader. Historical attributions and existing download entries are retained. The existing CI validates JPEG acquisition. Exact rendered appearance has not yet been checked.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-psychological-consultation-dialogue-7176316.jpg` | SHVETS production | https://www.pexels.com/photo/young-lady-sitting-on-chair-and-speaking-with-crop-anonymous-female-psychologist-in-clinic-7176316/ | Consultation dialogue |
+| `parent-psychological-reading-headphones-5306428.jpg` | Antoni Shkraba | https://www.pexels.com/photo/a-boy-reading-a-book-while-listening-to-music-5306428/ | Individual preferences and information access |

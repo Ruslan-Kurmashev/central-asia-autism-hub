@@ -62,3 +62,7 @@ YAML разобран PyYAML. Запрещённые знаки пунктуац
 ## Release record, 2026-12-04
 
 Owner explicitly approved the supplied revision for publication. The approved text is transferred unchanged except for `draft: false`. Original publication date and route retained. Five licensed photo references registered in the existing downloader. Two pending evidence records added for NICE CG170 and NG225, with actual guideline publication dates and exact frontmatter source notes. Full source-level retraction audit, current Kazakhstan legal text, original JPEG visual inspection and video playback remain unconfirmed. Standard build and browser QA are not bypassed. The CBT article is unchanged in this commit.
+
+## Owner-requested image replacements, 2026-12-04
+
+Replaced the two body photos in sections 3 and 8 with the agreed consultation and reading-with-headphones photographs. Source pages: https://www.pexels.com/photo/young-lady-sitting-on-chair-and-speaking-with-crop-anonymous-female-psychologist-in-clinic-7176316/ and https://www.pexels.com/photo/a-boy-reading-a-book-while-listening-to-music-5306428/. Updated alt text, inline attribution, downloader and provenance ledger. The first publication date, metadata, clinical text, references, remaining photos, and videos are unchanged. The older asset records are retained for attribution history. Direct JPEG acquisition and live rendering still require the normal deployment checks.
