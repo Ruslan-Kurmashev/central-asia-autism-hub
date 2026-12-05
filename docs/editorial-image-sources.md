@@ -1769,3 +1769,11 @@ Owner requested replacement of the portrait-oriented reading photograph (Pexels 
 | Local file in `public/images/editorial/photos/` | Creator | Source | Context |
 | --- | --- | --- | --- |
 | `parent-respite-tea-window-6948152.jpg` | Kampus Production | https://www.pexels.com/photo/a-woman-holding-a-cup-while-looking-out-the-window-6948152/ | Quiet personal time, landscape |
+
+### 2026-12-05: owner-supplied hammock photograph
+
+The owner supplied the exact WebP image in the project conversation and expressly instructed publication in place of the previous inline photograph (Pexels 6948152). Original supplied bytes retained, 800 x 800 pixels, transparent corners, SHA-256 `641d280aa31d508111613a1aec8449f69444594a8dc9f2829c8d43d42d2b6640`. Source: owner-uploaded file `image(20261205-154133).webp`. Publication approved by owner on 2026-12-05. Photographer, original stock source and independent license verification are not established. Do not attribute this image to Pexels or claim project authorship. Neutral illustration of personal rest, not an actual service recipient. No retouching or AI generation. Prior source attribution retained for history, replaced image removed from active downloader.
+
+| Local file | Source | Context |
+| --- | --- | --- |
+| `public/images/editorial/parent-respite-owner-approved-hammock-2026-12-05.webp` | Owner-provided and approved image | Personal rest, reading in a hammock by the sea |

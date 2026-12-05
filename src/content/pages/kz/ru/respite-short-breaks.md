@@ -119,9 +119,9 @@ sources:
 
 Вопросы психологического здоровья взрослых подробнее рассмотрены в статье [«Психологическое благополучие родителей и семьи при аутизме»](/kz/ru/parents/caregiver-wellbeing-support/).
 
-![Женщина в свитере держит чашку и смотрит в окно.](/central-asia-autism-hub/images/editorial/photos/parent-respite-tea-window-6948152.jpg)
+![Человек отдыхает в гамаке у моря и читает книгу.](/central-asia-autism-hub/images/editorial/parent-respite-owner-approved-hammock-2026-12-05.webp)
 
-*Свободное время может быть использовано для отдыха и личных занятий. Фото: [Kampus Production / Pexels](https://www.pexels.com/photo/a-woman-holding-a-cup-while-looking-out-the-window-6948152/).*
+*Свободное время может быть использовано для отдыха и личных занятий.*
 
 ## 2. Какие форматы передышки существуют
 
