@@ -1761,3 +1761,11 @@ Owner approved the Russian article and three exact Pexels source listings. Creat
 | `parent-respite-grandmother-reading-6972642.jpg` | Mikhail Nilov | https://www.pexels.com/photo/a-kid-reading-a-book-with-his-grandmother-6972642/ | Grandmother and child reading, cover |
 | `parent-respite-adult-reading-7034005.jpg` | George Milton | https://www.pexels.com/photo/serious-woman-sitting-on-sofa-and-reading-book-7034005/ | Adult reading during personal time |
 | `parent-respite-shared-play-8535187.jpg` | Ksenia Chernaya | https://www.pexels.com/photo/woman-and-a-girl-playing-with-wooden-blocks-8535187/ | Adult and child playing together |
+
+### 2026-12-05: respite article inline photograph replacement
+
+Owner requested replacement of the portrait-oriented reading photograph (Pexels 7034005). Replacement source lists Kampus Production, a woman wearing a sweater holding a cup by a window, landscape 5390 x 3598. Pexels license checked: https://www.pexels.com/license/. Neutral editorial illustration of personal time, not evidence of diagnosis or service participation. Old attribution retained as history; old entry removed from active downloader. Exact JPEG could not be retrieved locally due to DNS; normal CI download and rendering checks remain required.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-respite-tea-window-6948152.jpg` | Kampus Production | https://www.pexels.com/photo/a-woman-holding-a-cup-while-looking-out-the-window-6948152/ | Quiet personal time, landscape |
