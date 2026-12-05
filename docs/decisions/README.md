@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-05: Regional editorial photography](2026-12-05-regional-editorial-photography.md). Prioritise authentic Kazakhstan and Central Asia photography, context-relevant alternatives and exact image approval before publication.
+
 - [2026-12-04: Two provisional Lada announcements](2026-12-04-lada-provisional-announcements.md). Owner expressly requested all three selected events after disclosure of the remaining uncertainties. The two Lada notices are individually allowed with visible provisional labels, without marking them source-verified.
 
 - [2026-12-04: Permanent announcement archive](2026-12-04-announcement-archive.md). Retain verified published notices after expiry, label them as past events, and paginate the complete chronological list.

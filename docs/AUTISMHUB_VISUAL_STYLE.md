@@ -17,6 +17,14 @@ An AI-generated image is never automatically cleared for publication. The owner'
 
 **Owner-approved exception (25 November 2026):** professional reviews of named international and Kazakhstan documents use the plain national flag of the issuing country in its original proportions. No frame, decoration, labels or extra icons. Sharing a flag within the same jurisdiction is intentional. The introductory methodology article and other content retain their existing cover rules. Flags identify origin, not endorsement or legal applicability.
 
+### 1.1. Mandatory regional relevance for editorial photographs
+
+For all new and replacement photographs in RU, KK and EN, prioritise documented local photography from Kazakhstan and Central Asia. The setting, activity, household or educational environment should be relevant to the intended reader and article. Prefer licensed local photographers and owner-provided originals with clear rights. Do not infer geographical origin or suitability from a person's skin colour or ethnicity.
+
+If an appropriate regional photograph is unavailable, use a relevant neutral object-based photograph, for example books, learning materials or toys, provided it communicates the article's subject. Do not use decorative images solely to fill space. Inspect the exact original image, composition and aspect ratio, verify provenance and rights, and obtain owner approval before publication. Record the approved source and alt text. Do not substitute approved assets without permission.
+
+This standard supplements the existing representation, licensing and accessibility requirements. Authentic documentary images and locked instructional references retain their existing safeguards. Existing images are not automatically replaced.
+
 ## 2. Existing repository references
 
 These are concrete assets already stored in the project and useful for comparison. File existence alone does **not** prove every visual property or character has been finally approved.

@@ -56,6 +56,16 @@ Read only the documents relevant to the task, but read each selected document co
 - Homepage announcements retain all published verified listings after expiry, with localized archive labels, current listings first, newest event start dates first within each group, and three cards per page. Never restore unpublished or unverified records, except the two specifically owner-approved provisional Lada notices dated 9 and 10 December 2026, explicitly labelled as such and retaining sourceVerified=false. This is not a general exception. See `docs/decisions/2026-12-04-announcement-archive.md` and `docs/decisions/2026-12-04-lada-provisional-announcements.md`.
 - The About overview uses actual locale-specific published resource counts, explicit editorial limitations and prospective collaboration options. Do not portray resource counts as impact or confirmed partnerships. Keep the existing Our Team and Our Experts links, profiles and pages unchanged in the 2 December 2026 overview update. See `docs/decisions/2026-12-02-about-positioning.md`.
 
+## Mandatory regional editorial photography
+
+- Apply the regional visual standard to new and replacement editorial photographs across RU, KK and EN.
+- Prioritise authentic, permission-cleared photographs taken in Kazakhstan and Central Asia, with documented provenance wherever available. Prefer locally produced materials and scenes that reflect the relevant family, educational, healthcare and everyday settings.
+- Evaluate regional relevance by documented context, setting and activity, not by assumptions about a person's nationality, ethnicity or skin colour based on appearance.
+- When no suitable regional photograph is available, prefer a meaningful photograph of relevant objects, toys, books or learning materials rather than an unrelated generic portrait.
+- Inspect the exact original image, its composition, aspect ratio, licence, source and alt text. Present the exact proposed photograph for owner approval before publication. Do not silently substitute another photograph.
+- Preserve approved assets, authentic third-party documentary materials and locked instructional references. This rule does not authorise a bulk replacement of existing photographs or override evidence, copyright or accessibility safeguards.
+- See `docs/AUTISMHUB_VISUAL_STYLE.md` and `docs/decisions/2026-12-05-regional-editorial-photography.md`.
+
 ## Mandatory typography and publication law (all changes)
 
 - Use only `--type-*` font-size tokens and `--font-*` family tokens from `src/styles/typography.css` in site CSS and Astro components.
