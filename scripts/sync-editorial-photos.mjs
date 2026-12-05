@@ -154,6 +154,11 @@ const photos = [
   ['research-genetics-lab-pipette.jpg', '8442560'],
   ['research-vaccination-medical-syringe.jpg', '4492048'],
   ['research-sensory-colorful-fidget.jpg', '10412871'],
+  ['parent-caregiver-family-table-7414382.jpg', '7414382'],
+  ['parent-caregiver-counselling-7176320.jpg', '7176320'],
+  ['parent-caregiver-work-family-8188707.jpg', '8188707'],
+  ['parent-caregiver-group-discussion-7176298.jpg', '7176298'],
+  ['parent-caregiver-siblings-play-5692648.jpg', '5692648'],
 ];
 
 function isJpeg(bytes) {

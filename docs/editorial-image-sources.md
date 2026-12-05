@@ -1739,3 +1739,15 @@ Two owner-requested visual replacements in sections 3 and 8. Pexels source listi
 | --- | --- | --- | --- |
 | `parent-psychological-consultation-dialogue-7176316.jpg` | SHVETS production | https://www.pexels.com/photo/young-lady-sitting-on-chair-and-speaking-with-crop-anonymous-female-psychologist-in-clinic-7176316/ | Consultation dialogue |
 | `parent-psychological-reading-headphones-5306428.jpg` | Antoni Shkraba | https://www.pexels.com/photo/a-boy-reading-a-book-while-listening-to-music-5306428/ | Individual preferences and information access |
+
+### 2026-12-05: caregiver and family wellbeing article
+
+Owner approved the revised Russian article and requested publication. Source pages, photographer credits and Pexels licensing checked on 2026-12-05: https://www.pexels.com/license/. Use unmodified stock images as neutral illustrations, not as evidence of diagnosis, actual service recipients or treatment effectiveness. The original cover is retained. The source pages describe all five scenes. Direct local JPEG acquisition failed due to DNS. The established CI downloader validates the exact IDs and JPEG files before deployment; rendered appearance remains to be inspected.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-caregiver-family-table-7414382.jpg` | Kampus Production | https://www.pexels.com/photo/a-family-sitting-at-the-table-7414382/ | Family at home, cover |
+| `parent-caregiver-counselling-7176320.jpg` | SHVETS production | https://www.pexels.com/photo/concentrated-female-psychologist-consulting-patient-in-office-7176320/ | Individual consultation context |
+| `parent-caregiver-work-family-8188707.jpg` | Kampus Production | https://www.pexels.com/photo/a-family-sitting-at-the-table-8188707/ | Family and work |
+| `parent-caregiver-group-discussion-7176298.jpg` | SHVETS production | https://www.pexels.com/photo/female-explaining-problem-in-group-session-7176298/ | Group discussion context, not a specific peer group |
+| `parent-caregiver-siblings-play-5692648.jpg` | Alex Green | https://www.pexels.com/photo/little-cute-asian-siblings-playing-tower-game-with-smiling-grandmother-5692648/ | Children and grandmother playing |
