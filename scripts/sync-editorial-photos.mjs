@@ -163,6 +163,7 @@ const photos = [
   ['parent-respite-shared-play-8535187.jpg', '8535187'],
   ['parent-mediated-father-child-play-7296820.jpg', '7296820'],
   ['parent-mediated-father-child-reading-7677776.jpg', '7677776'],
+  ['parent-mediated-father-son-blocks-7301366.jpg', '7301366'],
 ];
 
 function isJpeg(bytes) {

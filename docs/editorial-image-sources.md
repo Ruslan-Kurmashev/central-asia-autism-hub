@@ -1786,3 +1786,13 @@ Owner approved the Russian revision and two exact Pexels photographs on 2026-12-
 | --- | --- | --- | --- |
 | `parent-mediated-father-child-play-7296820.jpg` | Kaboompics | https://www.pexels.com/photo/a-man-talking-to-his-daughter-while-playing-wooden-toys-on-the-table-7296820/ | Section 3; landscape |
 | `parent-mediated-father-child-reading-7677776.jpg` | PNW Production | https://www.pexels.com/photo/father-reading-a-book-to-his-child-7677776/ | Section 7; portrait |
+
+### 2026-12-05: parent-mediated intervention cover replacement
+
+The owner requested replacement of the close-up puzzle cover and approved the proposed photograph of shared play. The Pexels source page and license were checked on 2026-12-05. Landscape composition (4000 x 2670 according to provider listing). Illustrates ordinary family interaction, not a diagnosis or a particular intervention protocol. The previous asset and historical attribution are retained for other references. Exact JPEG acquisition and rendered appearance remain subject to the existing CI workflow and visual inspection.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-mediated-father-son-blocks-7301366.jpg` | Ksenia Chernaya | https://www.pexels.com/photo/a-man-playing-wooden-toys-with-his-son-7301366/ | Parent and child playing with wooden blocks, cover |
+
+License: https://www.pexels.com/license/.
