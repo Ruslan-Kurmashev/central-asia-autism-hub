@@ -1777,3 +1777,12 @@ The owner supplied the exact WebP image in the project conversation and expressl
 | Local file | Source | Context |
 | --- | --- | --- |
 | `public/images/editorial/parent-respite-owner-approved-hammock-2026-12-05.webp` | Owner-provided and approved image | Personal rest, reading in a hammock by the sea |
+
+### 2026-12-05: parent-mediated intervention article
+
+Owner approved the Russian revision and two exact Pexels photographs on 2026-12-05. Both source cards and exact photo previews were inspected on the provider's download URLs, and the Pexels license was rechecked at https://www.pexels.com/license/. First photo is landscape, second is portrait. No cropping or AI generation. Ordinary family activities only, not a depiction of diagnosed children or a validated intervention protocol. Existing cover retained. Actual JPEG acquisition and rendered browser QA remain subject to the existing CI workflow.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-mediated-father-child-play-7296820.jpg` | Kaboompics | https://www.pexels.com/photo/a-man-talking-to-his-daughter-while-playing-wooden-toys-on-the-table-7296820/ | Section 3; landscape |
+| `parent-mediated-father-child-reading-7677776.jpg` | PNW Production | https://www.pexels.com/photo/father-reading-a-book-to-his-child-7677776/ | Section 7; portrait |
