@@ -1751,3 +1751,13 @@ Owner approved the revised Russian article and requested publication. Source pag
 | `parent-caregiver-work-family-8188707.jpg` | Kampus Production | https://www.pexels.com/photo/a-family-sitting-at-the-table-8188707/ | Family and work |
 | `parent-caregiver-group-discussion-7176298.jpg` | SHVETS production | https://www.pexels.com/photo/female-explaining-problem-in-group-session-7176298/ | Group discussion context, not a specific peer group |
 | `parent-caregiver-siblings-play-5692648.jpg` | Alex Green | https://www.pexels.com/photo/little-cute-asian-siblings-playing-tower-game-with-smiling-grandmother-5692648/ | Children and grandmother playing |
+
+### 2026-12-05: respite and short breaks article
+
+Owner approved the Russian article and three exact Pexels source listings. Creator, subject and Pexels license (https://www.pexels.com/license/) checked on 2026-12-05. These images illustrate ordinary family and personal activities and do not imply an autism diagnosis, receipt of a service, or evidence of effectiveness. Preserve the previous landscape cover file. Download and JPEG validation remain part of the existing CI workflow. Actual rendered images have not yet been inspected.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-respite-grandmother-reading-6972642.jpg` | Mikhail Nilov | https://www.pexels.com/photo/a-kid-reading-a-book-with-his-grandmother-6972642/ | Grandmother and child reading, cover |
+| `parent-respite-adult-reading-7034005.jpg` | George Milton | https://www.pexels.com/photo/serious-woman-sitting-on-sofa-and-reading-book-7034005/ | Adult reading during personal time |
+| `parent-respite-shared-play-8535187.jpg` | Ksenia Chernaya | https://www.pexels.com/photo/woman-and-a-girl-playing-with-wooden-blocks-8535187/ | Adult and child playing together |
