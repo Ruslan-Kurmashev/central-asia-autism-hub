@@ -22,3 +22,13 @@ The supplied SATR logo is a local version-controlled SVG, not a stock photograph
 | Lada family-school mediation webinar, provisionally 10 December 2026 | `public/images/editorial/photos/parent-cbt-discussion-23495751.jpg` | Existing Pexels photo 23495751 by Vitaly Gariev, https://www.pexels.com/photo/two-people-sitting-in-a-living-room-talking-23495751/. General conversation illustration, not an actual mediation meeting. Existing photo sync and documented provenance. |
 
 Both assets use the existing Pexels licence and build-time acquisition process, https://www.pexels.com/license/. No new external image asset or official event poster is claimed.
+
+## 5 December 2026 additions
+
+| Event | Image shown | Provenance |
+| --- | --- | --- |
+| Kozybayev University student conference, 9 December 2026 | `public/images/editorial/photos/research-kz-evidence-gaps-team-meeting.jpg` | Existing Pexels photo 7698802 by Yan Krukau, https://www.pexels.com/photo/coworkers-looking-at-a-laptop-in-a-meeting-7698802/. Illustration of academic exchange, not an event photograph. Existing sync script. |
+| Young Pediatric Researcher 2026, 11 December 2026 | `public/images/editorial/photos/parent-kz-referral-multidisciplinary-team.jpg` | Existing Pexels photo 7800551 by Nadezhda Moryak, https://www.pexels.com/photo/medical-professionals-using-a-laptop-7800551/. Illustration of medical collaboration, not event participants. Existing asset. |
+| Juldyzai inclusive creative education competition, application period 1 December 2026 to 15 January 2027 | `public/images/editorial/article-creative-art.jpg` | Existing Pexels photo 8382363 by Pavel Danilyuk, https://www.pexels.com/photo/full-shot-of-kids-painting-during-an-art-class-8382363/. Illustration of creative education, not competition participants. Existing asset. |
+
+Reused documented photographs under https://www.pexels.com/license/ . No new download, alteration, official poster or event endorsement is claimed. Existing editorial image registry and alt descriptions retained.

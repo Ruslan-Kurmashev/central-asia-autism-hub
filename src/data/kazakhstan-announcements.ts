@@ -563,4 +563,116 @@ export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
     "sourceVerified": false,
     "ownerApprovedProvisional": true
   },
+  {
+    "id": "kozybayev-inclusive-education-conference-2026-12-09",
+    "kind": "event",
+    "audience": "professionals",
+    "format": "hybrid",
+    "cost": "free",
+    "beginsOn": "2026-12-09",
+    "expiresOn": "2026-12-09",
+    "title": {
+      "ru": "Республиканская студенческая конференция «Независимость - моя опора»",
+      "kk": "«Тәуелсіздік - менің тірегім» республикалық студенттік конференциясы",
+      "en": "Republican student conference: Independence is my foundation"
+    },
+    "summary": {
+      "ru": "9 декабря, 10:00, Петропавловск, ул. Пушкина, 86. Научно-практическая конференция о роли образования и педагогической науки в устойчивом развитии страны. Среди направлений - качественное и инклюзивное образование. Для студентов и магистрантов. Очно, заочно и дистанционно. Участие бесплатное. Языки: казахский, русский, английский. Приём материалов до 5 декабря. Возможность участия слушателем уточняйте у организатора.",
+      "kk": "9 желтоқсан, 10:00, Петропавл қаласы, Пушкин көшесі, 86. Елдің тұрақты дамуындағы білім беру мен педагогика ғылымының рөлі туралы ғылыми-практикалық конференция. Бағыттарының бірі - сапалы және инклюзивті білім беру. Студенттер мен магистранттарға арналған. Қатысу нысандары: күндізгі, сырттай және қашықтан. Қатысу тегін. Тілдері: қазақша, орысша, ағылшынша. Материалдар 5 желтоқсанға дейін қабылданады. Тыңдаушы ретінде қатысу мүмкіндігін ұйымдастырушыдан нақтылаңыз.",
+      "en": "9 December, 10:00 Kazakhstan time, Petropavl, 86 Pushkin Street. A scientific and practical conference on education and pedagogical research in sustainable development, including quality and inclusive education. For undergraduate and master's students. In-person, correspondence and remote formats. Free participation. Languages: Kazakh, Russian and English. Materials due by 5 December. Confirm attendance without a presentation with the organiser."
+    },
+    "organiser": {
+      "ru": "Северо-Казахстанский университет имени Манаша Козыбаева",
+      "kk": "Манаш Қозыбаев атындағы Солтүстік Қазақстан университеті",
+      "en": "Manash Kozybayev North Kazakhstan University"
+    },
+    "city": {
+      "ru": "Петропавловск",
+      "kk": "Петропавл",
+      "en": "Petropavl"
+    },
+    "sourceUrl": "https://ku.edu.kz/ru/event/5895",
+    "imageSrc": "images/editorial/photos/research-kz-evidence-gaps-team-meeting.jpg",
+    "imageAlt": {
+      "ru": "Тематическая стоковая фотография Pexels: коллеги обсуждают работу за ноутбуком. Не фотография конференции.",
+      "kk": "Pexels тақырыптық сток фотосуреті: әріптестер ноутбук алдында жұмысты талқылап отыр. Конференцияның фотосуреті емес.",
+      "en": "Illustrative Pexels stock photograph of colleagues discussing work at a laptop, not a conference photograph."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
+  {
+    "id": "kaznmu-young-pediatric-researcher-2026-12-11",
+    "kind": "event",
+    "audience": "professionals",
+    "format": "hybrid",
+    "cost": "free",
+    "beginsOn": "2026-12-11",
+    "expiresOn": "2026-12-11",
+    "title": {
+      "ru": "Международная конференция Young Pediatric Researcher 2026",
+      "kk": "Young Pediatric Researcher 2026 халықаралық конференциясы",
+      "en": "Young Pediatric Researcher 2026 international conference"
+    },
+    "summary": {
+      "ru": "11 декабря, Алматы, ул. Масанчи, 38, корпус № 7, аудитория № 4 (Зал Академиков). Регистрация с 08:00. Научная конференция по педиатрии для студентов, интернов, резидентов и молодых исследователей. Заявлены очный формат и дистанционные технологии. Участие бесплатное, участникам выдаются сертификаты. Приём заявок завершился 26 ноября. Возможность участия слушателем уточняйте у оргкомитета. Отдельная секция по аутизму не подтверждена.",
+      "kk": "11 желтоқсан, Алматы, Масанчи көшесі, 38, № 7 оқу корпусы, № 4 аудитория (Академиктер залы). Тіркеу 08:00-де басталады. Студенттерге, интерндерге, резиденттерге және жас зерттеушілерге арналған педиатрия бойынша ғылыми конференция. Бетпе-бет қатысу және қашықтан технологияларды пайдалану қарастырылған. Қатысу тегін, қатысушыларға сертификаттар беріледі. Өтінім қабылдау 26 қарашада аяқталған. Тыңдаушы ретінде қатысу мүмкіндігін ұйымдастыру комитетінен нақтылаңыз. Аутизм бойынша жеке секция расталмаған.",
+      "en": "11 December, Almaty, 38 Masanchi Street, building 7, auditorium 4 (Academicians' Hall). Registration from 08:00. A paediatric research conference for medical students, interns, residents and early-career researchers. In-person participation and remote technologies are announced. Free participation, with certificates for participants. Applications closed on 26 November. Ask the organising committee whether attendance without a presentation is possible. A dedicated autism session has not been confirmed."
+    },
+    "organiser": {
+      "ru": "КазНМУ имени С. Д. Асфендиярова, Школа педиатрии",
+      "kk": "С. Д. Асфендияров атындағы ҚазҰМУ, Педиатрия мектебі",
+      "en": "Asfendiyarov Kazakh National Medical University, School of Paediatrics"
+    },
+    "city": {
+      "ru": "Алматы",
+      "kk": "Алматы",
+      "en": "Almaty"
+    },
+    "sourceUrl": "https://pediatric.kaznmu.edu.kz/iv-%D0%B5%D0%B6%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F-young-pediatric-researcher-2026/",
+    "imageSrc": "images/editorial/photos/parent-kz-referral-multidisciplinary-team.jpg",
+    "imageAlt": {
+      "ru": "Тематическая стоковая фотография Pexels: медицинские специалисты работают за ноутбуком. Не участники конференции.",
+      "kk": "Pexels тақырыптық сток фотосуреті: медицина мамандары ноутбукпен жұмыс істеп отыр. Конференция қатысушылары емес.",
+      "en": "Illustrative Pexels stock photograph of medical professionals working at a laptop, not conference participants."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
+  {
+    "id": "juldyzai-inclusive-creative-practices-2026-12-01",
+    "kind": "announcement",
+    "audience": "professionals",
+    "format": "online",
+    "cost": "unknown",
+    "beginsOn": "2026-12-01",
+    "expiresOn": "2027-01-15",
+    "title": {
+      "ru": "Juldyzai: республиканский конкурс педагогических практик в инклюзивном творческом образовании",
+      "kk": "Juldyzai: инклюзивті шығармашылық білім беру саласындағы педагогикалық тәжірибелердің республикалық байқауы",
+      "en": "Juldyzai: national competition for teaching practices in inclusive creative education"
+    },
+    "summary": {
+      "ru": "Приём заявок с 1 декабря 2026 года по 15 января 2027 года. Для педагогов и специалистов, обучающих детей с особыми образовательными потребностями музыке, вокалу, хореографии, жестовому исполнению песен и другим творческим дисциплинам. Отправьте описание опыта (600-1200 слов), анкету и согласие на info.juldyzai@bi.group. Ссылка ведёт на официальное объявление управления образования, где размещена ссылка на положение и формы. Сведения о конкурсном взносе не подтверждены. Уточните стоимость у фонда до подачи заявки. Онлайн означает подачу материалов по электронной почте, а не онлайн-мероприятие.",
+      "kk": "Өтінімдер 2026 жылғы 1 желтоқсаннан 2027 жылғы 15 қаңтарға дейін қабылданады. Ерекше білім беру қажеттіліктері бар балаларға музыка, вокал, хореография, әнді ым-ишарамен орындау және басқа шығармашылық пәндерді үйрететін педагогтер мен мамандарға арналған. Тәжірибе сипаттамасын (600-1200 сөз), сауалнаманы және келісімді info.juldyzai@bi.group поштасына жіберіңіз. Сілтеме білім басқармасының ресми хабарландыруына апарады, онда байқау ережесі мен нысандарына сілтеме бар. Қатысу жарнасы туралы ақпарат расталмаған. Өтінім бермес бұрын құнын қордан нақтылаңыз. Онлайн нысан іс-шараның онлайн өтуін емес, материалдарды электрондық пошта арқылы жіберуді білдіреді.",
+      "en": "Applications accepted from 1 December 2026 to 15 January 2027. For educators with experience teaching children with special educational needs music, singing, choreography, signed song performance and other creative subjects. Submit a practice description (600-1200 words), participant form and consent to info.juldyzai@bi.group. The official education department notice links to the rules and forms. A competition fee has not been confirmed. Check the cost with the foundation before applying. Online refers to submission by email, not an online event."
+    },
+    "organiser": {
+      "ru": "Корпоративный фонд «BI Жұлдызай»",
+      "kk": "«BI Жұлдызай» корпоративтік қоры",
+      "en": "BI Juldyzai Corporate Foundation"
+    },
+    "sourceUrl": "https://www.gov.kz/org/karaganda-bilim/press/news/details/1343052?lang=ru",
+    "imageSrc": "images/editorial/article-creative-art.jpg",
+    "imageAlt": {
+      "ru": "Тематическая стоковая фотография Pexels: дети рисуют на творческом занятии. Не фотография конкурса.",
+      "kk": "Pexels тақырыптық сток фотосуреті: балалар шығармашылық сабақта сурет салып отыр. Байқаудың фотосуреті емес.",
+      "en": "Illustrative Pexels stock photograph of children painting in an art class, not a competition photograph."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
 ];
