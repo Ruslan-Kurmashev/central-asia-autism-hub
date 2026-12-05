@@ -1796,3 +1796,13 @@ The owner requested replacement of the close-up puzzle cover and approved the pr
 | `parent-mediated-father-son-blocks-7301366.jpg` | Ksenia Chernaya | https://www.pexels.com/photo/a-man-playing-wooden-toys-with-his-son-7301366/ | Parent and child playing with wooden blocks, cover |
 
 License: https://www.pexels.com/license/.
+
+### 2026-12-05: parent-mediated intervention neutral activity photograph
+
+The owner delegated selection and authorised immediate replacement of the cover. A relevant object-based photograph was selected in accordance with the regional editorial photography standard because a suitable documented local parent-child activity photograph had not been established. The provider listing describes wooden puzzles on a table, landscape 6720 x 4480, credited to Kaboompics. Source page and Pexels licence checked on 2026-12-05. The photograph illustrates materials for shared play, not a prescribed intervention. The original JPEG could not be inspected locally because of network access limitations. Acquisition and rendering remain subject to normal CI and visual QA. No claims about geographical origin are made. Prior attribution retained for history.
+
+| Local file in `public/images/editorial/photos/` | Creator | Source | Context |
+| --- | --- | --- | --- |
+| `parent-mediated-wooden-puzzles-7296635.jpg` | Kaboompics | https://www.pexels.com/photo/photo-of-wooden-puzzles-on-a-white-table-7296635/ | Wooden puzzles for shared play, cover |
+
+License: https://www.pexels.com/license/.

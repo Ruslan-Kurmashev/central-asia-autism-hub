@@ -2,8 +2,8 @@
 title: "Поддержка с участием родителей"
 summary: "Как вместе со специалистом поддерживать коммуникацию, игру и повседневные навыки ребёнка, сохраняя комфорт ребёнка и выполнимую для семьи нагрузку."
 description: "Практическое руководство о поддержке с участием родителей при аутизме: формы помощи, бытовые примеры, научные данные, Stepping Stones Triple P, безопасность, оценка результата и услуги в Казахстане."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/parent-mediated-father-son-blocks-7301366.jpg"
-featuredImageAlt: "Отец и ребёнок вместе играют с деревянными игрушками дома."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/parent-mediated-wooden-puzzles-7296635.jpg"
+featuredImageAlt: "Деревянные головоломки для совместной игры на столе."
 country: kz
 language: ru
 section: parents
