@@ -289,7 +289,7 @@ These documents confirm the history of implementation, but not availability in e
 | What will count as an outcome? | To assess specific changes rather than general promises |
 | When will we review the plan if it is unsuitable? | To avoid continuing ineffective or excessively demanding practice |
 
-[Parent-mediated support (Russian)](/kz/ru/parents/parent-mediated-intervention/)
+[Parent-mediated support](/kz/en/parents/parent-mediated-intervention/)
 
 [Overview of support options (Russian)](/kz/ru/parents/vidy-pomoshchi-i-podderzhki-pri-autizme/)
 
