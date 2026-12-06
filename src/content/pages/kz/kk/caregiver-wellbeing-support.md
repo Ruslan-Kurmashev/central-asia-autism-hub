@@ -8,7 +8,7 @@ section: parents
 topic: approaches-to-support
 slug: caregiver-wellbeing-support
 translationKey: parents-caregiver-wellbeing-support
-translationStatus: pending
+translationStatus: checked
 audience:
 - parents
 - families
@@ -19,11 +19,12 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Мүдделер қақтығысы мәлімделмеген."
+publishedAt: "2026-12-06T14:29:09Z"
 originalPublishedAt: 2026-10-04
 displayPublishedAt: 2026-10-04
 updatedAt: 2026-12-06
 reviewDueAt: 2027-04-04
-draft: true
+draft: false
 keyPoints:
 - "Отбасының әр мүшесінің әл-ауқаты өз алдына қолдау көрсету мақсаты болып табылады."
 - "Психотерапия, психобілім беру, стрессті басқару, өзара қолдау және уақытша күтім көмегі әртүрлі міндеттерді шешеді."

@@ -119,7 +119,7 @@ This help may be needed long before a crisis occurs. For example, one parent may
 
 NICE recommendations on supporting autistic children and young people include assessing family needs, considering short breaks and preparing an emergency plan. These are international recommendations, not a guarantee of access to an equivalent service in Kazakhstan.
 
-The article [Psychological well-being of parents and families of autistic children (Russian)](/kz/ru/parents/caregiver-wellbeing-support/) discusses adults' mental health in more detail.
+The article [Psychological well-being of parents and families of autistic children](/kz/en/parents/caregiver-wellbeing-support/) discusses adults' mental health in more detail.
 
 ![A person resting in a hammock by the sea and reading a book.](/central-asia-autism-hub/images/editorial/parent-respite-owner-approved-hammock-2026-12-05.webp)
 

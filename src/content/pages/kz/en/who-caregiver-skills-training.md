@@ -243,7 +243,7 @@ On 7 May 2026, WHO published an additional Caregiver Well-Being guide for three 
 
 Publication of the official manual does not itself establish that this particular new module is effective for anxiety disorders or depression. It does not replace professional help for conditions requiring medical or psychological assessment.
 
-[Psychological well-being of parents and families (Russian)](/kz/ru/parents/caregiver-wellbeing-support/) and [Respite and short breaks for families](/kz/en/parents/respite-short-breaks/).
+[Psychological well-being of parents and families](/kz/en/parents/caregiver-wellbeing-support/) and [Respite and short breaks for families](/kz/en/parents/respite-short-breaks/).
 
 ## 7. How to tell whether the programme is helping
 

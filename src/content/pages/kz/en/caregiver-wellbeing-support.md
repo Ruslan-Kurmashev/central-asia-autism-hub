@@ -8,7 +8,7 @@ section: parents
 topic: approaches-to-support
 slug: caregiver-wellbeing-support
 translationKey: parents-caregiver-wellbeing-support
-translationStatus: pending
+translationStatus: checked
 audience:
 - parents
 - families
@@ -19,11 +19,12 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
+publishedAt: "2026-12-06T14:29:09Z"
 originalPublishedAt: 2026-10-04
 displayPublishedAt: 2026-10-04
 updatedAt: 2026-12-06
 reviewDueAt: 2027-04-04
-draft: true
+draft: false
 keyPoints:
 - "The wellbeing of each family member is a goal of support in its own right."
 - "Psychotherapy, psychoeducation, stress management, peer support and respite address different needs."

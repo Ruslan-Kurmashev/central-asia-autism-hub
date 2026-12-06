@@ -265,7 +265,7 @@ It can be helpful to practise during activities that are already part of family 
 
 Consider adults' work schedules, the needs of other children, the language of materials, costs, travel and opportunities for rest. If practice requires constant monitoring of every action the child takes, disrupts ordinary interaction or increases stress, discuss a change of format. Declining an excessive workload is not the same as refusing support.
 
-Further reading: [Psychological well-being of parents and families (Russian)](/kz/ru/parents/caregiver-wellbeing-support/) and [Respite and short breaks for families](/kz/en/parents/respite-short-breaks/).
+Further reading: [Psychological well-being of parents and families](/kz/en/parents/caregiver-wellbeing-support/) and [Respite and short breaks for families](/kz/en/parents/respite-short-breaks/).
 
 ![A father and child reading a book together on a sofa.](/central-asia-autism-hub/images/editorial/photos/parent-mediated-father-child-reading-7677776.jpg)
 
