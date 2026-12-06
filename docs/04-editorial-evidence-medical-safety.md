@@ -354,6 +354,10 @@ Substantive content pages should display:
 
 The site must not display a reviewer field when no independent reviewer participated.
 
+### 14.1. Reader-facing content without internal codes (6 December 2026)
+
+Internal project identifiers, intervention matrix codes (such as CRE-001 and TECH-001), internal risk category codes (such as S2), and workflow labels must not appear in public article headings, prose, tables, link labels, metadata displayed to readers, or downloadable educational materials in any language. Keep them in internal registries and technical documentation. Express substantive evidence limitations and safety precautions in ordinary reader-facing language. Preserve recognized clinical or scientific identifiers, source citations, official instrument names, editorial transparency, stable routes, and technical anchor IDs. Apply this rule to new articles, translations and each article review. Do not treat it as a medical evidence change.
+
 ## 15. Future development
 
 External subject-matter, clinical, scientific, legal, language, parent, or autistic reviewers may be added later for selected materials when partnerships, volunteers, or funding become available.

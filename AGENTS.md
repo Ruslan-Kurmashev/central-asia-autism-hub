@@ -93,6 +93,11 @@ Read only the documents relevant to the task, but read each selected document co
 - A source-to-claim registry match or CI pass does not establish human editorial approval. Use `pending` until the responsible reviewer genuinely signs off; run `npm run check:evidence-register` and `npm run check:translation-parity` to check integrity.
 - Keep new or unapproved content at `draft: true`. Do not set `translationStatus: checked` without a real documented check.
 
+## Reader-facing editorial language
+
+- Internal project identifiers, intervention matrix codes (such as CRE-001 and TECH-001), internal risk category codes (such as S2), and workflow labels must not appear in public article headings, prose, tables, link labels, metadata displayed to readers, or downloadable educational materials in any language. Keep them in internal registries and technical documentation. Express substantive evidence limitations and safety precautions in ordinary reader-facing language. Preserve recognized clinical or scientific identifiers, source citations, official instrument names, editorial transparency, stable routes, and technical anchor IDs. Apply this rule to new articles, translations and each article review. Do not treat it as a medical evidence change.
+- See `docs/decisions/2026-12-06-public-content-no-internal-codes.md`.
+
 ## Supplementary resource localization
 
 - For every RU/KK/EN translation, audit linked supplementary resources as well as article text. Translate project-owned downloadable PDF, DOCX, XLSX, worksheets, cards and text-bearing graphics before claiming complete localization. Use verified same-language official external editions and government pages where available. Clearly label the actual language beside a fallback link or download and do not imply that an unverified translation exists. Check audio/subtitle availability, state when unconfirmed, preserve original scientific citations and rights, and record remaining gaps. Never translate or redistribute protected third-party materials without appropriate rights. This rule does not authorize unrelated retroactive edits.

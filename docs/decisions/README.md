@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-06: No internal codes in public content](2026-12-06-public-content-no-internal-codes.md). Keep internal matrix identifiers and risk codes out of reader-facing content in all languages, while retaining practical safety explanations and stable technical identifiers.
+
 - [2026-12-06: Supplementary resource localization](2026-12-06-supplementary-resource-localization.md). Audit downloads and external resource languages as part of article translation, preserve rights and explicitly label unavailable or unconfirmed language versions.
 
 - [2026-12-05: Regional editorial photography](2026-12-05-regional-editorial-photography.md). Prioritise authentic Kazakhstan and Central Asia photography, context-relevant alternatives and exact image approval before publication.
