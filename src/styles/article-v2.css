@@ -2213,3 +2213,42 @@
     margin-bottom: 0;
   }
 }
+
+/* Compact result tables: prioritise the descriptive column, not short numbers.
+   Retain the shared labelled mobile cards and accessible scroll region. */
+@media (min-width: 48.001rem) {
+  .article-v2.parents-article-body .article-v2__body .article-comparison-table-scroll:has(table.article-compact-results) {
+    max-width: min(100%, 42rem);
+  }
+
+  .article-v2.parents-article-body .article-v2__body table.article-compact-results,
+  .article-v2.parents-article-body .article-v2__body .article-comparison-table-scroll table.article-compact-results {
+    width: 100%;
+    min-width: 34rem;
+    max-width: 42rem;
+    table-layout: fixed;
+  }
+
+  .article-v2.parents-article-body .article-v2__body table.article-compact-results :is(th, td):first-child {
+    min-width: 0;
+    width: 56%;
+  }
+
+  .article-v2.parents-article-body .article-v2__body .article-comparison-table-scroll table.article-compact-results :is(th, td):first-child {
+    min-width: 0;
+    width: 56%;
+  }
+
+  .article-v2.parents-article-body .article-v2__body table.article-compact-results thead th:nth-child(2) {
+    width: 17%;
+  }
+
+  .article-v2.parents-article-body .article-v2__body table.article-compact-results thead th:nth-child(3) {
+    width: 27%;
+  }
+
+  .article-v2.parents-article-body .article-v2__body table.article-compact-results tbody td:not(:first-child) {
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+}
