@@ -228,12 +228,12 @@ sources:
 
 Когнитивно-поведенческая терапия (КПТ) помогает работать с мыслями и поведением, связанными с конкретными психологическими трудностями, например с тревогой. Терапия принятия и ответственности (ACT) помогает замечать переживания и выбирать действия, соответствующие собственным ценностям. Принятие переживаний не означает необходимость терпеть насилие или сохранять непосильную нагрузку. Практики осознанности предполагают внимание к текущему опыту, но не требуют подавлять неприятные эмоции.
 
-Для знакомства с навыками управления стрессом можно использовать [иллюстрированное руководство ВОЗ Doing What Matters in Times of Stress](https://www.who.int/publications/i/item/9789240003927). На официальной странице доступны языковые версии, включая русский, и ссылки на аудиоматериалы. Также ВОЗ подготовила видеосерию по управлению стрессом:
+Для знакомства с навыками управления стрессом можно использовать [иллюстрированное руководство ВОЗ Doing What Matters in Times of Stress](https://www.who.int/publications/i/item/9789240003927). На официальной странице доступны языковые версии, включая русский, и ссылки на аудиоматериалы.  [Русское пособие (PDF)](https://www.who.int/docs/default-source/mental-health/sh-2020-rus-3-web.pdf) и [аудиоупражнения на русском языке](https://who.canto.global/b/LKMT4). Также ВОЗ подготовила видеосерию по управлению стрессом:
 
-- [Managing Stress Better: введение](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/how-to-manage-stress-better--introduction-part-2).
-- [Acting on your values: действия в соответствии со своими ценностями](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/acting-on-your-values-tool-4).
+- [Managing Stress Better: введение (страница на английском)](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/how-to-manage-stress-better--introduction-part-2).
+- [Acting on your values: действия в соответствии со своими ценностями (страница на английском)](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/acting-on-your-values-tool-4).
 
-Это общие образовательные материалы, не индивидуальная терапия. Язык и наличие субтитров следует уточнять на странице источника.
+Это общие образовательные материалы, не индивидуальная терапия. Страницы видеоматериалов на английском языке. Язык озвучки и наличие русских или казахских субтитров не подтверждены, их следует уточнить в проигрывателе.
 
 ## 4. Практическая поддержка и распределение обязанностей
 

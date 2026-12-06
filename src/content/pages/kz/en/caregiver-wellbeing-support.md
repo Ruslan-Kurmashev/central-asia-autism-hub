@@ -121,24 +121,24 @@ sources:
 - title: "Mama Pro Public Foundation - Siblings programme"
   url: "https://mamapro.kz/"
   organisation: "Mama Pro Public Foundation"
-  note: "The website describes a 1.5-month psychological support course for siblings and training centres in five cities. This does not establish effectiveness or confirm current enrolment."
+  note: "The website describes a 1.5-month psychological support course for siblings and training centres in five cities. This does not establish effectiveness or confirm current enrolment. Linked source in Russian."
   accessedAt: 2026-12-04
 - title: "Family policy - Family support centres"
   url: "https://www.gov.kz/memleket/entities/fam/activities/1956"
   organisation: "Government portal of the Republic of Kazakhstan"
-  note: "Background information on family policy and family support. Not a current register of available services and admission conditions in each region."
+  note: "Background information on family policy and family support. Not a current register of available services and admission conditions in each region. Linked source in Russian."
   accessedAt: 2026-12-04
 - title: "On approval of standards for the provision of special social services in social protection"
   url: "https://old.adilet.zan.kz/rus/docs/V2300032941"
   organisation: "Adilet legal information system"
   publicationYear: 2023
-  note: "Background legal reference from the source edition. The full current text was not obtained during the update. Eligibility for a specific service, application procedures and current requirements must be checked separately."
+  note: "Background legal reference from the source edition. The full current text was not obtained during the update. Eligibility for a specific service, application procedures and current requirements must be checked separately. Linked source in Russian."
   accessedAt: 2026-10-04
 - title: "On psychological activity"
   url: "https://adilet.zan.kz/rus/docs/Z2600000332"
   organisation: "Adilet legal information system"
   publicationYear: 2026
-  note: "Law No. 332-VIII of 2 July 2026. The official text and commencement provision were located. A complete legal assessment of applicability to particular services was not carried out."
+  note: "Law No. 332-VIII of 2 July 2026. The official text and commencement provision were located. A complete legal assessment of applicability to particular services was not carried out. Linked source in Russian."
   accessedAt: '2026-12-04'
 - title: "Self-harm: assessment, management and preventing recurrence - Recommendations"
   url: "https://www.nice.org.uk/guidance/ng225/chapter/recommendations"
@@ -147,14 +147,14 @@ sources:
   note: "Medical care and psychosocial assessment after self-harm, taking immediate safety and individual needs into account. International guidance."
   accessedAt: 2026-12-04
 - title: "Calling emergency medical services"
-  url: "https://www.gov.kz/services/4016?lang=ru"
+  url: "https://www.gov.kz/services/4016?lang=en"
   organisation: "Government portal of the Republic of Kazakhstan"
   note: "Official description of how to call emergency medical services on 103."
-  accessedAt: '2026-12-04'
+  accessedAt: 2026-12-06
 - title: "Are you ill?"
   url: "https://www.gov.kz/situations/55/199?lang=ru"
   organisation: "Government portal of the Republic of Kazakhstan"
-  note: "103 for emergency medical services, 112 for the unified emergency response number."
+  note: "103 for emergency medical services, 112 for the unified emergency response number. Linked source in Russian."
   accessedAt: 2026-12-04
 - title: Stress
   url: "https://www.who.int/news-room/questions-and-answers/item/stress/"
@@ -174,15 +174,15 @@ sources:
   note: "Video from the Managing Stress Better series about acting in accordance with one's values. Not a substitute for professional help."
   accessedAt: 2026-12-04
 - title: "What assistance do family support centres provide?"
-  url: "https://www.gov.kz/situations/746/intro?lang=ru"
+  url: "https://www.gov.kz/situations/746/intro?lang=en"
   organisation: "Government portal of the Republic of Kazakhstan"
   note: "Description of the purpose of family support centres. Does not confirm the availability of each service for a particular family."
-  accessedAt: '2026-12-04'
+  accessedAt: 2026-12-06
 - title: "Where to seek help in cases of domestic violence in Kazakhstan?"
-  url: "https://www.gov.kz/situations/677/1457?lang=ru"
+  url: "https://www.gov.kz/situations/677/1457?lang=en"
   organisation: "Government portal of the Republic of Kazakhstan"
   note: "Official description of the 111 contact centre for family matters and protection of women's and children's rights. A threat to life requires emergency assistance."
-  accessedAt: '2026-12-04'
+  accessedAt: 2026-12-06
 ---
 When much of the day is spent caring for a child, adults may have little time left for sleep, work, social contact and their own health. Families can seek help before a crisis develops. This article helps you identify the support you need as an adult, share responsibilities and consider the needs of other children in the family.
 
@@ -231,12 +231,12 @@ The format of support depends on what you need. Advice about available services,
 
 Cognitive behavioural therapy (CBT) helps people work with thoughts and behaviours related to specific psychological difficulties, such as anxiety. Acceptance and commitment therapy (ACT) helps people notice their experiences and choose actions consistent with their own values. Accepting experiences does not mean tolerating abuse or continuing an unmanageable workload. Mindfulness involves paying attention to present experience and does not require suppressing unpleasant emotions.
 
-To learn about stress management skills, you can use the [WHO illustrated guide Doing What Matters in Times of Stress](https://www.who.int/publications/i/item/9789240003927). The official page provides language versions, including Russian, and links to audio materials. WHO has also produced a stress management video series:
+To learn about stress management skills, you can use the [WHO illustrated guide Doing What Matters in Times of Stress](https://www.who.int/publications/i/item/9789240003927). The official page provides language versions, including Russian, and links to audio materials.  [English audio exercises](https://who.canto.global/b/UCG20). WHO has also produced a stress management video series:
 
-- [Managing Stress Better: introduction](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/how-to-manage-stress-better--introduction-part-2).
-- [Acting on your values](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/acting-on-your-values-tool-4).
+- [Managing Stress Better: introduction (English page)](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/how-to-manage-stress-better--introduction-part-2).
+- [Acting on your values (English page)](https://www.who.int/southeastasia/news/feature-stories/mental-well-being-resources-for-the-public/acting-on-your-values-tool-4).
 
-These are general educational resources, not individual therapy. Check the source pages for the language and availability of subtitles.
+These are general educational resources, not individual therapy. The video pages are in English. Audio language and Russian or Kazakh subtitles have not been verified. Check the player before use.
 
 ## 4. Practical support and sharing responsibilities
 
@@ -335,7 +335,7 @@ Consider the burden of the programme itself: costs, travel, homework and time ta
 
 If you experience severe anxiety, depressive symptoms, severe insomnia or a marked deterioration in your condition, seek professional assessment as soon as possible. If thoughts of self-harm or suicide arise, do not postpone seeking professional help until the next scheduled session or consultation.
 
-If there is an immediate threat to life or safety, a suicide attempt, serious self-harm, or an adult cannot ensure their own or the child's basic safety, seek emergency assistance. In Kazakhstan, the emergency medical services number is **103** and the unified emergency response number is **112**. [Official information](https://www.gov.kz/situations/55/199?lang=ru).
+If there is an immediate threat to life or safety, a suicide attempt, serious self-harm, or an adult cannot ensure their own or the child's basic safety, seek emergency assistance. In Kazakhstan, the emergency medical services number is **103** and the unified emergency response number is **112**. [Official information (Russian)](https://www.gov.kz/situations/55/199?lang=ru), [English government version](https://beta.egov.kz/situations/55/199?lang=en).
 
 If it is safe to do so, stay with the person in crisis until help arrives. If they are responsible for caring for a child, inform the services and arrange safe alternative care if possible. Following self-harm, physical and mental health assessment is necessary. An ordinary peer support group cannot replace medical care. [NICE recommendations on assessment and care after self-harm](https://www.nice.org.uk/guidance/ng225/chapter/recommendations).
 
@@ -343,14 +343,14 @@ If it is safe to do so, stay with the person in crisis until help arrives. If th
 
 If an adult needs help, they can start by contacting their outpatient clinic to discuss an appropriate route to psychological or medical care. For practical and social difficulties, ask about the options available through the local family support centre and social protection authority. Admission conditions, costs, waiting lists and eligible groups vary.
 
-[Family support centres](https://www.gov.kz/situations/746/intro?lang=ru) work with families facing difficult life circumstances. Ask which consultations and social services are available in your city. The [111 contact centre](https://www.gov.kz/situations/677/1457?lang=ru) provides information and psychological support on family matters and protection of women's and children's rights. It does not replace emergency medical services.
+[Family support centres](https://www.gov.kz/situations/746/intro?lang=en) work with families facing difficult life circumstances. Ask which consultations and social services are available in your city. The [111 contact centre](https://www.gov.kz/situations/677/1457?lang=en) provides information and psychological support on family matters and protection of women's and children's rights. It does not replace emergency medical services.
 
-When choosing a psychologist, ask about their education, qualifications, experience with your difficulty and confidentiality arrangements. Kazakhstan adopted the [Law on Psychological Activity of 2 July 2026, No. 332-VIII](https://adilet.zan.kz/rus/docs/Z2600000332). Check the conditions of a specific service and applicable requirements against the current version of the law and other official documents.
+When choosing a psychologist, ask about their education, qualifications, experience with your difficulty and confidentiality arrangements. Kazakhstan adopted the [Law on Psychological Activity of 2 July 2026, No. 332-VIII (Russian)](https://adilet.zan.kz/rus/docs/Z2600000332). Check the conditions of a specific service and applicable requirements against the current version of the law and other official documents.
 
-The [Mama Pro Foundation website](https://mamapro.kz/) describes psychological support programmes and a separate Siblings course lasting one and a half months. Centres are listed in Astana, Almaty, Ust-Kamenogorsk, Shymkent and Kostanay. This is information about advertised programmes, not an independent assessment of effectiveness or confirmation of current enrolment. Before contacting them, check the schedule, participation conditions and facilitators' training.
+The [Mama Pro Foundation website (Russian)](https://mamapro.kz/) describes psychological support programmes and a separate Siblings course lasting one and a half months. Centres are listed in Astana, Almaty, Ust-Kamenogorsk, Shymkent and Kostanay. This is information about advertised programmes, not an independent assessment of effectiveness or confirmation of current enrolment. Before contacting them, check the schedule, participation conditions and facilitators' training.
 
 In May 2026, WHO released a three-session caregiver wellbeing module as part of the WHO CST family of materials. It can be delivered separately or alongside the main programme. Official availability of the learning materials does not establish the clinical effectiveness of the new module itself. See the [article on WHO Caregiver Skills Training](/kz/en/parents/who-caregiver-skills-training/) for more information.
 
 If the main concern is learning how to interact with and support the child, see [parent-mediated support](/kz/en/parents/parent-mediated-intervention/) and [RUBI Parent Training](/kz/en/parents/rubi-parent-training/). These programmes have their own aims and do not replace support for an adult with a mental disorder.
 
-[Back to the overview of types of support (in Russian)](/kz/ru/parents/vidy-pomoshchi-i-podderzhki-pri-autizme/)
+[Back to the overview of types of support](/kz/en/parents/types-of-autism-support/)

@@ -116,13 +116,13 @@ sources:
     url: "https://old.adilet.zan.kz/rus/docs/V2200029329"
     organisation: "Adilet legal information system / Ministry of Education of the Republic of Kazakhstan"
     publicationYear: 2022
-    note: "Model rules provide for counselling and training of parents and family members at autism centres. The available version reflects 2026 amendments. Individual referral conditions require separate checking."
+    note: "Model rules provide for counselling and training of parents and family members at autism centres. The available version reflects 2026 amendments. Individual referral conditions require separate checking. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "On psychological activity (Russian)"
     url: "https://adilet.zan.kz/rus/docs/Z2600000332"
     organisation: "Adilet legal information system"
     publicationYear: 2026
-    note: "Republic of Kazakhstan Law of 2 July 2026 No. 332-VIII. Current professional and ethical requirements must be considered when psychological support is provided. A full legal audit of individual services has not been conducted."
+    note: "Republic of Kazakhstan Law of 2 July 2026 No. 332-VIII. Current professional and ethical requirements must be considered when psychological support is provided. A full legal audit of individual services has not been conducted. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "Parent-mediated interventions versus usual care in children with autism: A systematic review with meta-analysis and Trial Sequential Analysis"
     url: "https://www.medrxiv.org/content/10.64898/2026.08.06.26357818v1"
@@ -137,10 +137,10 @@ sources:
     note: "42 articles about 29 RCTs in the USA. Parental involvement and ways of supporting it were described inconsistently. Scoping review, not a pooled efficacy estimate."
     accessedAt: 2026-12-05
   - title: "Acceptance of documents for psychological and educational support for children in educational organisations (Russian)"
-    url: "https://www.gov.kz/services/4292?lang=ru"
+    url: "https://www.gov.kz/services/4292?lang=en"
     organisation: "Government portal of the Republic of Kazakhstan"
     note: "Official information page on applying for psychological and educational support and recommendations to parents for practising skills at home. Does not confirm availability of any specific international programme."
-    accessedAt: 2026-12-05
+    accessedAt: 2026-12-06
 ---
 
 When a child is learning to ask for help, choose an activity or manage a transition from one activity to another, some support can become part of everyday family life. A professional helps identify an appropriate approach, demonstrates it to the adult and works with the family to assess whether it benefits the child.
@@ -157,7 +157,7 @@ Parental involvement does not replace professional support. Families can choose 
 
 | Area | Possible goal | Further reading |
 | --- | --- | --- |
-| Social communication and play | Support initiative, joint attention and reciprocal interaction | [Play-based interventions (Russian)](/kz/ru/parents/play-based-interventions/) |
+| Social communication and play | Support initiative, joint attention and reciprocal interaction | [Development, interaction and play](/kz/en/parents/development-interaction-and-play/) |
 | Naturalistic developmental behavioural interventions (NDBI) | Support specific skills in meaningful activities | [NDBI](/kz/en/parents/naturalistic-developmental-behavioral-interventions/) |
 | Caregiver skills training | Improve interaction and support daily living skills | [WHO CST](/kz/en/parents/who-caregiver-skills-training/) |
 | Communication partner training | Make communication more accessible, including through AAC | [Communication partner training](/kz/en/parents/communication-partners-training/) |
@@ -299,7 +299,7 @@ Ask the professional when the plan will be reviewed, what information will be ne
 
 The model rules governing educational organisations provide for counselling and training of parents, legal representatives and family members at support centres for autistic children. Work with families may include consultations, seminars, training and recommendations for home. This is a recognised format of psychological and educational support, not confirmation that a specific international programme is available in every region. [Rules on the Adilet portal (Russian)](https://old.adilet.zan.kz/rus/docs/V2200029329).
 
-You can start by contacting your local psychological, medical and pedagogical consultation service (PMPK), education authority or an operating autism support centre. The [government page on submitting documents for psychological and educational support (Russian)](https://www.gov.kz/services/4292?lang=ru) explains how to apply. Check requirements and availability for the individual child and region.
+You can start by contacting your local psychological, medical and pedagogical consultation service (PMPK), education authority or an operating autism support centre. The [government page on submitting documents for psychological and educational support](https://www.gov.kz/services/4292?lang=en) explains how to apply. Check requirements and availability for the individual child and region.
 
 Ask about the exact name of the approach offered, the age group, the professional's qualifications, the training language, costs, the expected family involvement and how the programme is reviewed. If the service falls within psychological practice, relevant Kazakhstan legal requirements should be taken into account. [Law on Psychological Activity (Russian)](https://adilet.zan.kz/rus/docs/Z2600000332).
 
@@ -307,6 +307,6 @@ Current availability of Stepping Stones Triple P specifically in Kazakhstan coul
 
 [Next: WHO Caregiver Skills Training (CST)](/kz/en/parents/who-caregiver-skills-training/)
 
-[Overview of support options (Russian)](/kz/ru/parents/vidy-pomoshchi-i-podderzhki-pri-autizme/)
+[Overview of support options](/kz/en/parents/types-of-autism-support/)
 
 *This translation was prepared with AI assistance and compared with the Russian source. No independent medical or professional language review was conducted.*

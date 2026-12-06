@@ -301,6 +301,10 @@ The optional translation notice is:
 
 > This translation was prepared with automated assistance and checked by the project editor for consistency with the source version. Please report possible errors to the project contact address.
 
+### 11.1. Supplementary resource localization (6 December 2026)
+
+For every RU/KK/EN translation, audit linked supplementary resources as well as article text. Translate project-owned downloadable PDF, DOCX, XLSX, worksheets, cards and text-bearing graphics before claiming complete localization. Use verified same-language official external editions and government pages where available. Clearly label the actual language beside a fallback link or download and do not imply that an unverified translation exists. Check audio/subtitle availability, state when unconfirmed, preserve original scientific citations and rights, and record remaining gaps. Never translate or redistribute protected third-party materials without appropriate rights. This rule does not authorize unrelated retroactive edits.
+
 ## 12. Corrections, updates, and archiving
 
 - Typographical or formatting errors may be corrected without a public notice.

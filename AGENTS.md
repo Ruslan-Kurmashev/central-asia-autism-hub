@@ -93,6 +93,11 @@ Read only the documents relevant to the task, but read each selected document co
 - A source-to-claim registry match or CI pass does not establish human editorial approval. Use `pending` until the responsible reviewer genuinely signs off; run `npm run check:evidence-register` and `npm run check:translation-parity` to check integrity.
 - Keep new or unapproved content at `draft: true`. Do not set `translationStatus: checked` without a real documented check.
 
+## Supplementary resource localization
+
+- For every RU/KK/EN translation, audit linked supplementary resources as well as article text. Translate project-owned downloadable PDF, DOCX, XLSX, worksheets, cards and text-bearing graphics before claiming complete localization. Use verified same-language official external editions and government pages where available. Clearly label the actual language beside a fallback link or download and do not imply that an unverified translation exists. Check audio/subtitle availability, state when unconfirmed, preserve original scientific citations and rights, and record remaining gaps. Never translate or redistribute protected third-party materials without appropriate rights. This rule does not authorize unrelated retroactive edits.
+- See `docs/decisions/2026-12-06-supplementary-resource-localization.md`.
+
 ## Change workflow
 
 Before editing:

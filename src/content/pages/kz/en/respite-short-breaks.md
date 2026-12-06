@@ -67,45 +67,45 @@ sources:
     url: "https://old.adilet.zan.kz/rus/docs/V2300032875"
     organisation: "Adilet legal information system / Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan"
     publicationYear: 2023
-    note: "Order No. 230 of 22 June 2023. Official materials describe different forms of special social services. The current version, recipient category and conditions need to be checked before applying."
+    note: "Order No. 230 of 22 June 2023. Official materials describe different forms of special social services. The current version, recipient category and conditions need to be checked before applying. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "On approval of the rules for the government service of issuing licences to provide special social services (Russian)"
     url: "https://old.adilet.zan.kz/rus/docs/V2400034655"
     organisation: "Adilet legal information system / Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan"
     publicationYear: 2024
-    note: "Order No. 230 of 28 June 2024. Rules on licensing special social services organisations. The 2026 amendments require checking against the current version."
+    note: "Order No. 230 of 28 June 2024. Rules on licensing special social services organisations. The 2026 amendments require checking against the current version. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "617 organisations providing special social services in Kazakhstan have received state licences (Russian)"
     url: "https://www.gov.kz/org/lspm/press/news/details/1262209?lang=ru"
     organisation: "Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan"
     publicationYear: 2026
-    note: "As of 1 July 2026, 617 licensed organisations were reported. Historical figure for the entire social services system, not a count of autism respite services."
+    note: "As of 1 July 2026, 617 licensed organisations were reported. Historical figure for the entire social services system, not a count of autism respite services. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "625 organisations in Kazakhstan have obtained licences to provide special social services (Russian)"
     url: "https://www.gov.kz/org/turkistan-enbek/press/news/details/1322708?lang=ru"
     organisation: "Government portal of the Republic of Kazakhstan / regional publication of ministry data"
     publicationYear: 2026
-    note: "As of 1 November 2026, 625 organisations had obtained licences: 463 municipal state institutions and 162 non-governmental organisations. Mandatory licensing has applied since 1 January 2025. The figure concerns the entire special social services system."
+    note: "As of 1 November 2026, 625 organisations had obtained licences: 463 municipal state institutions and 162 non-governmental organisations. Mandatory licensing has applied since 1 January 2025. The figure concerns the entire special social services system. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "Special social services (Russian)"
-    url: "https://egov.kz/cms/ru/articles/20services"
+    url: "https://egov.kz/cms/en/articles/20services"
     organisation: "Electronic government of the Republic of Kazakhstan"
     note: "General description of types of special social services and recipient categories. Does not confirm that a separate respite service exists in a particular region."
-    accessedAt: 2026-12-05
+    accessedAt: 2026-12-06
   - title: "Submitting documents for special social services in a home care setting (Russian)"
     url: "https://beta.egov.kz/services/3053?lang=ru"
     organisation: "Electronic government of the Republic of Kazakhstan"
-    note: "Government service for submitting documents for home-based special social services. Check procedures and requirements on the service page."
+    note: "Government service for submitting documents for home-based special social services. Check procedures and requirements on the service page. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "Submitting documents for special social services in medical and social institutions (organisations) (Russian)"
     url: "https://www.gov.kz/services/3052?lang=ru"
     organisation: "Electronic government of the Republic of Kazakhstan"
-    note: "Government service for submitting documents for special social services in institutions. Does not guarantee short-term care."
+    note: "Government service for submitting documents for special social services in institutions. Does not guarantee short-term care. Linked source in Russian."
     accessedAt: 2026-12-05
   - title: "Are you ill? (Russian)"
     url: "https://www.gov.kz/situations/55/199?lang=ru"
     organisation: "Government portal of the Republic of Kazakhstan"
-    note: "103 - emergency medical assistance, 112 - single emergency response number."
+    note: "103 - emergency medical assistance, 112 - single emergency response number. Linked source in Russian."
     accessedAt: 2026-12-05
 ---
 
@@ -213,7 +213,7 @@ If care involves medical procedures that staff are not authorised or trained to 
 
 A sudden deterioration in the child's health, new episodes of self-injury, unusual sleep disturbances, significant pain or refusal to drink and eat requires appropriate medical assessment. Respite may reduce the family's workload but must not delay necessary assessment.
 
-If there is an immediate threat to life or safety in Kazakhstan, call **103** for emergency medical assistance or **112** for emergency response. [Official information (Russian)](https://www.gov.kz/situations/55/199?lang=ru).
+If there is an immediate threat to life or safety in Kazakhstan, call **103** for emergency medical assistance or **112** for emergency response. [Official information (Russian)](https://www.gov.kz/situations/55/199?lang=ru), [English government version](https://beta.egov.kz/situations/55/199?lang=en).
 
 ## 8. How to tell whether respite is helping
 
@@ -254,10 +254,10 @@ To find suitable support:
 4. Ask the individual provider whether it accepts children with the relevant needs, can provide safe care for the required period and requires the parent to be present throughout.
 5. Agree on arrangements for the first visit and how contact with the family will be maintained.
 
-Information on types of social services is available on the [electronic government portal (Russian)](https://egov.kz/cms/ru/articles/20services). The service name, a licence or overall statistics do not establish an individual child's eligibility for a short stay. Check current conditions in official documents and with the local social protection authority.
+Information on types of social services is available on the [electronic government portal](https://egov.kz/cms/en/articles/20services). The service name, a licence or overall statistics do not establish an individual child's eligibility for a short stay. Check current conditions in official documents and with the local social protection authority.
 
 If the family is primarily seeking training in ways to interact with the child rather than a temporary transfer of care, see [Parent-mediated support](/kz/en/parents/parent-mediated-intervention/) and [WHO Caregiver Skills Training](/kz/en/parents/who-caregiver-skills-training/).
 
-[Overview of support options (Russian)](/kz/ru/parents/vidy-pomoshchi-i-podderzhki-pri-autizme/)
+[Overview of support options](/kz/en/parents/types-of-autism-support/)
 
 *This translation was prepared with AI assistance and compared with the Russian source. No independent medical or professional language review was conducted.*

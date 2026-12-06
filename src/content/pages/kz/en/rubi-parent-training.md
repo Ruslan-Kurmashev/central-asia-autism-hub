@@ -85,7 +85,7 @@ sources:
     url: "https://old.adilet.zan.kz/rus/docs/Z2600000332"
     organisation: "Adilet legal information system"
     publicationYear: 2026
-    note: "If RUBI or a similar service is provided within psychological practice in Kazakhstan, qualification, ethical and informed consent requirements apply. Specialist medical care is regulated separately."
+    note: "If RUBI or a similar service is provided within psychological practice in Kazakhstan, qualification, ethical and informed consent requirements apply. Specialist medical care is regulated separately. Linked source in Russian."
     accessedAt: 2026-10-04
   - title: "Behavioral parent training for disruptive behaviors in school-age children with autism: Secondary outcomes of a randomized controlled trial"
     url: "https://pubmed.ncbi.nlm.nih.gov/41718815/"
@@ -201,7 +201,7 @@ A professional examines the circumstances in which behaviour occurs, the observa
 
 One episode cannot establish why the behaviour occurs. Parents can record observations of ordinary situations to discuss with a professional. They should not deliberately provoke dangerous behaviour to identify its cause.
 
-[More about functional behaviour assessment (Russian)](/kz/ru/parents/functional-behavior-assessment/).
+[More about functional behaviour assessment](/kz/en/parents/functional-behavior-assessment-guide/).
 
 ## 5. What can support look like in daily life?
 
@@ -387,10 +387,10 @@ Publicly confirmed availability of the full RUBI Parent Training programme in Ka
 
 [Parent-mediated support](/kz/en/parents/parent-mediated-intervention/)
 
-[Functional behaviour assessment (Russian)](/kz/ru/parents/functional-behavior-assessment/)
+[Functional behaviour assessment](/kz/en/parents/functional-behavior-assessment-guide/)
 
 [Functional communication training](/kz/en/parents/fct-functional-communication-training/)
 
-[Behaviour and learning section (Russian)](/kz/ru/parents/povedenie-i-obuchenie/)
+[Behaviour and learning section](/kz/en/parents/behavior-and-learning-guide/)
 
 *This translation was prepared with AI assistance and compared with the Russian source. No independent medical or professional language review was conducted.*

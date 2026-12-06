@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-06: Supplementary resource localization](2026-12-06-supplementary-resource-localization.md). Audit downloads and external resource languages as part of article translation, preserve rights and explicitly label unavailable or unconfirmed language versions.
+
 - [2026-12-05: Regional editorial photography](2026-12-05-regional-editorial-photography.md). Prioritise authentic Kazakhstan and Central Asia photography, context-relevant alternatives and exact image approval before publication.
 
 - [2026-12-04: Two provisional Lada announcements](2026-12-04-lada-provisional-announcements.md). Owner expressly requested all three selected events after disclosure of the remaining uncertainties. The two Lada notices are individually allowed with visible provisional labels, without marking them source-verified.

@@ -79,7 +79,7 @@ sources:
   url: https://www.gov.kz/memleket/entities/aqmola-edu/press/news/details/689374
   organisation: gov.kz / Akmola Region Department of Education
   publicationYear: 2024
-  note: Official regional source documents training for professionals and parents in an adapted CST version in Kokshetau in January 2024.
+  note: Official regional source documents training for professionals and parents in an adapted CST version in Kokshetau in January 2024. Linked source in Kazakh.
   accessedAt: '2026-10-03'
 - title: 'Caregiver skills training for families of children with developmental delays or disabilities: caregiver well-being'
   url: https://www.who.int/publications/i/item/9789240120983
@@ -171,6 +171,8 @@ WHO published five core CST manuals in 2022 and an additional caregiver well-bei
 | Adaptation and implementation guide (2022) | Planning local adaptation and programme delivery | [Download PDF](https://iris.who.int/server/api/core/bitstreams/5acf950f-e586-456a-b1fc-f348a334c222/content), [WHO publication page](https://www.who.int/publications/i/item/9789240048850) |
 | Facilitators' guide, sessions 1-9 (2022) | Preparing and delivering group meetings | [Download PDF](https://iris.who.int/server/api/core/bitstreams/e8392700-5be1-43dc-a076-4acd167a2359/content), [WHO publication page](https://www.who.int/publications/i/item/9789240048935) |
 | Home visit guide (2022) | Aims and structure of the three visits, planning forms and discussion of difficulties | [Download PDF](https://iris.who.int/server/api/core/bitstreams/ad14be06-1e2e-489e-8fa3-41be2845aabd/content), [WHO publication page](https://www.who.int/publications/i/item/9789240048973) |
+
+The six PDF links are the English editions listed by WHO. A local CST adaptation exists in Kazakhstan, but publicly available official Russian and Kazakh PDFs of these six editions have not been located. Ask a local programme provider which adapted materials are available to participants.
 
 If you are a parent, start with the participants' guide. The facilitator manuals are intended for use alongside specific training and supervision. Reading them independently does not replace facilitator training or individual feedback for families.
 
@@ -271,9 +273,9 @@ The programme should not require removing communication tools, delaying the fulf
 
 On 15 February 2021, the WHO Regional Office for Europe and Kazakhstan's National Mental Health Centre began implementing the programme and training local master trainers. [WHO announcement](https://www.who.int/europe/news/item/05-03-2021-who-europe-launches-caregiver-skills-training-in-kazakhstan-to-support-children-with-neurodevelopmental-delays).
 
-The Ministry of Labour and Social Protection of the Population of Kazakhstan, together with UNICEF, reported training trainers to educate parents. [Official announcement](https://www.gov.kz/memleket/entities/enbek/press/news/details/231431?lang=ru).
+The Ministry of Labour and Social Protection of the Population of Kazakhstan, together with UNICEF, reported training trainers to educate parents. [Official announcement (Russian)](https://www.gov.kz/memleket/entities/enbek/press/news/details/231431?lang=ru).
 
-From 15 to 18 January 2024, a seminar for parents and professionals took place in Kokshetau on the adapted programme 'Баланы дамытуды үйрену' (CST). It was organised at the initiative of the regional psychological, medical and pedagogical consultation service (PMPK), with support from the Bolashak corporate foundation. [Akmola Region Department of Education](https://www.gov.kz/memleket/entities/aqmola-edu/press/news/details/689374).
+From 15 to 18 January 2024, a seminar for parents and professionals took place in Kokshetau on the adapted programme 'Баланы дамытуды үйрену' (CST). It was organised at the initiative of the regional psychological, medical and pedagogical consultation service (PMPK), with support from the Bolashak corporate foundation. [Akmola Region Department of Education (Kazakh)](https://www.gov.kz/memleket/entities/aqmola-edu/press/news/details/689374).
 
 These documents confirm the history of implementation, but not availability in every city as of December 2026. Ask the local PMPK, an autism support centre or another relevant organisation about current enrolment. Check costs, language, eligibility, home visit arrangements and facilitator qualifications. Providing links to the books on AutismHub does not mean the project itself delivers official WHO training.
 
@@ -291,6 +293,6 @@ These documents confirm the history of implementation, but not availability in e
 
 [Parent-mediated support](/kz/en/parents/parent-mediated-intervention/)
 
-[Overview of support options (Russian)](/kz/ru/parents/vidy-pomoshchi-i-podderzhki-pri-autizme/)
+[Overview of support options](/kz/en/parents/types-of-autism-support/)
 
 *This translation was prepared with AI assistance and compared with the Russian source. No independent medical or professional language review was conducted.*
