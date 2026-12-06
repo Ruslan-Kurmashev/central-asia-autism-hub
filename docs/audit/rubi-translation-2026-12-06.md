@@ -1,0 +1,9 @@
+# RUBI translation release - 2026-12-06
+
+- Source: `src/content/pages/kz/ru/rubi-parent-training.md` at `6b5d4b867459cd822acc5af49e426b6e9f4c5fc1`.
+- Scope: full EN and KK translations and localised links from parent-mediated support, within the owner's ongoing multilingual release request.
+- AI-assisted source comparison preserves all section headings and table rows, 15 source records and the full external link set, numerical values, compact results table class, cover and original publication and display dates. Structural assertions also compare numeric tokens and the result percentages with decimal conventions normalised.
+- Medical safety comparison: no new individual treatment instructions. Retained the original distinction between scale change and clinical response, clinical importance threshold, secondary analyses, limitations of telehealth, medical and sensory causes, professional assessment, AAC access, refusal, non-coercion and emergency assessment. Planned Ignoring and Compliance Training remain limited and explicitly qualified, not self-directed protocols. Official commercial manuals link to publisher pages, not unauthorised PDFs.
+- Confirmed existing locale-specific routes for CST, parent-mediated support, AAC and functional communication training. Untranslated destinations remain Russian and are labelled. Russian source and site architecture are unchanged.
+- Checked records AI-assisted comparison to the approved source, not independent human clinical review, professional language certification or a new evidence audit. The translated pages explicitly disclose this limitation. Risk remains moderate and medical disclaimer is preserved.
+- Structural checks were performed before commit. Existing CI and Pages deployment must complete before public availability is claimed.

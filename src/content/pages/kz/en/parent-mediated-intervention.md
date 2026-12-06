@@ -161,7 +161,7 @@ Parental involvement does not replace professional support. Families can choose 
 | Naturalistic developmental behavioural interventions (NDBI) | Support specific skills in meaningful activities | [NDBI](/kz/en/parents/naturalistic-developmental-behavioral-interventions/) |
 | Caregiver skills training | Improve interaction and support daily living skills | [WHO CST](/kz/en/parents/who-caregiver-skills-training/) |
 | Communication partner training | Make communication more accessible, including through AAC | [Communication partner training](/kz/en/parents/communication-partners-training/) |
-| Parenting strategy programmes | Address specific situations that cause difficulties | [RUBI Parent Training (Russian)](/kz/ru/parents/rubi-parent-training/), SSTP |
+| Parenting strategy programmes | Address specific situations that cause difficulties | [RUBI Parent Training](/kz/en/parents/rubi-parent-training/), SSTP |
 
 Programmes may overlap in content but are not interchangeable. Learning to use a communication aid, for example, does not necessarily address sleep problems, and a programme for behavioural difficulties does not guarantee spoken language development.
 
