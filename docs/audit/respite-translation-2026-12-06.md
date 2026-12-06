@@ -1,0 +1,9 @@
+# Respite and short breaks translation release - 2026-12-06
+
+- Source: `src/content/pages/kz/ru/respite-short-breaks.md` at `d6f92b4244c097861c70e2d60ce2ca3e2c4dabab`.
+- Scope: complete EN and KK translations and localised links from CST and parent-mediated support under the owner's ongoing multilingual release request.
+- AI-assisted source comparison preserves all sections, table rows, 13 source records, all external link targets and both inline image paths, including the owner-approved hammock image. Cover path, photo credits, source dates, risk level and medical disclaimer are unchanged. Numeric tokens in the body were compared with decimal conventions normalised.
+- Medical and safeguarding comparison: retained distinction between respite and treatment, high risk of bias, limitations of indirect comparison, consent and refusal, AAC access, individual medical plans, professional competence, emergency response numbers 103 and 112, safeguarding concerns, and caveats about service eligibility and licensing. No new clinical recommendations or new legal claims. Local legal titles are descriptive translations, not authenticated legal translations. The source edition's factual currency and service availability were not independently revalidated.
+- English and Kazakh internal links to CST and parent-mediated support use confirmed published routes. The still untranslated well-being article and overview are explicitly labelled Russian. Existing CST and parent-mediated support pages now link to the same-locale respite page.
+- Checked records the documented AI-assisted source comparison, not independent human clinical review, professional language certification or native-speaker review. Both translated pages disclose this limitation. Original RU text, approved assets and architecture are unchanged.
+- Structural checks performed before commit. Public rendering and publication require the existing CI and Pages workflow.
