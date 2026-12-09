@@ -22,7 +22,7 @@ conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
 updatedAt: 2026-12-09
-versionNote: "9 December 2026: wording on evidence limitations clarified."
+versionNote: "9 December 2026: wording on evidence limitations clarified. 9 December 2026: added practical questions about diet and simplified terminology."
 reviewDueAt: 2027-04-01
 draft: true
 keyPoints:
@@ -74,6 +74,11 @@ sources:
     organisation: "Electronic government of the Republic of Kazakhstan"
     note: "Official free eGov/eLicense service for checking the validity of permits."
     accessedAt: 2026-10-01
+  - title: "What to feed young children"
+    url: "https://www.nhs.uk/baby/weaning-and-feeding/what-to-feed-young-children/"
+    organisation: "NHS"
+    note: "General information on sources of iron, calcium and fibre in children's diets. Used for illustrative dietary questions, not for prescribing diets or supplements."
+    accessedAt: 2026-12-09
 ---
 
 [← Sensory approaches to feeding](/kz/en/parents/sensory-based-feeding-approaches/)
@@ -107,20 +112,19 @@ It is usually helpful to assess:
 3. **Quantity and quality of nutrition.** Whether energy, protein, fats, fibre and key micronutrients are sufficient.
 4. **Supplements.** Which vitamins, minerals, probiotics or other products are already used, their doses and whether ingredients overlap.
 5. **Medical factors.** Allergy, coeliac disease, constipation, reflux, vomiting, pain, medication and other conditions may affect nutrition or requirements.
-6. **Feeding skills and safety.** Coughing, choking or suspected dysphagia cannot be addressed by menu adjustments alone.
+6. **Feeding skills and safety.** Coughing, choking or suspected swallowing difficulties cannot be addressed by menu adjustments alone.
 7. **Feasibility of the plan.** The diet should be manageable for the family and take account of available foods, sensory characteristics and the child's safe foods.
 
 Sometimes a practitioner asks for a food diary over several days. This may provide a better picture of actual intake than trying to remember everything during a consultation.
 
-## Why normal weight does not settle the question
+| What you notice | What to discuss with a practitioner |
+| --- | --- |
+| Very little meat, pulses or other iron-rich foods | Whether the child gets enough iron |
+| No dairy or other calcium sources, including fortified foods | Whether the diet contains enough calcium |
+| Few vegetables, fruits and other fibre sources | Whether the child gets enough fibre |
+| Several vitamin products are used | Whether their ingredients overlap |
 
-Normal or high weight does not automatically mean the diet is nutritionally adequate.
-
-A 2025 meta-analysis included **32 studies and 18,480 children**, including 2,955 autistic children. At group level, autistic children had lower intake of several nutrients, including protein and some vitamins, and lower levels of selected micronutrients, such as vitamin D and folate.
-
-This does not mean every autistic child has these deficiencies. It illustrates why assessment of significant food selectivity should look beyond body weight.
-
-A 2026 systematic review of food selectivity also associated a severely restricted diet with risk of inadequate nutrient intake, while studies differed considerably in definitions and assessment methods.
+These are examples of questions for a consultation, not signs that diagnose a deficiency. Consider the whole diet, including other foods and supplements. Do not remove familiar safe foods or start supplements solely on the basis of this table.
 
 ## Are blood tests needed?
 
@@ -192,6 +196,17 @@ These may include:
 
 Review the plan if the diet becomes more restricted, the child loses weight, constipation, vomiting or pain worsen, supplement side effects occur, or the family cannot maintain the recommendations.
 
+## Warning signs about a service
+
+Be particularly cautious if a practitioner:
+
+- promises to treat or remove autism through diet
+- recommends numerous supplements without clear goals and checking total doses
+- prohibits several major food groups without a medical indication and replacement plan
+- attributes any behaviour to toxins, Candida or a single dietary factor without proper assessment
+- ignores weight loss, pain, vomiting, constipation or swallowing problems
+- cannot explain how benefit will be measured and when recommendations will be reviewed.
+
 ## Who can provide this support in Kazakhstan?
 
 Do not rely solely on a title displayed on a social media profile.
@@ -213,16 +228,15 @@ If the service constitutes medical activity, the organisation's permits can be c
 
 A commercial nutrition course diploma should not automatically be considered equivalent to a regulated medical qualification.
 
-## Warning signs about a service
+## Why normal weight does not settle the question
 
-Be particularly cautious if a practitioner:
+Normal or high weight does not automatically mean the diet is nutritionally adequate.
 
-- promises to treat or remove autism through diet
-- recommends numerous supplements without clear goals and checking total doses
-- prohibits several major food groups without a medical indication and replacement plan
-- attributes any behaviour to toxins, Candida or a single dietary factor without proper assessment
-- ignores weight loss, pain, vomiting, constipation or swallowing problems
-- cannot explain how benefit will be measured and when recommendations will be reviewed.
+A 2025 meta-analysis included **32 studies and 18,480 children**, including 2,955 autistic children. Across the groups studied, autistic children had lower intake of several nutrients, including protein and some vitamins, and lower levels of selected micronutrients, such as vitamin D and folate.
+
+This does not mean every autistic child has these deficiencies. It illustrates why assessment of significant food selectivity should look beyond body weight.
+
+A 2026 systematic review of food selectivity also associated a severely restricted diet with risk of inadequate nutrient intake, while studies differed considerably in definitions and assessment methods.
 
 ## Main point
 
