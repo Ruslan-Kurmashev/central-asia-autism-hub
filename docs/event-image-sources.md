@@ -32,3 +32,14 @@ Both assets use the existing Pexels licence and build-time acquisition process, 
 | Juldyzai inclusive creative education competition, application period 1 December 2026 to 15 January 2027 | `public/images/editorial/article-creative-art.jpg` | Existing Pexels photo 8382363 by Pavel Danilyuk, https://www.pexels.com/photo/full-shot-of-kids-painting-during-an-art-class-8382363/. Illustration of creative education, not competition participants. Existing asset. |
 
 Reused documented photographs under https://www.pexels.com/license/ . No new download, alteration, official poster or event endorsement is claimed. Existing editorial image registry and alt descriptions retained.
+
+## 9 December 2026: four 2027 ARI webinars
+
+Exact four Pexels IDs approved by the owner. Source pages and https://www.pexels.com/license/ checked on 9 December 2026. Images acquired and validated by the existing build-time photo downloader, not hotlinked. The existing Lada photograph is unchanged.
+
+| Event | Local image | Provenance |
+| --- | --- | --- |
+| 2027-01-06 ARI webinar | `public/images/editorial/photos/event-ari-air-pollution-almaty-14511075.jpg` | Pexels 14511075, Anton Ivanov, https://www.pexels.com/photo/urban-landscape-in-mist-and-trees-silhouettes-14511075/. Almaty skyline in haze, documented Kazakhstan location. The photograph does not establish pollution levels. |
+| 2027-01-13 ARI webinar | `public/images/editorial/photos/event-ari-social-brain-mri-4226264.jpg` | Pexels 4226264, Anna Shvets, https://www.pexels.com/photo/close-up-shot-of-mri-results-4226264/. Brain MRI films, illustrative only, not an autism diagnostic test or study result. |
+| 2027-01-27 ARI webinar | `public/images/editorial/photos/event-ari-social-motivation-blocks-6951912.jpg` | Pexels 6951912, Artem Podrez, https://www.pexels.com/photo/kids-sitting-at-the-table-6951912/. Children's hands stacking wooden blocks, ordinary play, no diagnosis implied. |
+| 2027-02-17 ARI webinar | `public/images/editorial/photos/event-ari-spark-lab-3825578.jpg` | Pexels 3825578, RF._.studio _, https://www.pexels.com/photo/unrecognizable-chemist-taking-liquid-with-pipette-from-test-tube-in-modern-laboratory-3825578/. Laboratory pipetting, not a photograph of the SPARK study. |

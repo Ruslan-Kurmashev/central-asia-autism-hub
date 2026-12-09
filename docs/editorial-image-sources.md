@@ -1806,3 +1806,7 @@ The owner delegated selection and authorised immediate replacement of the cover.
 | `parent-mediated-wooden-puzzles-7296635.jpg` | Kaboompics | https://www.pexels.com/photo/photo-of-wooden-puzzles-on-a-white-table-7296635/ | Wooden puzzles for shared play, cover |
 
 License: https://www.pexels.com/license/.
+
+### 2026-12-09: ARI webinar photographs
+
+Four owner-approved Pexels photographs for the event noticeboard, documented individually in [event-image-sources.md](event-image-sources.md). Source pages and the Pexels license (https://www.pexels.com/license/) checked on 2026-12-09. Exact IDs 14511075, 4226264, 6951912, 3825578. Only the Almaty photograph has confirmed regional provenance. Other images illustrate relevant objects or activities. JPEG acquisition and rendered appearance are subject to existing CI. No event participation, diagnosis or study affiliation is implied.

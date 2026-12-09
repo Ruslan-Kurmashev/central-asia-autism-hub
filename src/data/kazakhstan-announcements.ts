@@ -542,9 +542,9 @@ export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
       "en": "Parents and schools: from disagreement to a mediated agreement"
     },
     "summary": {
-      "ru": "Вебинар семейного центра «Лада» для родителей и специалистов. В анонсе указаны активное слушание, организация медиативной встречи и фиксация договорённостей между семьёй и школой. Заявлены 10 декабря, 19:00-20:30, и бесплатное участие. Часовой пояс, первичная регистрация и доступ из Казахстана требуют подтверждения у организатора. Язык русский.",
-      "kk": "Ата-аналар мен мамандарға арналған «Лада» отбасылық орталығының вебинары. Хабарландыруда белсенді тыңдау, медиациялық кездесу ұйымдастыру және отбасы мен мектеп арасындағы келісімдерді бекіту тақырыптары көрсетілген. 10 желтоқсан, 19:00-20:30 және тегін қатысу жарияланған. Уақыт белдеуін, ресми тіркелу тәртібін және Қазақстаннан қатысу мүмкіндігін ұйымдастырушыдан нақтылаңыз. Тілі орысша.",
-      "en": "A Lada Family Centre webinar for parents and professionals. The listing describes active listening, structuring a mediation meeting and recording agreements between families and schools. Advertised for 10 December, 19:00-20:30, with free attendance. Confirm the time zone, official registration and access from Kazakhstan with the organiser. In Russian."
+      "ru": "Вебинар семейного центра «Лада» для родителей и специалистов. Спикер: Елена Благова, медиатор и юрист. Возрастная маркировка площадки: 16+. В анонсе указаны активное слушание, организация медиативной встречи и фиксация договорённостей между семьёй и школой. Заявлены 10 декабря, 19:00-20:30, и бесплатное участие. Часовой пояс, первичная регистрация и доступ из Казахстана требуют подтверждения у организатора. Язык русский.",
+      "kk": "Ата-аналар мен мамандарға арналған «Лада» отбасылық орталығының вебинары. Баяндамашы: медиатор және заңгер Елена Благова. Платформадағы жас шектеуі: 16+. Хабарландыруда белсенді тыңдау, медиациялық кездесу ұйымдастыру және отбасы мен мектеп арасындағы келісімдерді бекіту тақырыптары көрсетілген. 10 желтоқсан, 19:00-20:30 және тегін қатысу жарияланған. Уақыт белдеуін, ресми тіркелу тәртібін және Қазақстаннан қатысу мүмкіндігін ұйымдастырушыдан нақтылаңыз. Тілі орысша.",
+      "en": "A Lada Family Centre webinar for parents and professionals. Speaker: Elena Blagova, mediator and lawyer. Platform age rating: 16+. The listing describes active listening, structuring a mediation meeting and recording agreements between families and schools. Advertised for 10 December, 19:00-20:30, with free attendance. Confirm the time zone, official registration and access from Kazakhstan with the organiser. In Russian."
     },
     "organiser": {
       "ru": "Семейный центр «Лада»",
@@ -670,6 +670,142 @@ export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
       "ru": "Тематическая стоковая фотография Pexels: дети рисуют на творческом занятии. Не фотография конкурса.",
       "kk": "Pexels тақырыптық сток фотосуреті: балалар шығармашылық сабақта сурет салып отыр. Байқаудың фотосуреті емес.",
       "en": "Illustrative Pexels stock photograph of children painting in an art class, not a competition photograph."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
+  {
+    "id": "ari-air-pollution-autism-risk-2027-01-06",
+    "kind": "webinar",
+    "audience": "everyone",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2027-01-06",
+    "expiresOn": "2027-01-06",
+    "title": {
+      "ru": "Загрязнение воздуха и риск аутизма",
+      "kk": "Ауаның ластануы және аутизм қаупі",
+      "en": "Air Pollution and Autism Risk"
+    },
+    "summary": {
+      "ru": "Мостафиджур Рахман (Mostafijur Rahman), PhD, MS, представит исследования связи воздействия загрязнённого воздуха с вероятностью аутизма. Такая связь не устанавливает причину аутизма у конкретного человека. Бесплатный онлайн-вебинар на английском языке. Время начала, наличие субтитров и возможность регистрации из Казахстана уточняйте у организатора.",
+      "kk": "Mostafijur Rahman, PhD, MS, ауаның ластану әсері мен аутизм ықтималдығы арасындағы байланыс туралы зерттеулерін таныстырады. Мұндай байланыс нақты адамдағы аутизмнің себебін анықтамайды. Ағылшын тіліндегі тегін онлайн вебинар. Басталу уақытын, субтитрлердің бар-жоғын және Қазақстаннан тіркелу мүмкіндігін ұйымдастырушыдан нақтылаңыз.",
+      "en": "Mostafijur Rahman, PhD, MS, presents research on associations between air pollution exposure and autism likelihood. Such associations do not establish the cause of autism in an individual. Free online webinar in English. Confirm the start time, subtitle availability and registration eligibility from Kazakhstan with the organiser."
+    },
+    "organiser": {
+      "ru": "Autism Research Institute",
+      "kk": "Autism Research Institute",
+      "en": "Autism Research Institute"
+    },
+    "sourceUrl": "https://autism.org/webinars/",
+    "imageSrc": "images/editorial/photos/event-ari-air-pollution-almaty-14511075.jpg",
+    "imageAlt": {
+      "ru": "Тематическая фотография Pexels: панорама Алматы в дымке. Не данные исследования.",
+      "kk": "Pexels тақырыптық фотосуреті: мұнар басқан Алматы көрінісі. Зерттеу деректері емес.",
+      "en": "Illustrative Pexels photograph of the Almaty skyline in haze, not research data."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
+  {
+    "id": "ari-social-brain-adolescence-2027-01-13",
+    "kind": "webinar",
+    "audience": "everyone",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2027-01-13",
+    "expiresOn": "2027-01-13",
+    "title": {
+      "ru": "Развитие социального мозга: коммуникация при аутизме в подростковом возрасте",
+      "kk": "Әлеуметтік ми желілерінің дамуы: аутизм кезіндегі жасөспірімдердің қарым-қатынасы",
+      "en": "Growing the Social Brain: How Adolescence Shapes Communication in Autism"
+    },
+    "summary": {
+      "ru": "Дэниел Абрамс (Daniel Abrams), PhD, представит исследования подросткового развития, социальной коммуникации и нейронных сетей, участвующих в социальном взаимодействии. Бесплатный онлайн-вебинар на английском языке. Время начала, наличие субтитров и возможность регистрации из Казахстана уточняйте у организатора.",
+      "kk": "Daniel Abrams, PhD, жасөспірімдердің дамуы, әлеуметтік қарым-қатынас және әлеуметтік өзара әрекеттесуге қатысатын ми желілері туралы зерттеулерін таныстырады. Ағылшын тіліндегі тегін онлайн вебинар. Басталу уақытын, субтитрлердің бар-жоғын және Қазақстаннан тіркелу мүмкіндігін ұйымдастырушыдан нақтылаңыз.",
+      "en": "Daniel Abrams, PhD, presents research on adolescent development, social communication and brain networks involved in social interaction. Free online webinar in English. Confirm the start time, subtitle availability and registration eligibility from Kazakhstan with the organiser."
+    },
+    "organiser": {
+      "ru": "Autism Research Institute",
+      "kk": "Autism Research Institute",
+      "en": "Autism Research Institute"
+    },
+    "sourceUrl": "https://autism.org/webinars/",
+    "imageSrc": "images/editorial/photos/event-ari-social-brain-mri-4226264.jpg",
+    "imageAlt": {
+      "ru": "Тематическая фотография Pexels: снимки МРТ головного мозга. Не результаты исследования аутизма и не диагностическая рекомендация.",
+      "kk": "Pexels тақырыптық фотосуреті: мидың МРТ кескіндері. Аутизм зерттеуінің нәтижелері немесе диагностикалық ұсыным емес.",
+      "en": "Illustrative Pexels photograph of brain MRI films, not autism research results or a diagnostic recommendation."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
+  {
+    "id": "ari-social-motivation-children-2027-01-27",
+    "kind": "webinar",
+    "audience": "everyone",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2027-01-27",
+    "expiresOn": "2027-01-27",
+    "title": {
+      "ru": "Исследование социальной мотивации у детей раннего возраста",
+      "kk": "Ерте жастағы балалардың әлеуметтік мотивациясын зерттеу",
+      "en": "Studying Social Motivation in Young Children"
+    },
+    "summary": {
+      "ru": "Барбара Томпсон (Barbara Thompson), PhD, представит исследования развития социальной мотивации у нейроотличных детей и детей с типичным развитием. Вебинар посвящён научному изучению социального поведения в раннем детстве. Бесплатный онлайн-вебинар на английском языке. Время начала, наличие субтитров и возможность регистрации из Казахстана уточняйте у организатора.",
+      "kk": "Barbara Thompson, PhD, нейроерекшеліктері бар және типтік дамып келе жатқан балалардың әлеуметтік мотивациясының қалыптасуы туралы зерттеулерін таныстырады. Вебинар ерте балалық шақтағы әлеуметтік мінез-құлықты зерттеуге арналған. Ағылшын тіліндегі тегін онлайн вебинар. Басталу уақытын, субтитрлердің бар-жоғын және Қазақстаннан тіркелу мүмкіндігін ұйымдастырушыдан нақтылаңыз.",
+      "en": "Barbara Thompson, PhD, discusses research into the development of social motivation in neurodivergent and typically developing young children. Free online webinar in English. Confirm the start time, subtitle availability and registration eligibility from Kazakhstan with the organiser."
+    },
+    "organiser": {
+      "ru": "Autism Research Institute",
+      "kk": "Autism Research Institute",
+      "en": "Autism Research Institute"
+    },
+    "sourceUrl": "https://autism.org/webinars/",
+    "imageSrc": "images/editorial/photos/event-ari-social-motivation-blocks-6951912.jpg",
+    "imageAlt": {
+      "ru": "Тематическая фотография Pexels: детские руки складывают деревянные геометрические фигурки. Не участники исследования.",
+      "kk": "Pexels тақырыптық фотосуреті: балалардың қолдары ағаш геометриялық пішіндерді жинап жатыр. Зерттеуге қатысушылар емес.",
+      "en": "Illustrative Pexels photograph of children's hands stacking wooden blocks, not study participants."
+    },
+    "imageKind": "stock-photo",
+    "isPublished": true,
+    "sourceVerified": true
+  },
+  {
+    "id": "ari-spark-autism-research-2027-02-17",
+    "kind": "webinar",
+    "audience": "everyone",
+    "format": "online",
+    "cost": "free",
+    "beginsOn": "2027-02-17",
+    "expiresOn": "2027-02-17",
+    "title": {
+      "ru": "SPARK: новые знания об аутизме",
+      "kk": "SPARK: аутизм туралы жаңа ғылыми мәліметтер",
+      "en": "SPARKing New Insight into Autism"
+    },
+    "summary": {
+      "ru": "Венди Чанг (Wendy Chung), MD, PhD, руководитель исследовательского проекта SPARK, расскажет об изучении аутизма в рамках этого крупного проекта. Для специалистов, исследователей и семей, интересующихся генетикой аутизма. Бесплатный онлайн-вебинар на английском языке. Время начала, наличие субтитров и возможность регистрации из Казахстана уточняйте у организатора.",
+      "kk": "Wendy Chung, MD, PhD, SPARK зерттеу жобасының жетекшісі, осы ауқымды жоба аясында аутизмді зерттеу туралы баяндайды. Аутизм генетикасына қызығатын мамандарға, зерттеушілерге және отбасыларға арналған. Ағылшын тіліндегі тегін онлайн вебинар. Басталу уақытын, субтитрлердің бар-жоғын және Қазақстаннан тіркелу мүмкіндігін ұйымдастырушыдан нақтылаңыз.",
+      "en": "Wendy Chung, MD, PhD, principal investigator of SPARK, discusses autism research through this large-scale initiative. For professionals, researchers and families interested in autism genetics. Free online webinar in English. Confirm the start time, subtitle availability and registration eligibility from Kazakhstan with the organiser."
+    },
+    "organiser": {
+      "ru": "Autism Research Institute",
+      "kk": "Autism Research Institute",
+      "en": "Autism Research Institute"
+    },
+    "sourceUrl": "https://autism.org/webinars/",
+    "imageSrc": "images/editorial/photos/event-ari-spark-lab-3825578.jpg",
+    "imageAlt": {
+      "ru": "Тематическая фотография Pexels: сотрудник лаборатории работает с пипеткой и пробиркой. Не фотография проекта SPARK.",
+      "kk": "Pexels тақырыптық фотосуреті: зертхана қызметкері пипеткамен және сынауықпен жұмыс істеп жатыр. SPARK жобасының фотосуреті емес.",
+      "en": "Illustrative Pexels photograph of laboratory pipetting, not a photograph of the SPARK study."
     },
     "imageKind": "stock-photo",
     "isPublished": true,

@@ -128,6 +128,10 @@ for (const lang of locales) {
     ['2026-12-10', 'spontanno.space/onlayn/lectures/tsikl-vebinarov-podderzhka-detey-s-osobennostyami-razvitiya--fgzxnk7t', 'parent-cbt-discussion-23495751.jpg'],
     ['2026-11-18', 'autism.org/webinar/using-multimodal-communication', 'event-ari-gestures-sign-language.jpg'],
     ['2026-12-02', 'autism.org/webinar/2026-research-updates-gi-symptoms-behavior', 'event-ari-gi-anatomical-model.jpg'],
+    ['2027-01-06', 'autism.org/webinars/', 'event-ari-air-pollution-almaty-14511075.jpg'],
+    ['2027-01-13', 'autism.org/webinars/', 'event-ari-social-brain-mri-4226264.jpg'],
+    ['2027-01-27', 'autism.org/webinars/', 'event-ari-social-motivation-blocks-6951912.jpg'],
+    ['2027-02-17', 'autism.org/webinars/', 'event-ari-spark-lab-3825578.jpg'],
   ];
   // This event finished on 27 October and its ticket URL now returns 404.
   // Keep the negative regression check, rather than lowering coverage.
