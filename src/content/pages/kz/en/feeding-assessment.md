@@ -24,7 +24,7 @@ displayPublishedAt: "2026-10-01T15:20:00+01:00"
 updatedAt: 2026-12-09
 reviewDueAt: 2027-04-01
 draft: true
-versionNote: "1 October 2026: original article published with sections on swallowing safety, PFD and ARFID, nutritional risk, monitoring and the Kazakhstan context."
+versionNote: "9 December 2026: emergency warning, bibliography and evidence limitations clarified."
 keyPoints:
   - "Feeding difficulties in autism should not automatically be attributed to sensory characteristics or behaviour. Medical, nutritional, skill-related and psychosocial factors can coexist."
   - "Assessment should start with safety and health, then consider nutrition and growth, feeding and swallowing skills, mealtime conditions and the family context."
@@ -109,6 +109,22 @@ sources:
     organisation: "Electronic government of the Republic of Kazakhstan"
     note: "Official government service for issuing a medical activity licence. Establish whether the particular service constitutes licensed medical activity. Russian-language source."
     accessedAt: 2026-10-01
+  - title: "Treatments for Eating Disorders in People with Autism Spectrum Disorder: A Scoping Review"
+    url: "https://doi.org/10.3390/pediatric17020035"
+    organisation: "Simeon et al. / Pediatric Reports"
+    publicationYear: 2025
+    note: "Review of 61 experimental studies of non-pharmacological interventions for food selectivity in autistic people. Methodological inconsistencies and small samples limit the strength of the evidence."
+    accessedAt: 2026-12-09
+  - title: "Choking in children age 1 year or older"
+    url: "https://www2.hse.ie/babies-children/first-aid/choking-in-children/"
+    organisation: "Health Service Executive"
+    note: "Signs of dangerous choking in children aged one year or older and the need for immediate help when breathing is impaired. Irish emergency numbers do not apply in Kazakhstan."
+    accessedAt: 2026-12-09
+  - title: "You got sick"
+    url: "https://www.gov.kz/situations/55/intro?lang=en"
+    organisation: "gov.kz"
+    note: "Official emergency numbers in Kazakhstan: 103 and 112."
+    accessedAt: 2026-12-09
 ---
 
 [← Overview of autism support](/kz/en/parents/types-of-autism-support/)
@@ -260,7 +276,9 @@ If it does not create additional burden, a **3-7 day** diary may help identify p
 
 ## When urgent or planned medical assessment is needed
 
-**Urgent medical assessment is needed** for choking or serious airway problems during meals, significant dehydration, inability to maintain sufficient fluid or food intake, fainting, significant weakness or rapid deterioration. An ongoing choking episode with impaired breathing requires emergency help immediately.
+**If a child is choking and cannot breathe normally, call emergency services immediately on 103 or 112 in Kazakhstan and follow the dispatcher's instructions.** Do not wait for a routine appointment.
+
+**Urgent medical assessment is needed** for other serious airway problems during meals, significant dehydration, inability to maintain sufficient fluid or food intake, fainting, significant weakness or rapid deterioration.
 
 **An in-person assessment soon is needed** for recurrent coughing during meals, signs of possible aspiration, noticeable weight loss or slowing of growth, persistent vomiting, significant pain or constipation, suspected nutrient deficiency, sudden narrowing of an already limited diet or other persistent symptoms.
 
@@ -366,9 +384,9 @@ This is more useful than simply receiving the name of a therapy.
 
 ## What does research show and how confident are we?
 
-Confidence in the assessment pathway itself is high: the PFD consensus and NICE support assessing medical, nutritional, skill-related and psychosocial factors before selecting support.
+Guidance and clinical consensus support a comprehensive assessment: the PFD consensus and NICE support assessing medical, nutritional, skill-related and psychosocial factors before selecting support.
 
-Confidence in specific treatment methods is lower. A 2026 systematic review included 11 RCTs and found promising results for some behavioural, desensitisation, sensory, repeated exposure and parent-focused approaches, but samples were small and follow-up short. A 2025 autism-specific scoping review also describes considerable heterogeneity in methods and outcomes.
+Evidence for specific interventions is more limited. A 2026 systematic review included 11 RCTs and found promising results for some behavioural, desensitisation, sensory, repeated exposure and parent-focused approaches, but samples were small and follow-up short. A 2025 scoping review by Simeon and colleagues of interventions for food selectivity in autistic people also highlights methodological inconsistencies and small samples.
 
 These findings do not establish one universal feeding therapy.
 
