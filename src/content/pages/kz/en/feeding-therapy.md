@@ -23,7 +23,7 @@ originalPublishedAt: "2026-10-01T16:00:00+01:00"
 displayPublishedAt: "2026-10-01T16:00:00+01:00"
 updatedAt: 2026-12-09
 reviewDueAt: 2027-04-01
-versionNote: "10 October 2026: the risk priority was increased and signs of possible dysphagia and pre-intervention assessment recommendations clarified."
+versionNote: "10 October 2026: the risk priority was increased and signs of possible dysphagia and pre-intervention assessment recommendations clarified. 9 December 2026: wording on evidence limitations clarified."
 draft: true
 keyPoints:
   - "Feeding therapy is an umbrella term, not one method with a single evidence base."
@@ -179,7 +179,7 @@ Monitor deterioration separately: increased fear, coughing or choking, vomiting,
 
 ## Food chaining: gradual expansion of food variety
 
-**Evidence status: evidence is insufficient. Confidence is low.**
+**Evidence for the effectiveness of food chaining as a distinct method remains insufficient.** No formal GRADE assessment was undertaken.
 
 Food chaining is a strategy for gradually expanding the diet. The starting point is a food the child already accepts consistently. The next food is selected to be similar in one or more characteristics, such as taste, texture, shape, colour, temperature or preparation method.
 
