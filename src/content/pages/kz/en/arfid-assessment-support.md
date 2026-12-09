@@ -22,6 +22,7 @@ conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
 updatedAt: 2026-12-09
+versionNote: "9 December 2026: clarified the definition of ARFID, added a plain-language comparison, care-seeking guidance and explanations of the research."
 reviewDueAt: 2027-04-01
 draft: true
 keyPoints:
@@ -84,6 +85,16 @@ sources:
     organisation: "Electronic government of the Republic of Kazakhstan"
     note: "Official service for verifying the permits of a medical organisation."
     accessedAt: 2026-10-01
+  - title: "Avoidant/Restrictive Food Intake Disorder (ARFID)"
+    url: "https://www.msdmanuals.com/professional/psychiatric-disorders/feeding-and-eating-disorders/avoidant-restrictive-food-intake-disorder-arfid"
+    organisation: "MSD Manual Professional Edition"
+    note: "Clinical reference describing ARFID diagnostic criteria and distinctions from other eating disorders. Updated January 2026."
+    accessedAt: 2026-12-09
+  - title: "Вы заболели?"
+    url: "https://www.gov.kz/situations/55/199?lang=ru"
+    organisation: "gov.kz"
+    note: "Official Kazakhstan information on seeking medical care and emergency numbers 103 and 112. Russian-language source."
+    accessedAt: 2026-12-09
 ---
 
 [← Dietitian and nutritional support](/kz/en/parents/dietitian-nutrition-support/)
@@ -94,9 +105,9 @@ sources:
 
 ARFID stands for Avoidant/Restrictive Food Intake Disorder.
 
-In ARFID, a person restricts the amount or variety of food to the point of clinically significant difficulty. This may involve inadequate nutrition or impaired growth, nutritional deficiencies, dependence on nutritional formulas or supplements to maintain intake, or significant effects on everyday and social life.
+In ARFID, a person limits the amount or variety of food so much that at least one serious consequence occurs: weight loss or impaired growth, a significant nutritional deficiency, dependence on tube feeding or oral nutritional supplements, or major disruption to everyday life. The restriction is not driven by a wish to lose weight or change body shape.
 
-Restriction in ARFID is generally not driven by a desire to lose weight or change body shape. This distinguishes ARFID from anorexia nervosa, although severe dietary restriction can have serious medical consequences in both conditions.
+A practitioner also considers whether the restriction is explained by food unavailability, cultural practices, a medical condition or another eating disorder. ARFID can coexist with a medical condition if restriction is more severe than expected for that condition and requires separate attention.
 
 A qualified clinician establishes the diagnosis after assessment. A questionnaire or the number of foods in the diet cannot diagnose ARFID on its own.
 
@@ -112,15 +123,32 @@ For example, a child may eat a relatively small range of foods for years, yet re
 
 In another situation, the diet may gradually narrow to a few foods, the child starts losing weight or falls away from their growth trajectory, a deficiency develops, eating causes significant fear, or nutrition prevents the family from participating in school, trips and ordinary events. Clinical assessment for ARFID and other possible causes is then needed.
 
-## Why ARFID occurs in autism
+| Food selectivity alone | When to discuss possible ARFID |
+| --- | --- |
+| Prefers familiar foods | The diet is so restricted that serious consequences occur |
+| Dislikes certain tastes or textures | Strong fear or discomfort interferes with adequate intake |
+| The diet meets the child's needs | There are concerns about undernutrition, deficiencies or growth |
+| Can participate in everyday life | Eating difficulties interfere significantly with school, events or family meals |
 
-Autism and ARFID co-occur more often than expected by chance.
+This is not a diagnostic table. Even one significant consequence may justify clinical assessment, and normal weight does not rule out ARFID.
 
-A 2025 meta-analysis included **21 studies and 7,442 participants**. The proportion of people with ARFID who had diagnosed autism was approximately **16.3%**, and the proportion with ARFID in autistic groups was approximately **11.4%**.
+## When urgent help is needed
 
-However, these figures cannot be used as an individual test. Only three studies assessed ARFID in autistic samples, confidence intervals were wide and studies differed substantially.
+Do not rely only on routine feeding therapy if a child or adult:
 
-The practical implication is that ARFID should be considered when an autistic child has significant dietary restriction, but must not be diagnosed automatically on the basis of sensory sensitivity or a limited diet.
+- loses weight rapidly or sharply reduces intake
+- cannot maintain sufficient fluid intake
+- shows signs of significant dehydration
+- faints, has marked dizziness or weakness
+- almost completely stops eating
+- has serious laboratory abnormalities or a significant deficiency already identified by a doctor
+- appears medically unstable or deteriorates rapidly.
+
+The level of care should be determined by medical severity rather than the ARFID diagnosis alone.
+
+If the child's condition deteriorates rapidly, life is threatened, breathing is impaired or the child does not regain consciousness, emergency help is needed immediately: 103 or 112 in Kazakhstan. Do not wait for a feeding appointment.
+
+If the condition is stable but dietary restriction is concerning, a reasonable first step is to speak with a paediatrician or general practitioner and describe what and how much the child eats and drinks, how they are growing and what happens during meals.
 
 ## What may maintain dietary restriction?
 
@@ -178,20 +206,6 @@ A 2025 consensus specifically considered this diagnostic boundary. PFD uses four
 
 A child may have signs requiring consideration of both frameworks. In complex feeding difficulties, it is therefore more useful to establish safety, nutrition, skills and psychosocial functioning than to debate the label before assessment.
 
-## How ARFID is treated
-
-There is no single universal protocol suitable for everyone with ARFID.
-
-A 2024 scoping review identified **50 studies of psychological interventions**, nearly half of which were single-case studies. Behavioural approaches, cognitive behavioural therapy, family therapy and combinations of these were used. Samples and outcome measurement methods varied considerably.
-
-The evidence base has since developed.
-
-In a 2026 RCT, **98 children aged 6-12 with low weight and ARFID** received either family-based treatment for ARFID or individual psychoeducational motivational therapy. FBT-ARFID produced a greater increase in percentage of expected body weight by the end of treatment. However, there were no significant between-group differences in overall ARFID severity or other ARFID symptoms.
-
-This means FBT-ARFID has stronger support for **weight gain in a particular subgroup of children with low weight**, but the study does not show that the approach is better for all children, adolescents, adults or all ARFID profiles.
-
-A 2026 consensus on psychological support for ARFID and PFD identifies exposure to food and to the eating experience itself as a common component in addressing learned food avoidance. Delivery depends on severity, age, developmental level and the specific reason for restriction.
-
 ## What matters particularly in autism
 
 Support should be adapted to the child rather than attempting to make their eating look "normal" at any cost.
@@ -199,28 +213,28 @@ Support should be adapted to the child rather than attempting to make their eati
 This may involve:
 
 - predictable structure and clear explanations of steps
-- accessible communication, including AAC where needed
+- accessible communication, including augmentative and alternative communication (AAC) where needed
 - consideration of sensory characteristics of food
-- a more gradual pace of exposure
+- a more gradual introduction to foods
 - maintaining enough safe foods while working to expand the diet
 - distinguishing medical necessity from unnecessary normalisation of preferences
 - monitoring distress, not just the number of bites eaten.
 
 Significant fear and refusal must not automatically be considered disobedience.
 
-## When urgent help is needed
+## How ARFID is treated
 
-Do not rely only on routine feeding therapy if a child or adult:
+There is no single universal protocol suitable for everyone with ARFID.
 
-- loses weight rapidly or sharply reduces intake
-- cannot maintain sufficient fluid intake
-- shows signs of significant dehydration
-- faints, has marked dizziness or weakness
-- almost completely stops eating
-- has serious laboratory abnormalities or a significant deficiency already identified by a doctor
-- appears medically unstable or deteriorates rapidly.
+A 2024 review mapping the available research identified **50 studies of psychological interventions**, nearly half of which were studies of individual cases. Behavioural approaches, cognitive behavioural therapy, family therapy and combinations of these were used. Samples and outcome measurement methods varied considerably.
 
-The level of care should be determined by medical severity rather than the ARFID diagnosis alone.
+The evidence base has since developed.
+
+In a 2026 randomised controlled trial, **98 children aged 6-12 with low weight and ARFID** received either family-based treatment for ARFID or individual psychoeducational motivational therapy. By the end of treatment, the family-based treatment group had a greater increase in weight relative to expected body weight for age and height. However, there were no significant between-group differences in overall ARFID severity or other ARFID symptoms.
+
+This means FBT-ARFID has stronger support for **weight gain in a particular subgroup of children with low weight**, but the study does not show that the approach is better for all children, adolescents, adults or all ARFID profiles.
+
+A 2026 consensus on psychological support for ARFID and PFD identifies exposure to food and to the eating experience itself as a common component in addressing learned food avoidance. Delivery depends on severity, age, developmental level and the specific reason for restriction.
 
 ## How to tell whether treatment helps
 
@@ -261,9 +275,19 @@ Services for eating disorders in general exist in Kazakhstan, but the original a
 6. What would be a reason to increase the level of medical care or change the plan?
 7. How will communication, sensory characteristics and the child's consent be considered?
 
+## Why ARFID occurs in autism
+
+Autism and ARFID co-occur more often than expected by chance.
+
+A 2025 meta-analysis included **21 studies and 7,442 participants**. The proportion of people with ARFID who had diagnosed autism was approximately **16.3%**, and the proportion with ARFID in autistic groups was approximately **11.4%**.
+
+However, these figures cannot be used as an individual test. Only three studies assessed ARFID in autistic samples, confidence intervals were wide and studies differed substantially.
+
+The practical implication is that ARFID should be considered when an autistic child has significant dietary restriction, but must not be diagnosed automatically on the basis of sensory sensitivity or a limited diet.
+
 ## Main point
 
-**ARFID is not synonymous with food selectivity or another symptom of autism.** It is a clinical condition requiring an appropriate care pathway when dietary restriction causes significant nutritional, medical or psychosocial impairment.
+**ARFID is not synonymous with food selectivity or another symptom of autism.** It is an eating disorder in which dietary restriction has significant consequences for health, nutrition or everyday life.
 
 When ARFID is suspected, first assess safety and consequences of restriction, then establish its mechanism, and only then choose specific support. Treatment evidence is developing, but findings for one protocol cannot be generalised to every ARFID profile.
 
