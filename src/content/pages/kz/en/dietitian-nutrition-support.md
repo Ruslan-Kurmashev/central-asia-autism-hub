@@ -22,6 +22,7 @@ conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
 updatedAt: 2026-12-09
+versionNote: "9 December 2026: wording on evidence limitations clarified."
 reviewDueAt: 2027-04-01
 draft: true
 keyPoints:
@@ -30,7 +31,7 @@ keyPoints:
   - "Blood tests may form part of a full nutritional assessment, but a universal panel for all autistic children is not recommended."
   - "Supplements should be used for a specific indication and at a safe dose. Autism itself is not an indication for vitamins, minerals or other nutraceuticals."
   - "NICE does not recommend exclusion diets, such as gluten-free or casein-free diets, to treat core features of autism. A medically indicated diet for confirmed coeliac disease or allergy is a different situation."
-evidenceLimitations: "High confidence concerns the need to identify and address actual nutritional risks, not a universal autism diet. NICE recommends assessing feeding, growth and nutritional problems and referring where necessary. A 2025 meta-analysis included 32 studies and 18,480 children and found group differences in some dietary and micronutrient measures, but such findings cannot diagnose a deficiency in an individual child. Systematic reviews of diets and supplements are heterogeneous, so specific restrictions and supplementation require their own indication."
+evidenceLimitations: "Clinical guidance supports identifying and addressing actual nutritional risks, not applying a universal autism diet. NICE recommends assessing feeding, growth and nutritional problems and referring where necessary. A 2025 meta-analysis included 32 studies and 18,480 children and found group differences in some dietary and micronutrient measures, but such findings cannot diagnose a deficiency in an individual child. Systematic reviews of diets and supplements are heterogeneous, so specific restrictions and supplementation require their own indication."
 sources:
   - title: "Autism spectrum disorder in under 19s: support and management - Recommendations"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
