@@ -87,7 +87,7 @@ Every article is rendered through the common typography system in `docs/typograp
 | `draft` | Must be `false` to enter public routes and lists |
 | `sources` | Structured references or source links |
 
-Optional structured fields include key points, an evidence-limitations note, and a correction or version note.
+Optional structured fields include key points, an evidence-limitations note, and a correction or version note. For the four parent support topics in subgroup `other`, follow the scoped exception in `docs/decisions/2026-12-09-other-approaches-version-notes.md`: keep routine version history in the internal audit, not the public version-note block. Necessary safety corrections remain visible.
 
 ### Exact publication time for the homepage feed
 

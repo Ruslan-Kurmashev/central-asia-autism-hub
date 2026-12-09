@@ -358,6 +358,10 @@ The site must not display a reviewer field when no independent reviewer particip
 
 Internal project identifiers, intervention matrix codes (such as CRE-001 and TECH-001), internal risk category codes (such as S2), and workflow labels must not appear in public article headings, prose, tables, link labels, metadata displayed to readers, or downloadable educational materials in any language. Keep them in internal registries and technical documentation. Express substantive evidence limitations and safety precautions in ordinary reader-facing language. Preserve recognized clinical or scientific identifiers, source citations, official instrument names, editorial transparency, stable routes, and technical anchor IDs. Apply this rule to new articles, translations and each article review. Do not treat it as a medical evidence change.
 
+### 14.2. Version history in the other approaches subgroup (9 December 2026)
+
+For the four topics in the parent support subgroup `other` (Other approaches and their limitations), do not display routine version-history notes or populate `versionNote` in RU, KK or EN articles. Retain the former notes and future substantive update history in internal audit documentation and Git. Preserve publication/update metadata, evidence limitations, independent-review transparency, source citations, medical boundaries and any necessary reader-facing safety correction or retraction notice. This is a scoped presentation exception, not permission to hide clinically important corrections or change other sections. This scoped decision supersedes routine public version-note requirements in sections 12 and 14 for these four topics only.
+
 ## 15. Future development
 
 External subject-matter, clinical, scientific, legal, language, parent, or autistic reviewers may be added later for selected materials when partnerships, volunteers, or funding become available.

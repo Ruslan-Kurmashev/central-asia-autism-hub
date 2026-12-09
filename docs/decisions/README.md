@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-09: Internal version history for other approaches](2026-12-09-other-approaches-version-notes.md). Remove routine public version-note blocks from the four topics in this subgroup and their translations, retaining the audit history and essential safety disclosures.
+
 - [2026-12-06: No internal codes in public content](2026-12-06-public-content-no-internal-codes.md). Keep internal matrix identifiers and risk codes out of reader-facing content in all languages, while retaining practical safety explanations and stable technical identifiers.
 
 - [2026-12-06: Supplementary resource localization](2026-12-06-supplementary-resource-localization.md). Audit downloads and external resource languages as part of article translation, preserve rights and explicitly label unavailable or unconfirmed language versions.
