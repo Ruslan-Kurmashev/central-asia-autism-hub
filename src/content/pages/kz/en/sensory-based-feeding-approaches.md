@@ -22,7 +22,7 @@ conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
 updatedAt: 2026-12-09
-versionNote: "9 December 2026: wording on evidence limitations clarified."
+versionNote: "9 December 2026: wording on evidence limitations clarified. 9 December 2026: added examples of sensory differences, safe food exploration and everyday outcomes."
 reviewDueAt: 2027-04-01
 draft: true
 keyPoints:
@@ -98,6 +98,26 @@ In research, it can refer to:
 
 These procedures cannot automatically be treated as the same intervention.
 
+For example, a child may comfortably eat crunchy foods but refuse soft, wet foods. The difficulty may be the texture rather than the taste. Another child may accept familiar food only at a particular temperature. These observations help formulate questions for a practitioner, but do not establish a sensory cause by themselves.
+
+## What safe practice should look like
+
+Sensory exploration should be gradual and tolerable for the child. The goal is to increase participation and access to nutrition, not to make the child endure unpleasant sensations at any cost.
+
+In daily life, this can take different forms. A child may be invited to explore a food without being required to eat it, for example by looking at it or touching it if safe and comfortable. In another situation, a practitioner may discuss making the mealtime setting more predictable. Do not pressure the child to take the next step when they are very frightened or uncomfortable.
+
+Establish in advance:
+
+1. What possible cause of sensory discomfort is being explored?
+2. What exactly will the child do during sessions?
+3. Can the child stop or refuse?
+4. How will actual food intake and transfer to home be measured?
+5. What would be a reason to slow down, change or stop the programme?
+
+Significant distress, increased fear, vomiting, gagging, coughing during meals or further restriction of the diet are reasons for review. Recurrent coughing, choking, voice changes after swallowing or suspected swallowing difficulties require medical assessment before changing food textures.
+
+For example, a child who previously could not sit comfortably near a particular food may now participate calmly in a family meal. This may be meaningful progress, but does not show that the diet is more nutritionally adequate or that the food can be swallowed safely. Assess these outcomes separately.
+
 ## What the research shows
 
 A 2026 systematic review included **11 randomised studies** of interventions for sensory-behavioural feeding difficulties in early childhood. The authors reported promising results for several categories of approaches, including systematic desensitisation, sensory play and repeated exposure. However, samples were small and follow-up short.
@@ -108,7 +128,7 @@ Preliminary evidence exists for selected feeding outcomes, but small samples and
 
 ## What a direct comparison found
 
-A small 2016 study involved only **6 autistic children**. The Modified Sequential Oral Sensory approach (M-SOS) was compared with ABA-based feeding treatment. In this particular study, consumption of target foods increased in the ABA condition but not in M-SOS.
+A small 2016 study involved only **6 autistic children**. The Modified Sequential Oral Sensory approach (M-SOS) was compared with feeding support based on applied behaviour analysis (ABA). In this particular study, consumption of target foods increased in the ABA condition but not in M-SOS.
 
 This is an important finding, but it concerns two specific protocols and a very small sample. It **does not establish** that all sensory approaches are ineffective, and cannot be used to rank the entire category of sensory feeding therapy.
 
@@ -116,21 +136,7 @@ This is an important finding, but it concerns two specific protocols and a very 
 
 Evidence for Ayres Sensory Integration for other functional goals cannot automatically be transferred to feeding.
 
-A feeding programme should be assessed against feeding-specific outcomes: actual food acceptance, tolerance of textures, safety, participation in ordinary meals and transfer beyond the clinic.
-
-## What safe practice should look like
-
-Sensory exploration should be gradual and tolerable for the child. The goal is to increase participation and access to nutrition, not to make the child endure unpleasant sensations at any cost.
-
-Establish in advance:
-
-1. Which specific sensory hypothesis is being evaluated?
-2. What exactly will the child do during sessions?
-3. Can the child stop or refuse?
-4. How will actual food intake and transfer to home be measured?
-5. What would be a reason to slow down, change or stop the programme?
-
-Significant distress, increased fear, vomiting, gagging, coughing during meals or further restriction of the diet are reasons for review. Recurrent coughing, choking, voice changes after swallowing or suspected swallowing difficulties require medical assessment before changing food textures.
+A feeding programme should be assessed against changes in everyday eating: actual food acceptance, tolerance of textures, safety, participation in ordinary meals and transfer beyond the clinic.
 
 ## Kazakhstan context
 
