@@ -21,7 +21,7 @@ disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
-versionNote: "10 October 2026: urgent medical warning signs distinguished from reasons for planned review of a behavioural feeding approach. 9 December 2026: wording on evidence limitations clarified."
+versionNote: "10 October 2026: urgent medical warning signs distinguished from reasons for planned review of a behavioural feeding approach. 9 December 2026: wording on evidence limitations clarified. 9 December 2026: added practical examples, explained research terms and clarified risks of coercion."
 updatedAt: 2026-12-09
 reviewDueAt: 2027-04-01
 draft: true
@@ -88,31 +88,13 @@ sources:
 
 ## What it is
 
-Behavioural feeding approaches are a group of procedures that modify conditions before, during and after meals to address a specific feeding difficulty.
+Behavioural approaches help change mealtime conditions or teach a specific skill. For example, a child may find it difficult to use a spoon, communicate discomfort or participate calmly at the table. Support should address the reason for the difficulty, not just the visible refusal.
 
-They may include gradual skill development (shaping), modelling, adjustments to conditions and demands, reinforcement, repeated exposure, parent training and other strategies.
+Approaches include teaching skills in small steps (shaping), showing an action, adjusting the setting or demands, reinforcing an acquired skill, repeated introduction to foods and parent training.
 
 There is no single protocol. Procedures differ in their goals, intensity and demands on the child.
 
-## What the research shows
-
-Autism-specific evidence exists, but is still limited.
-
-A 2019 randomised crossover study involved only **6 young autistic children with food selectivity**. A multicomponent ABA-based intervention increased independent acceptance of novel foods and mouth clean (no food remaining in the mouth at the assessment point) compared with waiting for treatment.
-
-Another pilot RCT involved **42 children**. A parent-training programme combining behavioural strategies and nutritional support improved several measures of mealtime difficulties compared with a waiting list.
-
-A 2026 systematic review included **11 RCTs** of different interventions for early childhood feeding problems. Behavioural and some other approaches showed promising results, but the authors highlight small samples and short follow-up.
-
-Some studies report improvements in specific feeding outcomes. Small samples and short follow-up limit conclusions about effectiveness. No formal GRADE assessment was undertaken for this article.
-
-## Not all procedures are alike
-
-It is particularly important to distinguish less intrusive strategies from procedures such as **escape extinction** or **nonremoval**, in which refusal does not lead to withdrawal of the food presentation or demand.
-
-Such procedures occur in research, including the small 2019 randomised study with six children. Their appearance in a publication does not mean they are necessary for every child, safe in all circumstances or appropriate as a first step. **Do not attempt escape extinction or nonremoval yourself at home**, particularly when there are signs of pain, swallowing difficulties or significant distress.
-
-Where possible, start with the least intrusive strategy appropriate to the specific goal. **Coughing, choking, suspected aspiration or signs of dehydration require stopping the relevant feeding activity immediately and seeking medical assessment. If there is a threat to life, emergency help is needed.** Increased fear, significant distress, recurrent vomiting or worsening participation in ordinary meals require stopping the procedure and reviewing the plan.
+For example, if a child struggles to use a spoon independently, a practitioner can assess movement and discuss suitable support or teaching that skill. If the child turns away because chewing hurts, reinforcement alone does not remove the cause of the pain. These examples show why assessment comes before choosing a method.
 
 ## What to check before starting
 
@@ -125,6 +107,21 @@ Before a behavioural programme, establish whether the difficulty is related to:
 - ARFID or another psychosocial difficulty.
 
 The Pediatric Feeding Disorder consensus treats medical, nutritional, feeding-skill and psychosocial factors as interrelated domains.
+
+## Not all procedures are alike
+
+It is particularly important to distinguish less intrusive strategies from procedures such as **escape extinction** or **nonremoval**, in which refusal does not lead to withdrawal of the food presentation or demand.
+
+Such procedures occur in research, including the small 2019 randomised study with six children. Their appearance in a publication does not mean they are necessary for every child, safe in all circumstances or appropriate as a first step. **Do not attempt escape extinction or nonremoval yourself at home**, particularly when there are signs of pain, swallowing difficulties or significant distress.
+
+Where possible, start with the least intrusive strategy appropriate to the specific goal. **Coughing, choking, suspected aspiration or signs of dehydration require stopping the relevant feeding activity immediately and seeking medical assessment. If breathing is impaired or there is another threat to life, call emergency services immediately on 103 or 112 in Kazakhstan.** Increased fear, significant distress, recurrent vomiting or worsening participation in ordinary meals require stopping the procedure and reviewing the plan.
+
+| Supportive practice | Reasons for concern |
+| --- | --- |
+| Considers the reason for refusal and the child's experience | Treats every refusal as disobedience |
+| Agrees small, understandable goals | Insists the child eats at any cost |
+| Preserves ways to communicate pain and refusal | Ignores pain, fear or communication |
+| Checks benefit and burden at home | Counts bites eaten as the only success |
 
 ## What are reasonable goals?
 
@@ -140,6 +137,18 @@ The goal should be specific and functional: safely eating a particular texture, 
 4. Which less intrusive options were considered first?
 5. How will benefit, distress and transfer to home be measured?
 6. What criteria will determine when the programme is stopped or changed?
+
+## What the research shows
+
+Evidence specifically involving autistic children remains limited.
+
+A 2019 randomised crossover study involved only **6 young autistic children with food selectivity**. A programme based on applied behaviour analysis (ABA), with several components, improved independent acceptance of novel foods and mouth clean (no food remaining in the mouth at the assessment point) compared with waiting for treatment.
+
+Another preliminary randomised study involved **42 children**. An 11-session parent-training programme combined behavioural strategies and nutritional guidance. Parents reported improvements in several measures of mealtime difficulties compared with a waiting list.
+
+A 2026 systematic review included **11 randomised controlled trials** of different interventions for early childhood feeding difficulties. Some approaches showed promising results, but the authors highlight small groups of participants and short follow-up.
+
+Some studies report improvements in specific feeding outcomes. Small samples and short follow-up limit conclusions about effectiveness. No formal GRADE assessment was undertaken for this article.
 
 ## Kazakhstan context
 
