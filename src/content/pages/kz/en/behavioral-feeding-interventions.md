@@ -80,6 +80,11 @@ sources:
     organisation: "Electronic government of the Republic of Kazakhstan"
     note: "Official service for verifying permits and licences."
     accessedAt: 2026-10-01
+  - title: "Вы заболели?"
+    url: "https://www.gov.kz/situations/55/199?lang=ru"
+    organisation: "gov.kz"
+    note: "Official Kazakhstan information on emergency help and numbers 103 and 112. Russian-language source."
+    accessedAt: 2026-12-09
 ---
 
 [← Therapy and support for feeding difficulties](/kz/en/parents/feeding-therapy/)
