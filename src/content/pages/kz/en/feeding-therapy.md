@@ -23,7 +23,7 @@ originalPublishedAt: "2026-10-01T16:00:00+01:00"
 displayPublishedAt: "2026-10-01T16:00:00+01:00"
 updatedAt: 2026-12-09
 reviewDueAt: 2027-04-01
-versionNote: "10 October 2026: the risk priority was increased and signs of possible dysphagia and pre-intervention assessment recommendations clarified. 9 December 2026: wording on evidence limitations clarified."
+versionNote: "10 October 2026: the risk priority was increased and signs of possible dysphagia and pre-intervention assessment recommendations clarified. 9 December 2026: wording on evidence limitations clarified. 9 December 2026: added everyday examples and explanations, combined repetitive sections."
 draft: true
 keyPoints:
   - "Feeding therapy is an umbrella term, not one method with a single evidence base."
@@ -98,6 +98,20 @@ Support for feeding difficulties may include:
 
 The service name itself therefore says very little about the evidence.
 
+## Safety is more important than expanding the diet
+
+If a child coughs or chokes during meals, has a wet or changed voice after swallowing, signs of possible aspiration, dehydration, noticeable weight loss, persistent vomiting, severe pain or other medical problems, **medical assessment is needed first, along with swallowing assessment where indicated**. Do not independently start a programme that forces a child to swallow new textures before feeding safety concerns have been ruled out.
+
+The consensus definition of Pediatric Feeding Disorder (PFD) considers four interrelated domains: medical problems, nutritional adequacy and composition, feeding and swallowing skills, and psychosocial factors. "Picky eating" should therefore not automatically be considered a purely behavioural or sensory problem.
+
+Coercion, shame or suppression of safe refusal should not be goals of a programme either.
+
+## What is it used for?
+
+Goals may relate to feeding safety and skills, restricted diets, acceptance of particular foods or textures, independence or family participation in ordinary meals.
+
+The goal should not simply be making the diet look "normal". If a preference does not create medical risk or interfere with life, it does not necessarily require intervention.
+
 ## What kind of support is this?
 
 It is an **umbrella category of interventions**, not a single autism therapy.
@@ -105,12 +119,6 @@ It is an **umbrella category of interventions**, not a single autism therapy.
 For example, practitioners may all describe their work as feeding therapy, while one teaches a child to use a cup safely, another addresses food refusal, and a third uses sensory or behavioural procedures.
 
 They cannot be assessed as one and the same method.
-
-## What is it used for?
-
-Goals may relate to feeding safety and skills, restricted diets, acceptance of particular foods or textures, independence or family participation in ordinary meals.
-
-The goal should not simply be making the diet look "normal". If a preference does not create medical risk or interfere with life, it does not necessarily require intervention.
 
 ## What does it look like in practice?
 
@@ -122,27 +130,12 @@ A specific approach is then selected: gradual introduction to foods, skills trai
 
 Families should understand the exact protocol before the programme begins.
 
-## What the research shows
-
-A 2026 systematic review included **11 randomised studies** of early childhood feeding interventions. Promising results were reported for several categories of approaches, including behavioural methods, systematic desensitisation, sensory play, repeated exposure and parent training. However, samples were small and follow-up short.
-
-A 2025 scoping review of interventions for food selectivity in autistic people included **61 studies** and also noted small samples and methodological heterogeneity.
-
-It is therefore not possible to reach one conclusion about the effectiveness of feeding therapy as a whole.
-
-## How confident are we?
-
-**Research findings are mixed.** Confidence depends on the specific method, cause of the difficulty, measured outcome, implementation quality and follow-up duration.
-
-Findings from one behavioural or sensory programme cannot be generalised to all feeding therapy.
-
-## Safety is more important than expanding the diet
-
-If a child coughs or chokes during meals, has a wet or changed voice after swallowing, signs of possible aspiration, dehydration, noticeable weight loss, persistent vomiting, severe pain or other medical problems, **medical assessment is needed first, along with swallowing assessment where indicated**. Do not independently start a programme that forces a child to swallow new textures before feeding safety concerns have been ruled out.
-
-The consensus definition of Pediatric Feeding Disorder (PFD) considers four interrelated domains: medical problems, nutritional adequacy and composition, feeding and swallowing skills, and psychosocial factors. "Picky eating" should therefore not automatically be considered a purely behavioural or sensory problem.
-
-Coercion, shame or suppression of safe refusal should not be goals of a programme either.
+| What concerns the family | What to discuss with a practitioner |
+| --- | --- |
+| The child chokes or takes a long time to chew | Medical assessment of swallowing safety and feeding skills |
+| Certain smells or textures are intolerable | Assessment of sensory sensitivity and suitable adjustments |
+| The child fears unfamiliar food | Understanding the fear and possible gradual support |
+| The diet is very restricted | Assessment of nutritional adequacy and dietetic support |
 
 ## Who should provide support?
 
@@ -177,6 +170,18 @@ Monitor deterioration separately: increased fear, coughing or choking, vomiting,
 
 <span id="food-chaining"></span>
 
+## What the research shows
+
+A 2026 systematic review included **11 randomised studies** of early childhood feeding interventions. Promising results were reported for several categories of approaches, including behavioural methods, gradual introduction to unpleasant food characteristics, sensory play, repeated introduction and parent training. However, samples were small and follow-up short.
+
+A 2025 scoping review of interventions for food selectivity in autistic people included **61 studies** and also noted small samples and methodological heterogeneity.
+
+It is therefore not possible to reach one conclusion about the effectiveness of feeding therapy as a whole.
+
+**Research findings are mixed.** Confidence depends on the specific method, cause of the difficulty, measured outcome, implementation quality and follow-up duration.
+
+Findings from one behavioural or sensory programme cannot be generalised to all feeding therapy.
+
 ## Food chaining: gradual expansion of food variety
 
 **Evidence for the effectiveness of food chaining as a distinct method remains insufficient.** No formal GRADE assessment was undertaken.
@@ -187,7 +192,7 @@ The basic principle is to make small sequential changes rather than moving direc
 
 ### What is known about effectiveness
 
-The original 2006 publication described food chaining as an individualised, home-based, non-threatening strategy for children with significant food selectivity. However, the evidence in that publication is based on a **chart review, a retrospective review of clinical records**, rather than a randomised controlled trial.
+The original 2006 publication described food chaining as an individualised, home-based, non-threatening strategy for children with significant food selectivity. However, the evidence in that publication is based on an **analysis of previously collected clinical records**, rather than a randomised controlled trial.
 
 A newer 2026 systematic review found promising results for repeated exposure to foods, systematic desensitisation and some other feeding approaches. This makes gradual introduction to foods a plausible strategy, but **does not establish the effectiveness of food chaining as a separate standardised method**.
 
@@ -203,7 +208,7 @@ It may be considered as a low-intensity option if:
 - changes can be made without pressure or significant stress
 - the family monitors whether new foods are accepted in ordinary meals.
 
-For example, rather than setting a goal to "eat a vegetable", a food similar in texture or taste to an accepted food might be chosen first, changing only one characteristic at a time.
+For example, a child accepts pasta of only one familiar shape. A practitioner might discuss introducing a similar shape while keeping familiar food available. This illustrates the principle of food chaining, not a ready-made programme. If swallowing difficulties are suspected, discuss texture changes with a medical professional.
 
 ### What not to do
 
