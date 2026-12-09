@@ -143,7 +143,7 @@ Music, drawing and theatre can offer ways to communicate, express oneself and en
 
 <span id="music-mediated-interventions"></span>
 
-## Music-mediated interventions
+## Music-based interventions
 
 The evidence is mixed. Benefits depend on the type of activity and the outcome being assessed.
 
@@ -183,7 +183,7 @@ Music activities may be part of education, rehabilitation or leisure. If a pract
 
 <span id="music-therapy"></span>
 
-## Music therapy
+## Professional music therapy
 
 There is moderate-certainty evidence for some general outcomes. Evidence for improvements in social and verbal communication is less certain.
 
