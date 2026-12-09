@@ -230,7 +230,7 @@ A 2024 review mapping the available research identified **50 studies of psycholo
 
 The evidence base has since developed.
 
-In a 2026 randomised controlled trial, **98 children aged 6-12 with low weight and ARFID** received either family-based treatment for ARFID or individual psychoeducational motivational therapy. By the end of treatment, the family-based treatment group had a greater increase in weight relative to expected body weight for age and height. However, there were no significant between-group differences in overall ARFID severity or other ARFID symptoms.
+In a 2026 randomised controlled trial, **98 children aged 6-12 with low weight and ARFID** received either family-based treatment for ARFID or individual psychoeducational motivational therapy. By the end of treatment, the family-based treatment group had a greater increase in weight relative to expected body weight (the measure used in the trial). However, there were no significant between-group differences in overall ARFID severity or other ARFID symptoms.
 
 This means FBT-ARFID has stronger support for **weight gain in a particular subgroup of children with low weight**, but the study does not show that the approach is better for all children, adolescents, adults or all ARFID profiles.
 
