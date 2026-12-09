@@ -22,6 +22,7 @@ conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
 updatedAt: 2026-12-09
+versionNote: "9 December 2026: wording on evidence limitations clarified."
 reviewDueAt: 2027-04-01
 draft: true
 keyPoints:
@@ -103,7 +104,7 @@ A 2026 systematic review included **11 randomised studies** of interventions for
 
 A 2025 autism-specific scoping review included **61 studies**. The authors identified a wide range of behavioural and occupational therapy-related interventions, but noted small samples, heterogeneous methods and insufficient evidence about the specific contribution of occupational therapy.
 
-The conclusion for this category is therefore that **preliminary evidence exists for selected feeding outcomes, but confidence remains low**.
+Preliminary evidence exists for selected feeding outcomes, but small samples and heterogeneous methods limit conclusions about the effectiveness of the entire category. No formal GRADE assessment was undertaken.
 
 ## What a direct comparison found
 
