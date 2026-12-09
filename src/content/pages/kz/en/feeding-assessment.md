@@ -120,10 +120,10 @@ sources:
     organisation: "NHS"
     note: "First aid for choking in babies and children. Ineffective coughing and impaired breathing require immediate help. The UK emergency number does not apply in Kazakhstan."
     accessedAt: 2026-12-09
-  - title: "You got sick"
-    url: "https://www.gov.kz/situations/55/intro?lang=en"
+  - title: "Вы заболели?"
+    url: "https://www.gov.kz/situations/55/199?lang=ru"
     organisation: "gov.kz"
-    note: "Official emergency numbers in Kazakhstan: 103 and 112."
+    note: "Official emergency numbers in Kazakhstan: 103 and 112. Russian-language source."
     accessedAt: 2026-12-09
 ---
 
