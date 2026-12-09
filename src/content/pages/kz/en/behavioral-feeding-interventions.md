@@ -21,7 +21,7 @@ disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
-versionNote: "10 October 2026: urgent medical warning signs distinguished from reasons for planned review of a behavioural feeding approach."
+versionNote: "10 October 2026: urgent medical warning signs distinguished from reasons for planned review of a behavioural feeding approach. 9 December 2026: wording on evidence limitations clarified."
 updatedAt: 2026-12-09
 reviewDueAt: 2027-04-01
 draft: true
@@ -31,7 +31,7 @@ keyPoints:
   - "Medical causes, nutritional risks and swallowing difficulties need to be ruled out before behavioural intervention."
   - "Escape extinction and nonremoval are more intrusive procedures and should not be an automatic first step."
   - "The goals should be safe eating, functional participation and wellbeing, not compliance or suppression of safe refusal."
-evidenceLimitations: "Autism-specific randomised studies of behavioural feeding interventions exist but remain small. One crossover RCT included only 6 children. A pilot parent-training RCT included 42 children. A broader 2026 systematic review included 11 RCTs of different interventions for early childhood feeding problems and noted small samples and short follow-up. Confidence for specific feeding outcomes is therefore described as low to moderate, and the findings cannot be generalised to all procedures or long-term outcomes."
+evidenceLimitations: "Autism-specific randomised studies of behavioural feeding interventions exist but remain small. One crossover RCT included only 6 children. A pilot parent-training RCT included 42 children. A broader 2026 systematic review included 11 RCTs of different interventions for early childhood feeding problems and noted small samples and short follow-up. Evidence for specific feeding outcomes therefore remains limited, and the findings cannot be generalised to all procedures or long-term outcomes."
 sources:
   - title: "Randomized controlled trial of an applied behavior analytic intervention for food selectivity in children with autism spectrum disorder"
     url: "https://pubmed.ncbi.nlm.nih.gov/31642526/"
@@ -104,7 +104,7 @@ Another pilot RCT involved **42 children**. A parent-training programme combinin
 
 A 2026 systematic review included **11 RCTs** of different interventions for early childhood feeding problems. Behavioural and some other approaches showed promising results, but the authors highlight small samples and short follow-up.
 
-The conclusion for this category is therefore that **some feeding outcomes are supported by evidence, but confidence is low to moderate**.
+Some studies report improvements in specific feeding outcomes. Small samples and short follow-up limit conclusions about effectiveness. No formal GRADE assessment was undertaken for this article.
 
 ## Not all procedures are alike
 
