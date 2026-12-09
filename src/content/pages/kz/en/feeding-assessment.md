@@ -115,10 +115,10 @@ sources:
     publicationYear: 2025
     note: "Review of 61 experimental studies of non-pharmacological interventions for food selectivity in autistic people. Methodological inconsistencies and small samples limit the strength of the evidence."
     accessedAt: 2026-12-09
-  - title: "Choking in children age 1 year or older"
-    url: "https://www2.hse.ie/babies-children/first-aid/choking-in-children/"
-    organisation: "Health Service Executive"
-    note: "Signs of dangerous choking in children aged one year or older and the need for immediate help when breathing is impaired. Irish emergency numbers do not apply in Kazakhstan."
+  - title: "How to stop a child from choking"
+    url: "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
+    organisation: "NHS"
+    note: "First aid for choking in babies and children. Ineffective coughing and impaired breathing require immediate help. The UK emergency number does not apply in Kazakhstan."
     accessedAt: 2026-12-09
   - title: "You got sick"
     url: "https://www.gov.kz/situations/55/intro?lang=en"
@@ -326,7 +326,7 @@ Do not independently order a large panel of tests simply because the child eats 
 
 Practitioners' titles and professional scope in Kazakhstan should be checked against actual qualifications rather than a commercial service name.
 
-Kazakhstan's regulatory documents include specialties and specialisations related to **nutrition and clinical nutrition**, as well as a separate position of **dietary nurse**. The list of specialties subject to certification was amended by the order of 24 June 2026 No. 68, and the nomenclature of specialties and positions by the order of 30 June 2026 No. 70.
+Published regulatory documents in Kazakhstan refer to specialties and specialisations related to **nutrition and clinical nutrition**, as well as the position of **dietary nurse**. The list of specialties subject to certification was amended by the order of 24 June 2026 No. 68, and the nomenclature of specialties and positions by the order of 30 June 2026 No. 70. Before choosing a service, check the current versions of these documents and requirements for the specific qualification through official sources.
 
 For medical services, establish whether the particular activity is subject to medical licensing and whether the organisation or practitioner holds the relevant licence. A diploma, short course or commercial title of "nutritionist" alone does not establish professional authority.
 
