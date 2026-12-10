@@ -10,7 +10,7 @@ section: parents
 topic: feeding-nutrition
 slug: sensory-based-feeding-approaches
 translationKey: parents-sensory-based-feeding-approaches
-translationStatus: pending
+translationStatus: checked
 audience:
   - parents
   - families
@@ -19,19 +19,20 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
+publishedAt: 2026-12-10
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 versionNote: "9 December 2026: wording on evidence limitations clarified. 9 December 2026: added examples of sensory differences, safe food exploration and everyday outcomes."
 reviewDueAt: 2027-04-01
-draft: true
+draft: false
 keyPoints:
   - "Sensory approaches to feeding are not a single method: systematic desensitisation, sensory play, repeated exposure and other programmes differ in procedures and goals."
   - "A 2026 systematic review found promising results for selected sensory and desensitisation approaches, but small samples and short follow-up limit confidence."
   - "Evidence for Ayres Sensory Integration for other functional goals cannot be transferred to feeding programmes without feeding-specific data."
   - "Coughing, choking, pain, vomiting, dehydration, weight loss or nutritional risk must not be attributed to sensory sensitivity alone."
   - "Activities should be gradual and tolerable for the child. Refusal, distress and worsening participation are reasons to review the programme."
-evidenceLimitations: "Feeding-specific evidence remains heterogeneous. A 2026 systematic review included 11 RCTs of different interventions for sensory-behavioural feeding difficulties and reported promising results for systematic desensitisation, sensory play and repeated exposure, but samples were small and follow-up short. A 2025 autism-specific scoping review included 61 studies and noted methodological heterogeneity and insufficient evaluation of the specific contribution of occupational therapy. A small comparative study of M-SOS and ABA included only 6 children and cannot establish the effectiveness of the entire category of sensory feeding approaches."
+evidenceLimitations: "Feeding-specific evidence remains heterogeneous. A 2026 systematic review included 11 RCTs of different interventions for sensory-behavioural feeding difficulties and reported promising results for systematic desensitisation, sensory play and repeated exposure, but samples were small and follow-up short. A 2025 autism-specific scoping review included 61 studies and noted methodological heterogeneity and insufficient evaluation of the specific contribution of occupational therapy. A small comparative study of M-SOS and ABA included only 6 children and cannot establish the effectiveness of the entire category of sensory feeding approaches. Translation was prepared with automated assistance and compared with the Russian source for structure, key findings and safety warnings. Independent medical or native-language review was not conducted."
 sources:
   - title: "Current therapeutic and educational interventions for feeding problems in early childhood: A systematic review"
     url: "https://pubmed.ncbi.nlm.nih.gov/40850595/"
