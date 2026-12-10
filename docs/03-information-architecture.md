@@ -256,6 +256,8 @@ Learning is a **process and a programme directory**, not a second professional r
 
 ## 9. For Professionals: reference and practice tools
 
+On 10 December 2026 the owner approved removing the overall Published statistic from the professional directory header in all three languages. The two remaining statistics describe the six areas and the 77-item editorial catalogue. Individual article availability, nested Kazakhstan catalogue counts, About metrics, and publication filtering remain unchanged. See `docs/decisions/2026-12-10-professional-library-header.md`.
+
 For Professionals is a **professional reference library**, not a course directory. Its subjects are:
 
 1. Guidelines and standards.

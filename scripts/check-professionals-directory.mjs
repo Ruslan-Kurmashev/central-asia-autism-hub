@@ -22,6 +22,85 @@ const expected = {
   },
 };
 const counts = [48, 6, 12, 3, 3, 5];
+// Owner-approved first professional translation batch, 10 December 2026.
+const firstTranslations = {
+  "en": [
+    {
+      "key": "professionals-g01",
+      "slug": "professional-guideline-appraisal"
+    },
+    {
+      "key": "professionals-kz-education-law",
+      "slug": "education-law-rights-and-special-conditions"
+    },
+    {
+      "key": "professionals-kz-education-needs-order-4",
+      "slug": "special-educational-needs-assessment-order-4"
+    },
+    {
+      "key": "professionals-kz-school-support-order-92",
+      "slug": "psychological-pedagogical-support-service-order-92"
+    },
+    {
+      "key": "professionals-kz-special-support-standard-117",
+      "slug": "special-psychological-pedagogical-support-standard-order-117"
+    },
+    {
+      "key": "professionals-kz-education-organisations-order-385",
+      "slug": "education-organisations-operating-rules-order-385"
+    },
+    {
+      "key": "professionals-kz-pmpk-services-rules",
+      "slug": "pmpc-public-service-application-and-outcome"
+    },
+    {
+      "key": "professionals-kz-psychological-support-centres-264",
+      "slug": "order-264-psychological-support-centres"
+    },
+    {
+      "key": "professionals-kz-special-support-state-order-532",
+      "slug": "order-532-state-funded-special-support"
+    }
+  ],
+  "kk": [
+    {
+      "key": "professionals-g01",
+      "slug": "professional-guideline-appraisal"
+    },
+    {
+      "key": "professionals-kz-education-law",
+      "slug": "bilim-turaly-zan-kukyktar-zhane-arnayuly-zhagdailar"
+    },
+    {
+      "key": "professionals-kz-education-needs-order-4",
+      "slug": "4-buiryk-erekse-bilim-beru-kazhettilikterin-bagalau"
+    },
+    {
+      "key": "professionals-kz-school-support-order-92",
+      "slug": "psihologiyalyk-pedagogikalyk-koldau-kyzmeti-92-buyryk"
+    },
+    {
+      "key": "professionals-kz-special-support-standard-117",
+      "slug": "117-buiryk-arnaiy-psihologiyalyk-pedagogikalyk-koldau-standarty"
+    },
+    {
+      "key": "professionals-kz-education-organisations-order-385",
+      "slug": "bilim-beru-uyymdary-qyzmetinin-qagidalary-385"
+    },
+    {
+      "key": "professionals-kz-pmpk-services-rules",
+      "slug": "pmpk-memlekettik-qyzmeti-otinishi-zhane-qorytyndy"
+    },
+    {
+      "key": "professionals-kz-psychological-support-centres-264",
+      "slug": "264-buyryk-psihologiyalyk-koldau-ortalyktary"
+    },
+    {
+      "key": "professionals-kz-special-support-state-order-532",
+      "slug": "532-buiryk-memlekettik-bilim-beru-tapsyrysy"
+    }
+  ]
+};
 const ids = ['guidelines', 'family-communication', 'assessment-context', 'evidence-support', 'ethics', 'practice-tools'];
 // CSS emitted assets are content-hashed. The HTML must reference our directory stylesheet
 // indirectly via Astro's static asset pipeline.
@@ -29,6 +108,10 @@ for (const [locale, copy] of Object.entries(expected)) {
   const relative = path.join('kz', locale, 'professionals', 'index.html');
   const html = await readFile(path.resolve('dist', relative), 'utf8');
   assert.match(html, /<body\b[^>]*class="professional-library-body"/);
+  const statistics = html.match(/<p\b[^>]*class="professional-directory__statistics"[^>]*>([\s\S]*?)<\/p>/)?.[1] ?? '';
+  const statisticValues = [...statistics.matchAll(/<strong\b[^>]*>\s*(\d+)\s*<\/strong>/g)].map(match => Number(match[1]));
+  assert.deepEqual(statisticValues, [6, counts.reduce((total, count) => total + count, 0)], locale + ': top statistics must show only area and catalogue counts');
+  assert.ok(!/(?:Опубликовано|Жарияланғаны|Published)\s*:/i.test(statistics), locale + ': redundant published count remains');
   assert.ok(html.includes('professional-directory__grid'), locale + ': missing category grid');
   assert.ok(html.includes('professional-directory__card'), locale + ': missing cards');
   assert.ok(html.includes(copy.back), locale + ': missing back navigation');
@@ -50,7 +133,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/class="professional-directory__item"/g) ?? []).length, 30, locale + ': expected 30 direct planned resources; international country folders are counted separately');
   // The RU directory has all 30 direct planned practitioner entries published.
   // Internal-link QA separately verifies that linked destination pages exist.
-  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 30, locale + ': only genuinely published direct entries should be linked');
+  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 29, locale + ': only genuinely published direct entries should be linked');
   if (locale === 'ru') {
     const articleHref = '/central-asia-autism-hub/kz/ru/professionals/kak-rabotat-s-professionalnymi-rekomendaciyami/';
     assert.ok(html.includes('href="' + articleHref + '"'), 'Russian first professional resource must have a working article link');
@@ -310,10 +393,20 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/professional-directory__item--folder/g) ?? []).length, 7, locale + ': expected six international country folders and one Kazakhstan catalogue');
   assert.ok(!html.includes('Правовые требования к психологической деятельности в Казахстане'), locale + ': old Kazakhstan placeholder remains on professional landing');
 
+  if (locale !== 'ru') {
+    const education = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents/education-support/index.html'), 'utf8');
+    for (const { key, slug } of firstTranslations[locale]) {
+      const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+      const listing = key === 'professionals-g01' ? guidelinesPanel : education;
+      assert.ok(listing.includes('href="' + href + '"'), locale + ': translated article not linked: ' + key);
+      const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+      assert.ok(article.includes('article-v2__sources'), locale + ': translated article sources missing: ' + key);
+    }
+  }
   const hub = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents/index.html'), 'utf8');
   assert.equal((hub.match(/class="kz-documents__card"/g) ?? []).length, 5, locale + ': expected five Kazakhstan document categories');
   assert.ok(hub.includes('<strong>31</strong>'), locale + ': roadmap must state 31 planned documents');
-  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 0;
+  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 8;
   assert.ok(hub.includes('Опубликовано: <strong>' + kazakhDocumentPublicationCount + '</strong>') ||
     hub.includes((locale === 'en' ? 'Published' : locale === 'kk' ? 'Жарияланғаны' : 'Опубликовано') + ': <strong>' + kazakhDocumentPublicationCount + '</strong>'),
     locale + ': published Kazakhstan article count is incorrect');
@@ -332,7 +425,7 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(categoryHtml.includes('class="kz-documents__back" href="' + returnHref + '"'), locale + ': missing back-to-expanded-categories link: ' + category);
     assert.ok(!categoryHtml.includes('href="' + hubHref + '"'), locale + ': redundant card overview link: ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__entry"/g) ?? []).length, expectedCount, locale + ': incorrect document count for ' + category);
-    const publishedHere = locale === 'ru' ? expectedCount : 0;
+    const publishedHere = locale === 'ru' ? expectedCount : category === 'education-support' ? 8 : 0;
     assert.equal((categoryHtml.match(/class="kz-documents__status"/g) ?? []).length, expectedCount - publishedHere, locale + ': unpublished document statuses incorrect for ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__article-link"/g) ?? []).length, publishedHere, locale + ': published documents must link to real articles only for ' + category);
     assert.ok(!categoryHtml.includes('href="undefined"'), locale + ': undefined link in ' + category);

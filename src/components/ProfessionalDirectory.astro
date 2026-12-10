@@ -21,7 +21,6 @@ const text = {
     description: 'Практические рекомендации, профессиональные знания и инструменты для специалистов, работающих с аутичными людьми.',
     directions: 'направлений',
     items: 'документов и материалов в каталоге',
-    published: 'Опубликовано',
     choose: 'Выберите направление',
     articles: 'Материалы направления',
     back: 'Все направления',
@@ -36,7 +35,6 @@ const text = {
     description: 'Аутист адамдармен жұмыс істейтін мамандарға арналған практикалық ұсынымдар, кәсіби ақпарат және жұмыс құралдары.',
     directions: 'бағыт',
     items: 'каталогтағы құжаттар мен материалдар',
-    published: 'Жарияланғаны',
     choose: 'Бағытты таңдаңыз',
     articles: 'Бағыт материалдары',
     back: 'Барлық бағыттар',
@@ -51,7 +49,6 @@ const text = {
     description: 'Practical guidance, professional references and tools for professionals working with autistic people.',
     directions: 'areas',
     items: 'catalogued documents and resources',
-    published: 'Published',
     choose: 'Choose an area',
     articles: 'Resources in this area',
     back: 'All areas',
@@ -161,7 +158,6 @@ const groups: Group[] = [
 ];
 const plannedCount = groups.reduce((total, group) => total + group.resources.length, kazakhstanDocumentCount + internationalGuidelineCount);
 const kazakhstanPublishedCount = kazakhstanDocumentGroups.reduce((total, category) => total + category.documents.filter((doc) => materials.some((entry) => entry.data.translationKey === doc.translationKey)).length, 0);
-const publishedCount = materials.length;
 const sectionTitle = UI[locale].sections.professionals.title;
 function countLabel(n: number) {
   if (locale === 'en') return n === 1 ? 'resource' : 'resources';
@@ -205,8 +201,6 @@ const forGroup = (group: Group) => {
         <strong>{groups.length}</strong> {copy.directions}
         <span aria-hidden="true">·</span>
         <strong>{plannedCount}</strong> {copy.items}
-        <span aria-hidden="true">·</span>
-        {copy.published}: <strong>{publishedCount}</strong>
       </p>
     </header>
 

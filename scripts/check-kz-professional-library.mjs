@@ -129,8 +129,8 @@ for (const locale of ['kk', 'en']) {
     path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents/index.html'),
     'utf8',
   );
-  assert.ok(localizedOverview.includes((locale === 'kk' ? 'Жарияланғаны' : 'Published') + ': <strong>0</strong>'),
-    locale + ': do not mark unreviewed translation as published');
+  assert.ok(localizedOverview.includes((locale === 'kk' ? 'Жарияланғаны' : 'Published') + ': <strong>8</strong>'),
+    locale + ': exactly eight approved Kazakhstan reviews must be published');
 }
 
-console.log('Kazakhstan professional library QA: 31 published RU reviews, 5 correct category breadcrumbs and back links, 31 covers, source provenance, mobile CSS safeguards; KK/EN pending.');
+console.log('Kazakhstan professional library QA: 31 published RU reviews, 5 correct category breadcrumbs and back links, 31 covers, source provenance, mobile CSS safeguards; 8 approved KK and 8 approved EN Kazakhstan reviews.');
