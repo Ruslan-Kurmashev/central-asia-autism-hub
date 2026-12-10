@@ -10,7 +10,7 @@ section: parents
 topic: feeding-nutrition
 slug: feeding-therapy
 translationKey: parents-feeding-therapy
-translationStatus: pending
+translationStatus: checked
 audience:
   - parents
   - families
@@ -19,19 +19,20 @@ editor: Ruslan Kurmashev
 riskLevel: high
 disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
+publishedAt: 2026-12-10
 originalPublishedAt: "2026-10-01T16:00:00+01:00"
 displayPublishedAt: "2026-10-01T16:00:00+01:00"
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 reviewDueAt: 2027-04-01
 versionNote: "10 October 2026: the risk priority was increased and signs of possible dysphagia and pre-intervention assessment recommendations clarified. 9 December 2026: wording on evidence limitations clarified. 9 December 2026: added everyday examples and explanations, combined repetitive sections."
-draft: true
+draft: false
 keyPoints:
   - "Feeding therapy is an umbrella term, not one method with a single evidence base."
   - "Choose support according to the particular problem: swallowing safety, feeding skills, restricted diet, refusal, sensory tolerance or family participation in meals."
   - "A 2026 systematic review found promising results for several approaches, but small samples and short follow-up limit confidence and generalisability."
   - "Behavioural, sensory, skill-based, parent-focused and multidisciplinary approaches cannot automatically be considered equivalent."
   - "Feeding safety, medical causes, nutritional status and the child's tolerance should be assessed before an intensive programme."
-evidenceLimitations: "Feeding therapy is an umbrella category. A 2026 systematic review included 11 RCTs of early childhood feeding problems and found promising results for several approaches, but small samples and short follow-up limit generalisability. A 2025 scoping review of interventions for food selectivity in autistic people included 61 studies and also noted heterogeneous methods and small samples. Direct evidence for food chaining is particularly limited: the original 2006 publication describes the approach with a chart review, and evidence on repeated exposure and systematic desensitisation cannot automatically establish the effectiveness of food chaining as a separate method."
+evidenceLimitations: "Feeding therapy is an umbrella category. A 2026 systematic review included 11 RCTs of early childhood feeding problems and found promising results for several approaches, but small samples and short follow-up limit generalisability. A 2025 scoping review of interventions for food selectivity in autistic people included 61 studies and also noted heterogeneous methods and small samples. Direct evidence for food chaining is particularly limited: the original 2006 publication describes the approach with a chart review, and evidence on repeated exposure and systematic desensitisation cannot automatically establish the effectiveness of food chaining as a separate method. Translation was prepared with automated assistance and compared with the Russian source for structure, key findings and safety warnings. Independent medical or native-language review was not conducted."
 sources:
   - title: "Pediatric Feeding and Swallowing"
     url: "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
@@ -154,7 +155,7 @@ Multidisciplinary support may involve different professional roles. The feeding-
 
 ## What to know in Kazakhstan
 
-In Kazakhstan, **"feeding therapy" is not a single separately regulated category**. Different professional and regulatory requirements may apply depending on what the practitioner actually does.
+In Kazakhstan, the name **"feeding therapy" does not establish a practitioner's qualifications or the legal status of the service**. Different professional and regulatory requirements may apply depending on what the practitioner actually does.
 
 If the service is medical, check the relevant activity and licence through the government service [eGov/eLicense](https://egov.kz/cms/en/services/proverka-razresheniy-i-licenziy).
 
@@ -230,7 +231,7 @@ If there is no functional progress after an agreed period, the diet becomes more
 
 ### What is known in Kazakhstan?
 
-No separate regulated method or profession called food chaining has been established in Kazakhstan. The original article's verification also did not reliably confirm a separate service under that name.
+A separate regulated profession or service specifically named food chaining was not confirmed in the sources consulted. Check the practitioner's qualifications and the actual service.
 
 In practice, it is more important to establish the practitioner's basic qualifications and ensure that medical, nutritional or swallowing risks lead to referral to the appropriate professional, rather than keeping the child solely within a diet-expansion programme.
 
