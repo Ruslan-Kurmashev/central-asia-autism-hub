@@ -10,7 +10,7 @@ section: parents
 topic: feeding-nutrition
 slug: feeding-assessment
 translationKey: parents-feeding-assessment
-translationStatus: pending
+translationStatus: checked
 audience:
   - parents
   - families
@@ -19,11 +19,12 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
+publishedAt: 2026-12-10
 originalPublishedAt: "2026-10-01T15:20:00+01:00"
 displayPublishedAt: "2026-10-01T15:20:00+01:00"
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 reviewDueAt: 2027-04-01
-draft: true
+draft: false
 versionNote: "9 December 2026: emergency warning, bibliography and evidence limitations clarified. 9 December 2026: simplified presentation, removed repetition and moved emergency warnings to the beginning."
 keyPoints:
   - "Feeding difficulties in autism should not automatically be attributed to sensory characteristics or behaviour. Medical, nutritional, skill-related and psychosocial factors can coexist."
@@ -31,7 +32,7 @@ keyPoints:
   - "Normal or high weight alone does not exclude nutritional deficiencies or other risks when the diet is severely restricted."
   - "Pediatric Feeding Disorder (PFD) and Avoidant/Restrictive Food Intake Disorder (ARFID) may overlap, but are not the same."
   - "Before choosing therapy, establish which difficulty is primary and which practitioners or investigations are actually needed."
-evidenceLimitations: "Feeding difficulties are heterogeneous, and studies use different definitions and assessment tools. The Pediatric Feeding Disorder consensus proposes assessing four interrelated domains: medical, nutritional, feeding skills and psychosocial. Systematic reviews in autism show a higher prevalence of food selectivity and possible nutritional and medical consequences, but assessment methods vary. This page outlines a general assessment pathway and does not determine which investigations or treatment an individual child needs."
+evidenceLimitations: "Feeding difficulties are heterogeneous, and studies use different definitions and assessment tools. The Pediatric Feeding Disorder consensus proposes assessing four interrelated domains: medical, nutritional, feeding skills and psychosocial. Systematic reviews in autism show a higher prevalence of food selectivity and possible nutritional and medical consequences, but assessment methods vary. This page outlines a general assessment pathway and does not determine which investigations or treatment an individual child needs. Translation was prepared with automated assistance and compared with the Russian source for structure, key findings and safety warnings. Independent medical or native-language review was not conducted."
 sources:
   - title: "Autism spectrum disorder in under 19s: support and management - Recommendations"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
