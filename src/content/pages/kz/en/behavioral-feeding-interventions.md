@@ -120,7 +120,7 @@ It is particularly important to distinguish less intrusive strategies from proce
 
 Such procedures occur in research, including the small 2019 randomised study with six children. Their appearance in a publication does not mean they are necessary for every child, safe in all circumstances or appropriate as a first step. **Do not attempt escape extinction or nonremoval yourself at home**, particularly when there are signs of pain, swallowing difficulties or significant distress.
 
-Where possible, start with the least intrusive strategy appropriate to the specific goal. **Coughing, choking, suspected aspiration or signs of dehydration require stopping the relevant feeding activity immediately and seeking medical assessment. If breathing is impaired or there is another threat to life, call emergency services immediately on 103 or 112 in Kazakhstan.** Increased fear, significant distress, recurrent vomiting or worsening participation in ordinary meals require stopping the procedure and reviewing the plan.
+Where possible, start with the least intrusive strategy appropriate to the specific goal. **If coughing, choking or possible entry of food into the airway occurs, stop the current feeding activity and seek medical assessment. Signs of dehydration require urgent medical assessment. If breathing is impaired or there is another threat to life, call emergency services immediately on 103 or 112 in Kazakhstan.** Increased fear, significant distress, recurrent vomiting or worsening participation in ordinary meals require stopping the procedure and reviewing the plan.
 
 | Supportive practice | Reasons for concern |
 | --- | --- |
