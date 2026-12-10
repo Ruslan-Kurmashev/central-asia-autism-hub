@@ -10,7 +10,7 @@ section: parents
 topic: feeding-nutrition
 slug: behavioral-feeding-interventions
 translationKey: parents-behavioral-feeding-interventions
-translationStatus: pending
+translationStatus: checked
 audience:
   - parents
   - families
@@ -19,19 +19,20 @@ editor: Ruslan Kurmashev
 riskLevel: high
 disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
+publishedAt: 2026-12-10
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
 versionNote: "10 October 2026: urgent medical warning signs distinguished from reasons for planned review of a behavioural feeding approach. 9 December 2026: wording on evidence limitations clarified. 9 December 2026: added practical examples, explained research terms and clarified risks of coercion."
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 reviewDueAt: 2027-04-01
-draft: true
+draft: false
 keyPoints:
   - "Behavioural feeding approaches comprise different procedures rather than a single standard protocol."
   - "Evidence suggests improvements in selected outcomes such as food acceptance and mealtime behaviour, but autism-specific studies are small."
   - "Medical causes, nutritional risks and swallowing difficulties need to be ruled out before behavioural intervention."
   - "Escape extinction and nonremoval are more intrusive procedures and should not be an automatic first step."
   - "The goals should be safe eating, functional participation and wellbeing, not compliance or suppression of safe refusal."
-evidenceLimitations: "Autism-specific randomised studies of behavioural feeding interventions exist but remain small. One crossover RCT included only 6 children. A pilot parent-training RCT included 42 children. A broader 2026 systematic review included 11 RCTs of different interventions for early childhood feeding problems and noted small samples and short follow-up. Evidence for specific feeding outcomes therefore remains limited, and the findings cannot be generalised to all procedures or long-term outcomes."
+evidenceLimitations: "Autism-specific randomised studies of behavioural feeding interventions exist but remain small. One crossover RCT included only 6 children. A pilot parent-training RCT included 42 children. A broader 2026 systematic review included 11 RCTs of different interventions for early childhood feeding problems and noted small samples and short follow-up. Evidence for specific feeding outcomes therefore remains limited, and the findings cannot be generalised to all procedures or long-term outcomes. Translation was prepared with automated assistance and compared with the Russian source for structure, key findings and safety warnings. Independent medical or native-language review was not conducted."
 sources:
   - title: "Randomized controlled trial of an applied behavior analytic intervention for food selectivity in children with autism spectrum disorder"
     url: "https://pubmed.ncbi.nlm.nih.gov/31642526/"
@@ -157,7 +158,7 @@ Some studies report improvements in specific feeding outcomes. Small samples and
 
 ## Kazakhstan context
 
-In Kazakhstan, "behavioural feeding" or "ABA feeding" is not a separate regulated profession.
+In Kazakhstan, the labels "behavioural feeding" and "ABA feeding" alone do not establish professional qualifications or legal authority to provide a service.
 
 If the service is actually psychological support, legislation on psychological activity is relevant. If it constitutes medical activity, healthcare requirements and licensing apply. Check the organisation and type of activity through [eGov/eLicense](https://egov.kz/cms/en/services/proverka-razresheniy-i-licenziy).
 
