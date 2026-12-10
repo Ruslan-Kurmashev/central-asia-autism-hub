@@ -10,7 +10,7 @@ section: parents
 topic: feeding-nutrition
 slug: arfid-assessment-support
 translationKey: parents-arfid-assessment-support
-translationStatus: pending
+translationStatus: checked
 audience:
   - parents
   - families
@@ -19,19 +19,20 @@ editor: Ruslan Kurmashev
 riskLevel: high
 disclaimerType: medical
 conflictOfInterest: "No conflict of interest declared."
+publishedAt: 2026-12-10
 originalPublishedAt: 2026-10-01
 displayPublishedAt: 2026-10-01
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 versionNote: "9 December 2026: clarified the definition of ARFID, added a plain-language comparison, care-seeking guidance and explanations of the research."
 reviewDueAt: 2027-04-01
-draft: true
+draft: false
 keyPoints:
   - "ARFID cannot be determined solely by the number of foods in the diet. Medical, nutritional or significant psychosocial consequences of dietary restriction matter."
   - "Autism and ARFID co-occur more frequently than expected by chance, but food selectivity in an autistic child does not automatically mean ARFID."
   - "ARFID may involve deficiencies and other physical complications even at normal or high weight, so BMI alone does not exclude risk."
   - "Choose support after assessing the reason for restriction, medical stability, nutrition and effects on everyday life. No universal method fits every ARFID profile."
   - "Rapid deterioration in intake, dehydration, fainting, significant weakness, substantial weight loss or inability to maintain sufficient intake requires urgent medical assessment."
-evidenceLimitations: "ARFID is a heterogeneous disorder, and its diagnostic boundaries with Pediatric Feeding Disorder continue to be refined. A 2025 meta-analysis confirmed increased co-occurrence of autism and ARFID, but prevalence estimates were heterogeneous. The treatment evidence is developing: a 2024 scoping review identified small and heterogeneous studies, and a 2026 RCT of 98 children aged 6-12 with low weight found an advantage of FBT-ARFID for weight gain but not overall ARFID severity. These findings cannot automatically be generalised to other ages, people of normal or high weight or all ARFID profiles."
+evidenceLimitations: "ARFID is a heterogeneous disorder, and its diagnostic boundaries with Pediatric Feeding Disorder continue to be refined. A 2025 meta-analysis confirmed increased co-occurrence of autism and ARFID, but prevalence estimates were heterogeneous. The treatment evidence is developing: a 2024 scoping review identified small and heterogeneous studies, and a 2026 RCT of 98 children aged 6-12 with low weight found an advantage of FBT-ARFID for weight gain but not overall ARFID severity. These findings cannot automatically be generalised to other ages, people of normal or high weight or all ARFID profiles. Translation was prepared with automated assistance and compared with the Russian source for structure, key findings and safety warnings. Independent medical or native-language review was not conducted."
 sources:
   - title: "The Co-Occurrence of Autism and Avoidant/Restrictive Food Intake Disorder (ARFID): A Prevalence-Based Meta-Analysis"
     url: "https://pubmed.ncbi.nlm.nih.gov/39760303/"
