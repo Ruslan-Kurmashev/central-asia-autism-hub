@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-teacher-status-law-293
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2027-01-12'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 title: 'ҚР «Педагог мәртебесі туралы» заңы: құқықтар, міндеттер және кәсіптік қорғау'
 summary: '№ 293-VI заңның 2026 жылғы тамыздағы өзгерістері: педагогтің құқықтары, кәсіптік міндетіне жатпайтын жұмыстан қорғалу, біліктілік, педагогтік әдеп және білім алушылар алдындағы міндеттер.'
 description: 'Қазақстанның «Педагог мәртебесі туралы» № 293-VI заңына шолу: кәсіптік қызметті қорғау, құқықтар, міндеттер, біліктілікті арттыру және білім беру саласындағы әдеп.'

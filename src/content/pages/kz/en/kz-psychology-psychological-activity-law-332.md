@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-psychological-activity-law-332
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-15'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 language: en
 title: 'Kazakhstan Law No. 332-VIII: psychological practice, consent and registration'
 summary: 'A review of the Law on Psychological Practice of 2 July 2026: scope of practice, consent, registration, professional standards, ethics and certification dates.'

@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-psychological-activity-law-332
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-15'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 language: kk
 title: 'ҚР № 332-VIII Заңы: психологиялық қызмет, келісім және тіркелу'
 summary: '2026 жылғы 2 шілдедегі «Психологиялық қызмет туралы» Заңға шолу: құзырет шегі, келісім, тіркелу, кәсіптік стандарт, әдеп және сертификаттау мерзімдері.'

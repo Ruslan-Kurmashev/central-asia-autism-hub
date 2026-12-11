@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: 434-buiryq-psihologtardyn-adep-kodeksi
 translationKey: professionals-kz-psychology-ethics-code-order-434
-translationStatus: pending
+translationStatus: checked
 audience:
 - professionals
 author: Ruslan Kurmashev
@@ -20,9 +20,10 @@ disclaimerType: informational
 conflictOfInterest: Мүдделер қақтығысы туралы мәліметтерді жауапты редактор растауы қажет. Тәуелсіз құқықтық сараптама жүргізілген жоқ.
 originalPublishedAt: "2026-11-27"
 displayPublishedAt: "2026-11-27"
-updatedAt: "2026-11-28"
+updatedAt: 2026-12-11
 reviewDueAt: "2026-12-27"
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
 - Кодекстің қолжетімді үзіндісінің 2-тармағы № 332-VIII Заңның 3-бабындағы ерекшеліктерді ескере отырып, Қазақстандағы психологтарға қызмет нысаны мен орнына қарамастан қолданылады.
 - "№ 332-VIII Заңның 8-бабы жазбаша хабардарлығы туралы келісімді көздейді. Кәмелетке толмағандар үшін оны заңды өкілі береді, 4-тармақтағы ерекшеліктер сақталады."

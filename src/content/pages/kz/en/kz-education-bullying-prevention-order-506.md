@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-education-bullying-prevention-order-506
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
   - parents
@@ -14,9 +14,10 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-11-27'
 displayPublishedAt: '2026-11-27'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-27'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 title: 'Order No. 506: preventing bullying of children in Kazakhstan'
 summary: Responsibilities of educational organisations, deadlines for responding to bullying, support for autistic children, and the November 2026 amendments.
 description: A practical review of the rules for preventing child bullying under Order No. 506, taking account of the available edition dated 21 November 2026.

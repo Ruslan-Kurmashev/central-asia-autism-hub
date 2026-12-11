@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-education-bullying-prevention-order-506
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
   - parents
@@ -14,9 +14,10 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-11-27'
 displayPublishedAt: '2026-11-27'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-27'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 title: '№ 506 бұйрық: Қазақстанда баланы жәбірлеудің (буллингтің) алдын алу'
 summary: Білім беру ұйымдарының міндеттері, буллингке ден қою мерзімдері, аутизмі бар баланы қолдау және 2026 жылғы қарашадағы өзгерістер.
 description: 2026 жылғы 21 қарашадағы қолжетімді редакцияны ескере отырып, № 506 бұйрықпен бекітілген баланы жәбірлеудің алдын алу қағидаларына практикалық шолу.

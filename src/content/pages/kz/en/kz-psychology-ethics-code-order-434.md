@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: order-434-code-of-ethics-psychologists
 translationKey: professionals-kz-psychology-ethics-code-order-434
-translationStatus: pending
+translationStatus: checked
 audience:
 - professionals
 author: Ruslan Kurmashev
@@ -20,9 +20,10 @@ disclaimerType: informational
 conflictOfInterest: Conflict of interest information remains subject to confirmation by the responsible editor. No independent legal review has been conducted.
 originalPublishedAt: "2026-11-27"
 displayPublishedAt: "2026-11-27"
-updatedAt: "2026-11-28"
+updatedAt: 2026-12-11
 reviewDueAt: "2026-12-27"
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
 - Paragraph 2 of the available Code extract applies to psychologists in Kazakhstan regardless of the form or place of practice, subject to exceptions in Article 3 of Law No. 332-VIII.
 - Article 8 of Law No. 332-VIII requires written informed consent, provided by the legal representative for minors, subject to the exceptions in paragraph 4.

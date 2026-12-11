@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-autism-clinical-protocol
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-15'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 language: kk
 title: 'Қазақстанның АСБ жөніндегі клиникалық хаттамасы (2021): мазмұны және мәртебесін тексеру'
 summary: '2021 жылғы 30 шілдедегі № 145 АСБ диагностикасы мен емдеу хаттамасына шолу: клиникалық бағалау, қосымша зерттеулер, АХЖ-10, басқа нұсқаулықтардан айырмашылықтары және қолданыстағы мәртебесінің белгісіздігі.'

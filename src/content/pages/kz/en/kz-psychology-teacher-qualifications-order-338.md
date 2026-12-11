@@ -20,7 +20,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-teacher-qualifications-order-338
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -29,9 +29,10 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2027-01-12'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 sources:
   - title: Approval of the model qualification characteristics of teaching positions, Order No. 338 of 13 July 2009 (Russian)
     url: https://old.adilet.zan.kz/rus/docs/V090005750_

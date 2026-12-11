@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-preventive-examinations-264
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2027-01-12'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 title: 'Order No. ҚР ДСМ-264/2020: preventive medical examinations of children, 2026 edition'
 summary: 'What the rules on preventive medical examinations of children, as amended on 17 August 2026, cover: age groups, primary healthcare responsibilities, examination stages and referral to specialists.'
 featuredImageAlt: National flag of Kazakhstan, identifying the jurisdiction of the document.

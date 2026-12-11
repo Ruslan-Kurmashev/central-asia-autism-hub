@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: order-365-informed-consent
 translationKey: professionals-kz-psychology-informed-consent-order-365
-translationStatus: pending
+translationStatus: checked
 audience:
 - professionals
 author: Ruslan Kurmashev
@@ -20,9 +20,10 @@ disclaimerType: informational
 conflictOfInterest: Conflict of interest information remains subject to confirmation by the responsible editor. No independent legal review has been conducted.
 originalPublishedAt: "2026-11-27"
 displayPublishedAt: "2026-11-27"
-updatedAt: "2026-11-28"
+updatedAt: 2026-12-11
 reviewDueAt: "2026-12-27"
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
 - Order No. 365 approves the informed consent form for recipients of psychological assistance or their legal representatives.
 - Paragraph 9 of the form specifies four categories of information that psychologists undertake to communicate to legal representatives of minors.

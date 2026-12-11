@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: health-code-patient-rights-and-healthcare
 translationKey: professionals-kz-health-code-360
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-12
 updatedAt: 2026-12-11
 reviewDueAt: 2027-01-12
 versionNote: "The Russian review was expanded on 27 November 2026. Available official excerpts and reference versions were compared. Further searches on 11 December 2026 located Russian, Kazakh and English records, including excerpts on consent and refusal of care, but full current texts and amendment history could not be retrieved directly. No independent legal or medical review has been conducted. Check the applicable version before use."
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
   - "Articles 77, 78 and 134 govern the rights of citizens, children and patients in healthcare."
   - "Patients' rights to information, dignified treatment and refusal of care must be respected, subject to applicable exceptions and the rules for minors."

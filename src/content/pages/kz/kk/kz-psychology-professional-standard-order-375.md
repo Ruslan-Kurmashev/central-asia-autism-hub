@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: 375-buiryq-psihologtin-kasiptik-standarty
 translationKey: professionals-kz-psychology-professional-standard-order-375
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -20,9 +20,10 @@ disclaimerType: informational
 conflictOfInterest: "Мүдделер қақтығысы туралы мәліметтерді жауапты редактор растауы тиіс. Материал заңнаманың ресми түсіндірмесі болып табылмайды."
 originalPublishedAt: 2026-11-27
 displayPublishedAt: 2026-11-27
-updatedAt: 2026-11-28
+updatedAt: 2026-12-11
 reviewDueAt: 2026-12-27
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
   - "Кәсіптік стандарттың 8-тармағында төрт кәсіп карточкасы көрсетілген. Олардың әрқайсысы салалық біліктілік шеңберінің 6-деңгейіне сәйкес келеді."
   - "9-тармақта бала психологының 3-18 жастағы балалар мен жасөспірімдермен жұмысы сипатталған. Тиісті білімі болған жағдайда жұмыс өтілі талап етілмейді."

@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: 365-buiryq-psihologiyalyq-komekke-kelisim
 translationKey: professionals-kz-psychology-informed-consent-order-365
-translationStatus: pending
+translationStatus: checked
 audience:
 - professionals
 author: Ruslan Kurmashev
@@ -20,9 +20,10 @@ disclaimerType: informational
 conflictOfInterest: Мүдделер қақтығысы туралы мәліметтерді жауапты редактор растауы қажет. Тәуелсіз құқықтық сараптама жүргізілген жоқ.
 originalPublishedAt: "2026-11-27"
 displayPublishedAt: "2026-11-27"
-updatedAt: "2026-11-28"
+updatedAt: 2026-12-11
 reviewDueAt: "2026-12-27"
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
 - "№ 365 бұйрық психологиялық көмек алушының немесе оның заңды өкілінің хабардарлығы туралы келісімнің нысанын бекітеді."
 - Нысанның 9-тармағында психолог кәмелетке толмаған адамның заңды өкілдеріне хабарлауға міндеттенетін мәліметтердің төрт санаты көрсетілген.

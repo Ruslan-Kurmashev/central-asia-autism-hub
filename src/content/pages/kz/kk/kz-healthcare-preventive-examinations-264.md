@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-preventive-examinations-264
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2027-01-12'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 title: '№ ҚР ДСМ-264/2020 бұйрық: балаларды профилактикалық медициналық қарап-тексеру, 2026 жылғы редакция'
 summary: '2026 жылғы 17 тамыздағы өзгерістер ескерілген балаларды профилактикалық медициналық қарап-тексеру қағидалары: жас тобы, МСАК ұйымдарының міндеттері, қарап-тексеру кезеңдері және бейінді мамандарға жіберу тәртібі.'
 featuredImageAlt: Қазақстан Республикасының мемлекеттік туы, құжаттың қай елге тиесілі екенін көрсетеді.

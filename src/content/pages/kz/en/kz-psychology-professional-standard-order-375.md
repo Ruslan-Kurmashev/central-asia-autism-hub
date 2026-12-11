@@ -10,7 +10,7 @@ section: professionals
 topic: guidelines
 slug: order-375-professional-standard-psychologists
 translationKey: professionals-kz-psychology-professional-standard-order-375
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -20,9 +20,10 @@ disclaimerType: informational
 conflictOfInterest: "Conflict of interest information remains subject to confirmation by the responsible editor. This material is not an official interpretation of legislation."
 originalPublishedAt: 2026-11-27
 displayPublishedAt: 2026-11-27
-updatedAt: 2026-11-28
+updatedAt: 2026-12-11
 reviewDueAt: 2026-12-27
-draft: true
+publishedAt: 2026-12-11
+draft: false
 keyPoints:
   - "Paragraph 8 of the professional standard lists four occupational profiles, all at level 6 of the sectoral qualifications framework."
   - "Paragraph 9 describes the work of child psychologists with children and adolescents aged 3-18 and allows entry without prior experience when the relevant educational requirements are met."

@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-mental-health-standard-224
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2027-01-12'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 title: '№ ҚР ДСМ-224/2020 бұйрығы: психикалық денсаулық саласындағы көмекті ұйымдастыру'
 summary: '2024 жылғы редакциядағы психикалық денсаулық стандартына шолу: медициналық-санитариялық алғашқы көмек, психикалық денсаулық орталықтары, бейінді дәрігерге жолдау, мамандардың құзыреті және байқау.'
 featuredImageAlt: Қазақстанның мемлекеттік туы, құжаттың қай елге тиесілі екенін көрсетеді.

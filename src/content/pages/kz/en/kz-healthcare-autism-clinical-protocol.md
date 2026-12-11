@@ -4,7 +4,7 @@ country: kz
 section: professionals
 topic: guidelines
 translationKey: professionals-kz-autism-clinical-protocol
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -13,9 +13,10 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-11'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-15'
-draft: true
+publishedAt: 2026-12-11
+draft: false
 language: en
 title: 'Kazakhstan’s clinical protocol on ASD (2021): content and status review'
 summary: 'A review of ASD diagnosis and treatment protocol No. 145 of 30 July 2021: clinical assessment, additional investigations, ICD-10, differences from other guidelines and uncertainty about its current status.'
