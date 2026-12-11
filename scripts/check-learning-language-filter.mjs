@@ -45,7 +45,7 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
   ]) {
     assert.ok(html.includes(link), 'Missing localized learning course on ' + lang + ': ' + link);
   }
-  // Ten user-approved free-to-learn providers must appear as ten separate
+  // Nine remaining approved free-to-learn providers must appear as nine separate
   // cards on each UI language. The filter language is the teaching language.
   const newlyApproved = [
     [
@@ -54,10 +54,6 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     ],
     [
         "https://circa.educ.ubc.ca/autism-and-neurodiversity-in-early-childcare/",
-        "en"
-    ],
-    [
-        "https://circa.educ.ubc.ca/autism-and-neurodiversity-in-primary-care/",
         "en"
     ],
     [
@@ -96,11 +92,12 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     assert.ok(matches[0].includes('data-language="' + teachingLanguage + '"'),
       'Incorrect actual teaching language on ' + lang + ': ' + url);
   }
-  assert.equal(newCards.length, 56,
-    'Exactly 56 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
-  const primaryCare = newCards.find((card) => card.includes('autism-and-neurodiversity-in-primary-care/'));
-  assert.ok(primaryCare && primaryCare.includes('2026'),
-    'Time-limited free primary-care course must disclose its 2026 deadline in ' + lang);
+  assert.equal(newCards.length, 55,
+    'Exactly 55 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
+  // UBC announced mandatory fees from 19 November 2026. Preserve an explicit exclusion check.
+  assert.ok(!html.includes('autism-and-neurodiversity-in-primary-care/') &&
+    !html.includes('course-ubc-neurodiversity-primary-care'),
+    'Withdrawn paid UBC primary-care programme must not appear in ' + lang);
   // Check all five newly approved sensory programmes in every catalogue
   // locale, while keeping teaching language independent from UI language.
   for (const [url, actualTeachingLanguage] of [

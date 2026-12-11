@@ -16,7 +16,7 @@ conflictOfInterest: "No financial arrangement or paid placement with the provide
 publishedAt: 2026-10-27
 updatedAt: 2026-10-27
 reviewDueAt: 2026-11-18
-draft: false
+draft: true
 provider: "University of British Columbia, CIRCA and UBC CPD"
 learningKind: course
 topicArea: autism
