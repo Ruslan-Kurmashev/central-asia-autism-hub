@@ -21,9 +21,9 @@ conflictOfInterest: No conflict of interest declared. This publication is not an
 publishedAt: 2026-12-10
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: '2026-12-10'
+updatedAt: 2026-12-11
 reviewDueAt: '2026-12-07'
-versionNote: The source review of 26 November 2026 clarified consent, individual programmes, teaching assistants and monitoring, and added the paragraph 19 amendment. On 10 December 2026 the translation distinguished historical reference dates from confirmed legal commencement. Independent legal review is not claimed.
+versionNote: "11 December 2026: rechecked the paragraph 19 amendment and clarified its status according to reference sources. No independent legal or native-language review is claimed."
 draft: false
 keyPoints:
 - The PPSS is a collegiate body of an educational organisation, not a medical diagnostic service.
@@ -54,8 +54,8 @@ sources:
     url: https://gos24.kz/uploads/documents/2026-11/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7_92_%D1%81_28.11.pdf
     organisation: Ministry of Education of the Republic of Kazakhstan / copy hosted by Gos24.kz
     publicationYear: 2026
-    note: The extracted text was rechecked on 10 December 2026. It confirms registration No. 40411, the revised paragraph 19 and the commencement condition. The copy is hosted by a third party. Its electronic signature and page images could not be verified.
-    accessedAt: '2026-12-10'
+    note: "Extracted text confirms revised paragraph 19, four functional areas, equipment under Order No. 70 and a timetable approved by the head. Electronic signature and first official publication were not verified."
+    accessedAt: 2026-12-11
   - title: Reference information on the commencement of Order No. 324-НҚ (Russian)
     url: https://gos24.kz/news/9243
     organisation: Gos24.kz
@@ -80,6 +80,12 @@ sources:
     publicationYear: 2016
     note: The source review records a stated commencement date of 6 December 2026. Official publication and the current consolidated version remain unconfirmed.
     accessedAt: '2026-11-26'
+  - title: "Order No. 324-НҚ: legal reference status (Russian)"
+    url: "https://prg.kz/document/?doc_id=31750271"
+    organisation: "Paragraph (legal reference system)"
+    publicationYear: 2026
+    note: "The indexed record states that the amendment is in force from 28 November 2026. First official publication was not separately confirmed."
+    accessedAt: 2026-12-11
 ---
 
 ## Document profile
@@ -94,7 +100,7 @@ sources:
 | Commencement of the November amendment | 28 November 2026 according to reference sources. The date of first official publication still needs confirmation |
 | Official text | [Open the document in Adilet (Russian)](https://old.adilet.zan.kz/rus/docs/V2500036047) |
 
-At the source review on 26 November 2026, the November amendment was still described as forthcoming. Order No. 324-НҚ provides for commencement after ten calendar days have elapsed following its first official publication. Reference sources cited 28 November. That date has now passed, but the date of first official publication and the latest consolidated official version have not been independently confirmed as of 10 December 2026. For a particular decision, check the version applicable on the relevant date.
+On 11 December 2026, the available extracted text of a Reference Control Bank copy confirmed the amendment to paragraph 19. The Paragraph legal reference system lists Order No. 324-НҚ as in force from 28 November 2026. The order itself provides for commencement after ten calendar days have elapsed following its first official publication. The date of first official publication and the latest official consolidated version have not been independently confirmed. Check the version applicable on the relevant date for a legal decision.
 
 ## 1. What the order regulates
 
@@ -158,7 +164,7 @@ For example, a learner experiences overload after a noisy event. The team helps 
 
 ### Equipping the room
 
-Before purchasing equipment, consult the applicable version of Order No. 70. Order No. 323-НҚ of 11 November 2026 also amends the equipment standards. The reference system Paragraph gives 6 December 2026 as the commencement date. That date has passed, but the full official amendment and the date of official publication have not been confirmed. No equipment list is reproduced here.
+Before purchasing equipment, consult the applicable version of Order No. 70. Indexed text of Order No. 323-НҚ of 11 November 2026 confirms a change to the section on recommended room equipment. Paragraph gives 6 December 2026 as the commencement date. The full official amendment and first official publication date remain unconfirmed, so no specific equipment list or quantities are reproduced here.
 
 ## 7. Monitoring: more than academic attainment
 
@@ -184,8 +190,9 @@ If a learner attends lessons but experiences severe sensory overload after each 
 - [Support service rules as amended on 29 May 2026 (copy from the Reference Control Bank, Russian)](https://gos24.kz/uploads/documents/2026-06/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%9F%D0%9F%D0%A1_%D0%B2_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8_%D1%81_15.06.26%D0%B3..pdf).
 - [Order No. 324-НҚ of 11 November 2026 (copy from the Reference Control Bank, Russian)](https://gos24.kz/uploads/documents/2026-11/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7_92_%D1%81_28.11.pdf).
 - [Reference information on the commencement of Order No. 324-НҚ (Russian)](https://gos24.kz/news/9243).
+- [Order No. 324-НҚ: legal reference status (Russian)](https://prg.kz/document/?doc_id=31750271).
 - [Order No. 70 of 22 January 2016: equipment standards (Russian)](https://www.adilet.zan.kz/rus/docs/V1600013272/info).
 - [Order No. 323-НҚ of 11 November 2026: amendment to equipment standards (Russian)](https://prg.kz/document/?doc_id=34494383).
 - [Reference edition of equipment standards under Order No. 70 (Russian)](https://prg.kz/document/?doc_id=37661758).
 
-*Source review: 26 November 2026. Selected indexed records and the extracted November amendment were rechecked on 10 December 2026. The latest consolidated official version, first official publication dates for the November amendments and full official text of Order No. 323-НҚ still require confirmation. This material is not a legal opinion.*
+*Partial source recheck on 11 December 2026: the extracted copy confirms the revised paragraph 19. The latest official consolidated version, first official publication dates of the November amendments, electronic signature of the copy and full text of Order No. 323-НҚ still require confirmation. This material is not a legal opinion.*

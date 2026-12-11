@@ -12,7 +12,7 @@ translationStatus: checked
 audience:
   - parents
   - families
-versionNote: "9 November 2026: clarified school-based needs assessment, PMPK recommendations, individual support plans, parental consent, teaching assistant and medical grounds for home education. Original publication date retained. Updated English wording has not undergone independent legal or native-language review. 24 November 2026: updated official links, added a future enrolment checklist and eOtinish route, aligned the start-guide cross-link and removed duplicate sources. AI-assisted comparison, no independent legal or native-language review."
+versionNote: "11 December 2026: rechecked the paragraph 19 amendment and clarified its status according to reference sources. No independent legal or native-language review is claimed."
 featuredImage: "/central-asia-autism-hub/images/editorial/photos/kz-help-006.jpg"
 featuredImageAlt: "A school classroom with desks, learning materials and a board."
 author: Ruslan Kurmashev
@@ -22,7 +22,7 @@ disclaimerType: informational
 conflictOfInterest: "No conflict of interest declared."
 publishedAt: 2026-10-10
 originalPublishedAt: 2026-10-09
-updatedAt: 2026-11-24
+updatedAt: 2026-12-11
 reviewDueAt: 2026-12-01
 draft: false
 keyPoints:
@@ -41,7 +41,7 @@ sources:
     url: "https://adilet.zan.kz/rus/docs/V2500036047"
     organisation: "Adilet legal information system / Ministry of Education of Kazakhstan"
     publicationYear: 2025
-    note: "Order No. 92, amended by Order No. 144-NQ dated 29 May 2026."
+    note: "May amendment reviewed in this article. The November amendment to paragraph 19 is listed separately."
     accessedAt: 2026-10-09
   - title: "Amendments to the rules for psychological and pedagogical support"
     url: "https://adilet.zan.kz/rus/docs/V2600038856"
@@ -87,6 +87,18 @@ sources:
     organisation: "eOtinish / Kazakhstan government requests"
     note: "Official state requests and complaints platform with online government channels, in Russian."
     accessedAt: 2026-11-24
+  - title: "Order No. 324-НҚ of 11 November 2026 (copy from the Reference Control Bank, Russian)"
+    url: "https://gos24.kz/uploads/documents/2026-11/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7_92_%D1%81_28.11.pdf"
+    organisation: "Ministry of Education of the Republic of Kazakhstan / copy hosted by Gos24.kz"
+    publicationYear: 2026
+    note: "Extracted text confirms revised paragraph 19, four functional areas, equipment under Order No. 70 and a timetable approved by the head. Electronic signature and first official publication were not verified."
+    accessedAt: 2026-12-11
+  - title: "Order No. 324-НҚ: legal reference status (Russian)"
+    url: "https://prg.kz/document/?doc_id=31750271"
+    organisation: "Paragraph (legal reference system)"
+    publicationYear: 2026
+    note: "The indexed record states that the amendment is in force from 28 November 2026. First official publication was not separately confirmed."
+    accessedAt: 2026-12-11
 ---
 
 ## In brief
@@ -128,7 +140,9 @@ Read a PMPK conclusion for the specific educational needs, recommended condition
 
 ## What does the school support service do?
 
-Rules governing the school-based **psychological and pedagogical support service** were approved by **Order No. 92 of 29 April 2025** and amended by **Order No. 144-NQ of 29 May 2026**.
+Rules governing the school-based **psychological and pedagogical support service** were approved by Order No. 92 of 29 April 2025. Order No. 144-НҚ amended them in May 2026, and Order No. 324-НҚ amending paragraph 19 was adopted in November.
+
+Order No. 324-НҚ of 11 November 2026 amends paragraph 19. The available [amendment text (Russian)](https://gos24.kz/uploads/documents/2026-11/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7_92_%D1%81_28.11.pdf) provides for a support room for learners with special educational needs, with areas for teaching, individual support, small-group and group sessions, and sensory regulation. This does not require four separate rooms. Equipment is governed by Order No. 70. Reference sources give 28 November 2026 as the commencement date. First official publication has not been separately confirmed.
 
 The earlier **Order No. 6 of 12 January 2022** is no longer in force and should not be presented as the applicable set of rules.
 

@@ -12,7 +12,7 @@ translationStatus: checked
 audience:
   - parents
   - families
-versionNote: "10 October 2026: English translation of the Russian article dated 9 October 2026, reflecting Order No. 92 as amended by Order No. 144-NҚ of 29 May 2026 and the updated preschool organisation rules. 24 November 2026: updated the 2026 legal amendments, added region-dependent enrolment steps and written parental consent, clarified PMPK and kindergarten support, linked the English school guide, and removed the duplicate normative list. AI-assisted update without independent legal or native-language review."
+versionNote: "11 December 2026: rechecked the paragraph 19 amendment and clarified its status according to reference sources. No independent legal or native-language review is claimed."
 featuredImage: "/central-asia-autism-hub/images/editorial/photos/kz-help-005.jpg"
 featuredImageAlt: "Early learning toys arranged on shelves in a preschool setting."
 author: Ruslan Kurmashev
@@ -22,7 +22,7 @@ disclaimerType: informational
 conflictOfInterest: "No conflict of interest declared."
 publishedAt: 2026-10-10
 originalPublishedAt: 2026-10-09
-updatedAt: 2026-11-24
+updatedAt: 2026-12-11
 reviewDueAt: 2026-12-01
 draft: false
 keyPoints:
@@ -38,7 +38,7 @@ sources:
     url: "https://adilet.zan.kz/rus/docs/V2500036047"
     organisation: "Adilet legal information system / Ministry of Education of Kazakhstan"
     publicationYear: 2025
-    note: "Order No. 92 of 29 April 2025 in the version amended by Order No. 144-NQ of 29 May 2026."
+    note: "May amendment reviewed in this article. The November amendment to paragraph 19 is listed separately."
     accessedAt: 2026-10-09
   - title: "Amendments to the rules for psychological and educational support services"
     url: "https://adilet.zan.kz/rus/docs/V2600038856"
@@ -93,6 +93,18 @@ sources:
     publicationYear: 2026
     note: "Official documents and enrolment steps, conditional PMPK documentation, in Russian."
     accessedAt: 2026-11-24
+  - title: "Order No. 324-НҚ of 11 November 2026 (copy from the Reference Control Bank, Russian)"
+    url: "https://gos24.kz/uploads/documents/2026-11/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7_92_%D1%81_28.11.pdf"
+    organisation: "Ministry of Education of the Republic of Kazakhstan / copy hosted by Gos24.kz"
+    publicationYear: 2026
+    note: "Extracted text confirms revised paragraph 19, four functional areas, equipment under Order No. 70 and a timetable approved by the head. Electronic signature and first official publication were not verified."
+    accessedAt: 2026-12-11
+  - title: "Order No. 324-НҚ: legal reference status (Russian)"
+    url: "https://prg.kz/document/?doc_id=31750271"
+    organisation: "Paragraph (legal reference system)"
+    publicationYear: 2026
+    note: "The indexed record states that the amendment is in force from 28 November 2026. First official publication was not separately confirmed."
+    accessedAt: 2026-12-11
 ---
 
 ## In brief
@@ -140,7 +152,9 @@ The kindergarten's own support service can identify difficulties, assess educati
 
 ## What is psychological and educational support?
 
-Rules governing the psychological and educational support service were approved under **Order No. 92** and amended by **Order No. 144-NҚ of 29 May 2026**.
+Rules governing the psychological and educational support service were approved under Order No. 92. Order No. 144-НҚ amended them in May 2026, and Order No. 324-НҚ amending paragraph 19 was adopted in November.
+
+Order No. 324-НҚ of 11 November 2026 amends paragraph 19. The available [amendment text (Russian)](https://gos24.kz/uploads/documents/2026-11/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7_92_%D1%81_28.11.pdf) provides for a support room for learners with special educational needs, with areas for teaching, individual support, small-group and group sessions, and sensory regulation. This does not require four separate rooms. Equipment is governed by Order No. 70. Reference sources give 28 November 2026 as the commencement date. First official publication has not been separately confirmed.
 
 These rules expressly cover preschool education. The work may concern early social participation, play, communication and developmental needs.
 
