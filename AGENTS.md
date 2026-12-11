@@ -43,6 +43,7 @@ Read only the documents relevant to the task, but read each selected document co
 ## Technical boundaries
 
 - Preserve the existing Astro, TypeScript, Markdown Content Collections, and ordinary CSS architecture.
+- For the future Kazakhstan custom-domain migration, the owner approved public language-first URLs `/ru/`, `/kk/`, `/en/` without `/kz/`. Keep current GitHub Pages routes unchanged until a separately authorised and tested cutover. Preserve internal country metadata, locale-specific slugs and existing section segments. See `docs/decisions/2026-12-11-custom-domain-language-routes.md`.
 - Keep static output and GitHub Pages base-path compatibility.
 - Use the installed versions and existing patterns in `package.json`, `astro.config.mjs`, `src/content.config.ts`, and `src/lib/urls.ts` as the implementation baseline.
 - Do not add a backend, database, authentication, accounts, forms, payments, screening tools, diagnostic tools, personal-data collection, or new production dependencies without explicit approval.

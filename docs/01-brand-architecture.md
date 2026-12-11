@@ -145,6 +145,9 @@ Articles, city pages, and downloadable resources may be translated progressively
 
 ## 6. Website route structure
 
+**Owner decision, 11 December 2026 (future custom-domain migration):** The Kazakhstan public site will use `/ru/`, `/kk/`, and `/en/` without a `/kz/` country prefix on its own domain. Keep the existing GitHub Pages routes until the separately authorised migration is tested and ready. Country remains a separate internal content/configuration field. See [the decision record](decisions/2026-12-11-custom-domain-language-routes.md).
+
+
 The approved country-and-language structure is:
 
 ```text

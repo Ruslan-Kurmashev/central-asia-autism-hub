@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-11: Language-first public URLs on the Kazakhstan custom domain](2026-12-11-custom-domain-language-routes.md). Remove `/kz/` only during the approved future migration, preserve all locale and content relationships, and keep the live GitHub Pages routes until cutover.
+
 - [2026-12-10: Professional library header](2026-12-10-professional-library-header.md). Remove the overall Published count from the top-level professional directory in all locales. Keep area and catalogue counts and genuine publication statuses.
 
 - [2026-12-09: Internal version history for other approaches](2026-12-09-other-approaches-version-notes.md). Remove routine public version-note blocks from the four topics in this subgroup and their translations, retaining the audit history and essential safety disclosures.

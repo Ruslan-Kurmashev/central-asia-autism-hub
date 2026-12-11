@@ -184,6 +184,9 @@ Directory-style output and consistent trailing slashes should be used for stable
 
 ## 7. Country and language routing
 
+**Owner decision, 11 December 2026 (future custom-domain migration):** The Kazakhstan public site will use `/ru/`, `/kk/`, and `/en/` without a `/kz/` country prefix on its own domain. Keep the existing GitHub Pages routes until the separately authorised migration is tested and ready. Country remains a separate internal content/configuration field. See [the decision record](decisions/2026-12-11-custom-domain-language-routes.md).
+
+
 The approved first-country routes are:
 
 ```text
@@ -656,6 +659,8 @@ Action versions must be checked against current official documentation when the 
 GitHub Pages will not be enabled until the site is ready for a public launch review.
 
 ## 27. Custom-domain migration
+
+The 11 December 2026 decision additionally requires removing the public `/kz/` prefix at the future migration, not merely the repository base path. The earlier steps below describe the historical GitHub Pages plan. The eventual hosting provider, domain ownership, deployment credentials and migration implementation require separate confirmation. Preserve the current production site until the replacement passes the release gates. See [the decision record](decisions/2026-12-11-custom-domain-language-routes.md).
 
 The first version uses the free GitHub Pages project address.
 
