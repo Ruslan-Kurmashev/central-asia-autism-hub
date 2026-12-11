@@ -23,7 +23,7 @@ conflictOfInterest: "Мүдделер қақтығысы мәлімделмег�
 publishedAt: 2026-10-10
 originalPublishedAt: 2026-10-09
 updatedAt: 2026-12-11
-reviewDueAt: 2026-12-01
+reviewDueAt: 2026-12-14
 draft: false
 keyPoints:
   - "Мектепке қабылдау және ерекше білім беру жағдайларын ұйымдастыру бөлек сұрақтар, аутизм диагнозы баланың білім алу құқығын жоймайды."

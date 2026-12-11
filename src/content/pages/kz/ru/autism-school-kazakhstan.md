@@ -22,7 +22,7 @@ disclaimerType: informational
 conflictOfInterest: "Конфликт интересов не заявлен."
 publishedAt: 2026-10-09
 updatedAt: 2026-12-11
-reviewDueAt: 2026-12-01
+reviewDueAt: 2026-12-14
 draft: false
 keyPoints:
   - "Зачисление в школу и организация специальных условий являются отдельными вопросами, диагноз аутизма не отменяет право ребёнка на образование."

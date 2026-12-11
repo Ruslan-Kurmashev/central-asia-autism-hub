@@ -22,7 +22,7 @@ publishedAt: 2026-12-10
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
 updatedAt: 2026-12-11
-reviewDueAt: '2026-12-07'
+reviewDueAt: 2026-12-14
 versionNote: "11 December 2026: rechecked the paragraph 19 amendment and clarified its status according to reference sources. No independent legal or native-language review is claimed."
 draft: false
 keyPoints:
