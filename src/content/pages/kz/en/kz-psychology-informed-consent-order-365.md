@@ -33,36 +33,36 @@ keyPoints:
 - Article 8(4) of Law No. 332-VIII provides exceptions to informed consent requirements in cases involving signs of suicidal behaviour, crisis situations or information about domestic violence.
 evidenceLimitations: The original review relied on indexed extracts of the approved form and the official record. Only selected extracts and metadata could be reconfirmed during translation. This overview does not replace the current form, legal advice, individual medical consultation or sector-specific rules. Actual operation of the state register of psychologists has not been confirmed.
 sources:
-- title: Approval of the informed consent form for recipients of psychological assistance or their legal representatives. Order No. 365 of 18 September 2026 (Russian and Kazakh)
-  url: "https://old.adilet.zan.kz/rus/docs/V2600039918/compare"
-  organisation: Ministry of Labour and Social Protection / Adilet Legal Information System
-  publicationYear: 2026
-  note: Indexed text of order and approved form, paragraphs 1-14 and notes 1-4 in the original review. Only selected extracts reconfirmed.
-  accessedAt: "2026-12-11"
-- title: Record of Order No. 365 (Russian)
-  url: "https://old.adilet.zan.kz/rus/docs/V2600039918/info"
-  organisation: Adilet Legal Information System
-  publicationYear: 2026
-  note: Registration No. 39918 and official publication on 23 September 2026.
-  accessedAt: "2026-12-11"
-- title: Law on Psychological Practice No. 332-VIII of 2 July 2026 (Russian)
-  url: "https://old.adilet.zan.kz/rus/docs/Z2600000332"
-  organisation: Adilet Legal Information System
-  publicationYear: 2026
-  note: Articles 8-9, informed consent and recording.
-  accessedAt: "2026-12-11"
-- title: Law No. 332-VIII, comparison of language versions (Kazakh and Russian)
-  url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332/compare"
-  organisation: Adilet Legal Information System
-  publicationYear: 2026
-  note: Article 18, limits of psychological practice.
-  accessedAt: "2026-12-11"
-- title: Report on implementation of legislation as of 30 October 2026 (Russian)
-  url: "https://www.gov.kz/org/karaganda-enbek/documents/details/1093740?lang=ru"
-  organisation: Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan
-  publicationYear: 2026
-  note: Confirms adoption and registration of Order No. 365, not actual operation of the psychologists’ register.
-  accessedAt: "2026-12-11"
+  - title: Approval of the informed consent form for recipients of psychological assistance or their legal representatives. Order No. 365 of 18 September 2026 (Russian and Kazakh)
+    url: "https://old.adilet.zan.kz/rus/docs/V2600039918/compare"
+    organisation: Ministry of Labour and Social Protection / Adilet Legal Information System
+    publicationYear: 2026
+    note: Indexed text of order and approved form, paragraphs 1-14 and notes 1-4 in the original review. Only selected extracts reconfirmed.
+    accessedAt: "2026-12-11"
+  - title: Record of Order No. 365 (Russian)
+    url: "https://old.adilet.zan.kz/rus/docs/V2600039918/info"
+    organisation: Adilet Legal Information System
+    publicationYear: 2026
+    note: Registration No. 39918 and official publication on 23 September 2026.
+    accessedAt: "2026-12-11"
+  - title: Law on Psychological Practice No. 332-VIII of 2 July 2026 (Russian)
+    url: "https://old.adilet.zan.kz/rus/docs/Z2600000332"
+    organisation: Adilet Legal Information System
+    publicationYear: 2026
+    note: Articles 8-9, informed consent and recording.
+    accessedAt: "2026-12-11"
+  - title: Law No. 332-VIII, comparison of language versions (Kazakh and Russian)
+    url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332/compare"
+    organisation: Adilet Legal Information System
+    publicationYear: 2026
+    note: Article 18, limits of psychological practice.
+    accessedAt: "2026-12-11"
+  - title: Report on implementation of legislation as of 30 October 2026 (Russian)
+    url: "https://www.gov.kz/org/karaganda-enbek/documents/details/1093740?lang=ru"
+    organisation: Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan
+    publicationYear: 2026
+    note: Confirms adoption and registration of Order No. 365, not actual operation of the psychologists’ register.
+    accessedAt: "2026-12-11"
 ---
 
 ## Document details

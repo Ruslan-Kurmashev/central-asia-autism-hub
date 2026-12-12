@@ -32,42 +32,42 @@ keyPoints:
 - Article 18(3) of Law No. 332-VIII prohibits guaranteeing a specific outcome of psychological assistance, including in advertising.
 evidenceLimitations: The available opening of the reference copy (parts of paragraphs 1-4), indexed official extracts of the law and secondary reports were consulted. The complete official Code and registration record remain unavailable. This is not a comprehensive account of the Code.
 sources:
-- title: Approval of the Code of Ethics for Psychologists. Order No. 434 of 31 October 2026 (Russian)
-  url: "https://prg.kz/document/?doc_id=39492045"
-  organisation: Paragraf legal reference database
-  publicationYear: 2026
-  note: Accessible opening of the order and Code, parts of paragraphs 1-4.
-  accessedAt: "2026-12-11"
-- title: Law on Psychological Practice No. 332-VIII of 2 July 2026 (Russian)
-  url: "https://old.adilet.zan.kz/rus/docs/Z2600000332"
-  organisation: Adilet Legal Information System
-  publicationYear: 2026
-  note: Indexed extracts, Articles 8-9 and psychologists’ duties.
-  accessedAt: "2026-12-11"
-- title: Law No. 332-VIII, comparison of language versions (Kazakh and Russian)
-  url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332/compare"
-  organisation: Adilet Legal Information System
-  publicationYear: 2026
-  note: Article 18, professional restrictions.
-  accessedAt: "2026-12-11"
-- title: Kazakhstan approves the Code of Ethics for Psychologists (Russian)
-  url: "https://pharmreviews.kz/novosti/novosti-kazahstana/v-kazakhstane-utverzhden-kodeks-etiki-psikhologov"
-  organisation: PharmReviews
-  publicationYear: 2026
-  note: 16 November 2026. Secondary report of registration, commencement and provisions.
-  accessedAt: "2026-12-11"
-- title: Code of Ethics for Psychologists takes effect on 17 November 2026 (Russian)
-  url: "https://www.gos24.kz/news/9210"
-  organisation: Gos24
-  publicationYear: 2026
-  note: Secondary overview, not a substitute for the original.
-  accessedAt: "2026-12-11"
-- title: "Kazakhstan adopts a code of ethics for psychologists: what it prohibits (Russian)"
-  url: "https://kz.kursiv.media/2026-11-09/rlzh-eticheskii-kodeks-psihologa-prinyali-v-kazahstane-chto-on-zapreshhaet/"
-  organisation: Kursiv
-  publicationYear: 2026
-  note: 9 November 2026. News overview retained from the source article, not rechecked directly.
-  accessedAt: "2026-11-27"
+  - title: Approval of the Code of Ethics for Psychologists. Order No. 434 of 31 October 2026 (Russian)
+    url: "https://prg.kz/document/?doc_id=39492045"
+    organisation: Paragraf legal reference database
+    publicationYear: 2026
+    note: Accessible opening of the order and Code, parts of paragraphs 1-4.
+    accessedAt: "2026-12-11"
+  - title: Law on Psychological Practice No. 332-VIII of 2 July 2026 (Russian)
+    url: "https://old.adilet.zan.kz/rus/docs/Z2600000332"
+    organisation: Adilet Legal Information System
+    publicationYear: 2026
+    note: Indexed extracts, Articles 8-9 and psychologists’ duties.
+    accessedAt: "2026-12-11"
+  - title: Law No. 332-VIII, comparison of language versions (Kazakh and Russian)
+    url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332/compare"
+    organisation: Adilet Legal Information System
+    publicationYear: 2026
+    note: Article 18, professional restrictions.
+    accessedAt: "2026-12-11"
+  - title: Kazakhstan approves the Code of Ethics for Psychologists (Russian)
+    url: "https://pharmreviews.kz/novosti/novosti-kazahstana/v-kazakhstane-utverzhden-kodeks-etiki-psikhologov"
+    organisation: PharmReviews
+    publicationYear: 2026
+    note: 16 November 2026. Secondary report of registration, commencement and provisions.
+    accessedAt: "2026-12-11"
+  - title: Code of Ethics for Psychologists takes effect on 17 November 2026 (Russian)
+    url: "https://www.gos24.kz/news/9210"
+    organisation: Gos24
+    publicationYear: 2026
+    note: Secondary overview, not a substitute for the original.
+    accessedAt: "2026-12-11"
+  - title: "Kazakhstan adopts a code of ethics for psychologists: what it prohibits (Russian)"
+    url: "https://kz.kursiv.media/2026-11-09/rlzh-eticheskii-kodeks-psihologa-prinyali-v-kazahstane-chto-on-zapreshhaet/"
+    organisation: Kursiv
+    publicationYear: 2026
+    note: 9 November 2026. News overview retained from the source article, not rechecked directly.
+    accessedAt: "2026-11-27"
 ---
 
 ## Document details

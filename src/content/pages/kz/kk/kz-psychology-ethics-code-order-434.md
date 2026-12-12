@@ -32,48 +32,48 @@ keyPoints:
 - "№ 332-VIII Заңның 18-бабының 3) тармақшасы психологиялық көмектің нақты нәтижесіне, соның ішінде жарнамада, кепілдік беруге тыйым салады."
 evidenceLimitations: Анықтамалық көшірменің қолжетімді басы (1-4-тармақтардың бір бөлігі), заңның индекстелген ресми үзінділері және екінші дереккөздер қаралды. Кодекстің толық ресми редакциясы мен тіркеу карточкасы алынған жоқ. Материал Кодекстің барлық ережелерін қамтымайды.
 sources:
-- title: Психологтардың әдеп кодексін бекіту туралы. 2026 жылғы 31 қазандағы № 434 бұйрық (қазақша)
-  url: "https://prg.kz/document/?doc_id=38804979"
-  organisation: Параграф анықтамалық құқықтық базасы
-  publicationYear: 2026
-  note: Қазақша атауы мен қолжетімді үзіндісі.
-  accessedAt: "2026-12-11"
-- title: Психологтардың әдеп кодексін бекіту туралы № 434 бұйрық (орысша)
-  url: "https://prg.kz/document/?doc_id=39492045"
-  organisation: Параграф анықтамалық құқықтық базасы
-  publicationYear: 2026
-  note: Бұйрық пен Кодекстің басы, 1-4-тармақтардың қолжетімді бөлігі.
-  accessedAt: "2026-12-11"
-- title: Психологиялық қызмет туралы. 2026 жылғы 2 шілдедегі № 332-VIII Заң (қазақша)
-  url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332"
-  organisation: Әділет АҚЖ
-  publicationYear: 2026
-  note: Заңның индекстелген үзінділері, 8-9-баптар және психолог міндеттері.
-  accessedAt: "2026-12-11"
-- title: "№ 332-VIII Заңның тілдік нұсқаларын салыстыру (қазақша және орысша)"
-  url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332/compare"
-  organisation: Әділет АҚЖ
-  publicationYear: 2026
-  note: 18-бап, кәсіптік шектеулер.
-  accessedAt: "2026-12-11"
-- title: Қазақстанда психологтардың әдеп кодексі бекітілді (орысша)
-  url: "https://pharmreviews.kz/novosti/novosti-kazahstana/v-kazakhstane-utverzhden-kodeks-etiki-psikhologov"
-  organisation: PharmReviews
-  publicationYear: 2026
-  note: 2026 жылғы 16 қараша. Тіркеу, қолданысқа енгізу және нормалар жөніндегі екінші дереккөз.
-  accessedAt: "2026-12-11"
-- title: Психологтардың әдеп кодексі 2026 жылғы 17 қарашадан қолданылады (орысша)
-  url: "https://www.gos24.kz/news/9210"
-  organisation: Gos24
-  publicationYear: 2026
-  note: Анықтамалық шолу, түпнұсқаны алмастырмайды.
-  accessedAt: "2026-12-11"
-- title: "Қазақстанда психологтардың әдеп кодексі қабылданды: қандай тыйымдар бар (орысша)"
-  url: "https://kz.kursiv.media/2026-11-09/rlzh-eticheskii-kodeks-psihologa-prinyali-v-kazahstane-chto-on-zapreshhaet/"
-  organisation: Курсив
-  publicationYear: 2026
-  note: 2026 жылғы 9 қараша. Бастапқы мақаладан сақталған жаңалық шолуы, тікелей қайта тексерілмеді.
-  accessedAt: "2026-11-27"
+  - title: Психологтардың әдеп кодексін бекіту туралы. 2026 жылғы 31 қазандағы № 434 бұйрық (қазақша)
+    url: "https://prg.kz/document/?doc_id=38804979"
+    organisation: Параграф анықтамалық құқықтық базасы
+    publicationYear: 2026
+    note: Қазақша атауы мен қолжетімді үзіндісі.
+    accessedAt: "2026-12-11"
+  - title: Психологтардың әдеп кодексін бекіту туралы № 434 бұйрық (орысша)
+    url: "https://prg.kz/document/?doc_id=39492045"
+    organisation: Параграф анықтамалық құқықтық базасы
+    publicationYear: 2026
+    note: Бұйрық пен Кодекстің басы, 1-4-тармақтардың қолжетімді бөлігі.
+    accessedAt: "2026-12-11"
+  - title: Психологиялық қызмет туралы. 2026 жылғы 2 шілдедегі № 332-VIII Заң (қазақша)
+    url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332"
+    organisation: Әділет АҚЖ
+    publicationYear: 2026
+    note: Заңның индекстелген үзінділері, 8-9-баптар және психолог міндеттері.
+    accessedAt: "2026-12-11"
+  - title: "№ 332-VIII Заңның тілдік нұсқаларын салыстыру (қазақша және орысша)"
+    url: "https://old.adilet.zan.kz/kaz/docs/Z2600000332/compare"
+    organisation: Әділет АҚЖ
+    publicationYear: 2026
+    note: 18-бап, кәсіптік шектеулер.
+    accessedAt: "2026-12-11"
+  - title: Қазақстанда психологтардың әдеп кодексі бекітілді (орысша)
+    url: "https://pharmreviews.kz/novosti/novosti-kazahstana/v-kazakhstane-utverzhden-kodeks-etiki-psikhologov"
+    organisation: PharmReviews
+    publicationYear: 2026
+    note: 2026 жылғы 16 қараша. Тіркеу, қолданысқа енгізу және нормалар жөніндегі екінші дереккөз.
+    accessedAt: "2026-12-11"
+  - title: Психологтардың әдеп кодексі 2026 жылғы 17 қарашадан қолданылады (орысша)
+    url: "https://www.gos24.kz/news/9210"
+    organisation: Gos24
+    publicationYear: 2026
+    note: Анықтамалық шолу, түпнұсқаны алмастырмайды.
+    accessedAt: "2026-12-11"
+  - title: "Қазақстанда психологтардың әдеп кодексі қабылданды: қандай тыйымдар бар (орысша)"
+    url: "https://kz.kursiv.media/2026-11-09/rlzh-eticheskii-kodeks-psihologa-prinyali-v-kazahstane-chto-on-zapreshhaet/"
+    organisation: Курсив
+    publicationYear: 2026
+    note: 2026 жылғы 9 қараша. Бастапқы мақаладан сақталған жаңалық шолуы, тікелей қайта тексерілмеді.
+    accessedAt: "2026-11-27"
 ---
 
 ## Құжат туралы мәлімет
