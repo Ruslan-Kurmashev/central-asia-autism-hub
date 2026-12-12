@@ -14,9 +14,9 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-11-27'
 displayPublishedAt: '2026-11-27'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2026-12-27'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: '№ 506 бұйрық: Қазақстанда баланы жәбірлеудің (буллингтің) алдын алу'
 summary: Білім беру ұйымдарының міндеттері, буллингке ден қою мерзімдері, аутизмі бар баланы қолдау және 2026 жылғы қарашадағы өзгерістер.

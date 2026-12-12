@@ -20,9 +20,9 @@ disclaimerType: informational
 conflictOfInterest: "Мүдделер қақтығысы туралы мәліметтерді жауапты редактор растауы тиіс. Материал заңнаманың ресми түсіндірмесі болып табылмайды."
 originalPublishedAt: 2026-11-27
 displayPublishedAt: 2026-11-27
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: 2026-12-27
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 keyPoints:
   - "Кәсіптік стандарттың 8-тармағында төрт кәсіп карточкасы көрсетілген. Олардың әрқайсысы салалық біліктілік шеңберінің 6-деңгейіне сәйкес келеді."

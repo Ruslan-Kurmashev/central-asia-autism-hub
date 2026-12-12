@@ -14,9 +14,9 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-11-27'
 displayPublishedAt: '2026-11-27'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2026-12-27'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: 'Order No. 506: preventing bullying of children in Kazakhstan'
 summary: Responsibilities of educational organisations, deadlines for responding to bullying, support for autistic children, and the November 2026 amendments.

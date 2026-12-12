@@ -20,9 +20,9 @@ disclaimerType: informational
 conflictOfInterest: Conflict of interest information remains subject to confirmation by the responsible editor. No independent legal review has been conducted.
 originalPublishedAt: "2026-11-27"
 displayPublishedAt: "2026-11-27"
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: "2026-12-27"
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 keyPoints:
 - Paragraph 2 of the available Code extract applies to psychologists in Kazakhstan regardless of the form or place of practice, subject to exceptions in Article 3 of Law No. 332-VIII.

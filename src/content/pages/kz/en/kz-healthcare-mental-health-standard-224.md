@@ -13,9 +13,9 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2027-01-12'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: 'Order No. ҚР ДСМ-224/2020: organisation of mental healthcare'
 summary: 'A review of the mental health standard as revised in 2024: primary healthcare, mental health centres, referral to specialist physicians, professional responsibilities and follow-up.'

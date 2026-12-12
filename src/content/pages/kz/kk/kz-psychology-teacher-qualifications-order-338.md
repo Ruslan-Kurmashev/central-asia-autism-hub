@@ -29,9 +29,9 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2027-01-12'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 sources:
   - title: Педагог лауазымдарының үлгілік біліктілік сипаттамаларын бекіту туралы. 2009 жылғы 13 шілдедегі № 338 бұйрық

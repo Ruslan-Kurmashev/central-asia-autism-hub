@@ -13,9 +13,9 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2026-12-14'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: 'Paediatric care standard: early identification of autism and M-CHAT-R'
 summary: 'A review of the paediatric care standard under Order No. ҚР ДСМ-25 (2022), as revised by Order No. 11 (2025): screening age, follow-up, early intervention and a discrepancy with the original M-CHAT-R/F algorithm.'

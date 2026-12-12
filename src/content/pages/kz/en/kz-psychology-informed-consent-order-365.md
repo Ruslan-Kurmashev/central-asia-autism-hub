@@ -20,9 +20,9 @@ disclaimerType: informational
 conflictOfInterest: Conflict of interest information remains subject to confirmation by the responsible editor. No independent legal review has been conducted.
 originalPublishedAt: "2026-11-27"
 displayPublishedAt: "2026-11-27"
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: "2026-12-27"
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 keyPoints:
 - Order No. 365 approves the informed consent form for recipients of psychological assistance or their legal representatives.

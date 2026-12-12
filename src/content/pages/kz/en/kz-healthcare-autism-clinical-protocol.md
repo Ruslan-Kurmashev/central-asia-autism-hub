@@ -13,9 +13,9 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2026-12-15'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 language: en
 title: 'Kazakhstan’s clinical protocol on ASD (2021): content and status review'

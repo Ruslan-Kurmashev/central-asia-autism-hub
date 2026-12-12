@@ -13,9 +13,9 @@ riskLevel: high
 disclaimerType: medical
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2026-12-14'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: 'Педиатриялық көмек стандарты: аутизмді ерте анықтау және M-CHAT-R'
 summary: '№ ҚР ДСМ-25 (2022) бұйрығымен бекітіліп, № 11 (2025) бұйрығымен жаңа редакцияда жазылған педиатриялық көмек стандартына шолу: скрининг жасы, нақтылау кезеңі, ерте араласу және M-CHAT-R/F түпнұсқа алгоритмімен сәйкессіздік.'

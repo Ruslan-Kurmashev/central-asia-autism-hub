@@ -13,9 +13,9 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2027-01-12'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: 'ҚР «Педагог мәртебесі туралы» заңы: құқықтар, міндеттер және кәсіптік қорғау'
 summary: '№ 293-VI заңның 2026 жылғы тамыздағы өзгерістері: педагогтің құқықтары, кәсіптік міндетіне жатпайтын жұмыстан қорғалу, біліктілік, педагогтік әдеп және білім алушылар алдындағы міндеттер.'

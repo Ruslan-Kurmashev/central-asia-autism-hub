@@ -20,9 +20,9 @@ disclaimerType: informational
 conflictOfInterest: "Conflict of interest information remains subject to confirmation by the responsible editor. This material is not an official interpretation of legislation."
 originalPublishedAt: 2026-11-27
 displayPublishedAt: 2026-11-27
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: 2026-12-27
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 keyPoints:
   - "Paragraph 8 of the professional standard lists four occupational profiles, all at level 6 of the sectoral qualifications framework."

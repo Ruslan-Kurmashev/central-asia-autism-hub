@@ -13,9 +13,9 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2027-01-12'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 title: 'Kazakhstan Law on the Status of a Teacher: rights, duties and professional protection'
 summary: 'Law No. 293-VI, including the August 2026 amendments: teachers’ rights, protection from duties unrelated to their role, qualifications, professional ethics and responsibilities towards learners.'

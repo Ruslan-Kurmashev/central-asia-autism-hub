@@ -13,9 +13,9 @@ riskLevel: moderate
 disclaimerType: informational
 originalPublishedAt: '2026-10-12'
 displayPublishedAt: '2026-10-12'
-updatedAt: 2026-12-11
+updatedAt: 2026-12-12
 reviewDueAt: '2026-12-15'
-publishedAt: 2026-12-11
+publishedAt: 2026-12-12
 draft: false
 language: kk
 title: 'ҚР № 332-VIII Заңы: психологиялық қызмет, келісім және тіркелу'
