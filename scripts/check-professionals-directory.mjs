@@ -227,6 +227,62 @@ const secondTranslations = {
     }
   ]
 };
+const thirdTranslations = {
+  "en": [
+    {
+      "key": "professionals-kz-child-correction-support-law-343",
+      "slug": "law-343-social-medical-pedagogical-support",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-social-code-224",
+      "slug": "social-code-special-social-services",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-disability-assessment-order-260",
+      "slug": "order-260-medical-social-assessment-disability",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-social-service-joint-order",
+      "slug": "joint-order-49-54-7-child-social-support-standards",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-special-social-services-order-165",
+      "slug": "order-165-special-social-services-education-child-rights",
+      "category": "social-support"
+    }
+  ],
+  "kk": [
+    {
+      "key": "professionals-kz-child-correction-support-law-343",
+      "slug": "343-zan-aleumettik-meditsinalyk-pedagogikalyk-koldau",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-social-code-224",
+      "slug": "aleumettik-kodeks-arnauly-aleumettik-kyzmetter",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-disability-assessment-order-260",
+      "slug": "260-buiryk-meditsinalyk-aleumettik-saraptama-mugedektik",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-social-service-joint-order",
+      "slug": "49-54-7-birlesken-buiryk-aleumettik-koldau-standarttary",
+      "category": "social-support"
+    },
+    {
+      "key": "professionals-kz-special-social-services-order-165",
+      "slug": "165-buiryk-bilim-beru-arnuly-aleumettik-kyzmetter",
+      "category": "social-support"
+    }
+  ]
+};
 const ids = ['guidelines', 'family-communication', 'assessment-context', 'evidence-support', 'ethics', 'practice-tools'];
 // CSS emitted assets are content-hashed. The HTML must reference our directory stylesheet
 // indirectly via Astro's static asset pipeline.
@@ -528,7 +584,7 @@ for (const [locale, copy] of Object.entries(expected)) {
       const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
       assert.ok(article.includes('article-v2__sources'), locale + ': translated article sources missing: ' + key);
     }
-    for (const { key, slug, category } of secondTranslations[locale]) {
+    for (const { key, slug, category } of [...secondTranslations[locale], ...thirdTranslations[locale]]) {
       const listing = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents', category, 'index.html'), 'utf8');
       const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
       assert.ok(listing.includes('href="' + href + '"'), locale + ': translated article not linked: ' + key);
@@ -539,7 +595,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   const hub = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents/index.html'), 'utf8');
   assert.equal((hub.match(/class="kz-documents__card"/g) ?? []).length, 5, locale + ': expected five Kazakhstan document categories');
   assert.ok(hub.includes('<strong>31</strong>'), locale + ': roadmap must state 31 planned documents');
-  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 20;
+  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 25;
   assert.ok(hub.includes('Опубликовано: <strong>' + kazakhDocumentPublicationCount + '</strong>') ||
     hub.includes((locale === 'en' ? 'Published' : locale === 'kk' ? 'Жарияланғаны' : 'Опубликовано') + ': <strong>' + kazakhDocumentPublicationCount + '</strong>'),
     locale + ': published Kazakhstan article count is incorrect');
@@ -558,7 +614,7 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(categoryHtml.includes('class="kz-documents__back" href="' + returnHref + '"'), locale + ': missing back-to-expanded-categories link: ' + category);
     assert.ok(!categoryHtml.includes('href="' + hubHref + '"'), locale + ': redundant card overview link: ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__entry"/g) ?? []).length, expectedCount, locale + ': incorrect document count for ' + category);
-    const publishedHere = locale === 'ru' ? expectedCount : ({ 'education-support': 9, 'healthcare-diagnosis': 5, 'psychological-practice': 6 }[category] ?? 0);
+    const publishedHere = locale === 'ru' ? expectedCount : ({ 'education-support': 9, 'healthcare-diagnosis': 5, 'psychological-practice': 6, 'social-support': 5 }[category] ?? 0);
     assert.equal((categoryHtml.match(/class="kz-documents__status"/g) ?? []).length, expectedCount - publishedHere, locale + ': unpublished document statuses incorrect for ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__article-link"/g) ?? []).length, publishedHere, locale + ': published documents must link to real articles only for ' + category);
     assert.ok(!categoryHtml.includes('href="undefined"'), locale + ': undefined link in ' + category);
