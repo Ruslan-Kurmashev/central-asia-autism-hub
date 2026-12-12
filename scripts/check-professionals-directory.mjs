@@ -101,6 +101,132 @@ const firstTranslations = {
     }
   ]
 };
+const secondTranslations = {
+  "en": [
+    {
+      "key": "professionals-kz-education-bullying-prevention-order-506",
+      "slug": "order-506-prevention-of-child-bullying",
+      "category": "education-support"
+    },
+    {
+      "key": "professionals-kz-autism-clinical-protocol",
+      "slug": "kazakhstan-autism-clinical-protocol-2021",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-health-code-360",
+      "slug": "health-code-patient-rights-and-healthcare",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-mental-health-standard-224",
+      "slug": "mental-health-care-standard-referral-pathways",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-paediatric-care-standard-11",
+      "slug": "paediatric-care-standard-m-chat-r",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-preventive-examinations-264",
+      "slug": "order-264-preventive-medical-examinations-children-2026",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-psychology-ethics-code-order-434",
+      "slug": "order-434-code-of-ethics-psychologists",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-psychology-informed-consent-order-365",
+      "slug": "order-365-informed-consent",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-psychology-professional-standard-order-375",
+      "slug": "order-375-professional-standard-psychologists",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-psychological-activity-law-332",
+      "slug": "psychological-practice-law-332-consent-registration",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-teacher-qualifications-order-338",
+      "slug": "order-338-teacher-qualification-requirements",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-teacher-status-law-293",
+      "slug": "teacher-status-law-rights-duties-and-protection",
+      "category": "psychological-practice"
+    }
+  ],
+  "kk": [
+    {
+      "key": "professionals-kz-education-bullying-prevention-order-506",
+      "slug": "506-buyryk-balany-zhabirleudin-aldyn-alu",
+      "category": "education-support"
+    },
+    {
+      "key": "professionals-kz-autism-clinical-protocol",
+      "slug": "kazakstan-asb-klinikalyk-hattama-2021",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-health-code-360",
+      "slug": "densaulyk-kodeksi-pacientterdin-kukyktary",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-mental-health-standard-224",
+      "slug": "psihikalyk-densaulyk-komegi-224-buyryk",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-paediatric-care-standard-11",
+      "slug": "pediatriyalyk-komek-standarty-m-chat-r",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-preventive-examinations-264",
+      "slug": "264-buiryk-balalardy-profilaktikalyk-meditsinalyk-karap-tekseru-2026",
+      "category": "healthcare-diagnosis"
+    },
+    {
+      "key": "professionals-kz-psychology-ethics-code-order-434",
+      "slug": "434-buiryq-psihologtardyn-adep-kodeksi",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-psychology-informed-consent-order-365",
+      "slug": "365-buiryq-psihologiyalyq-komekke-kelisim",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-psychology-professional-standard-order-375",
+      "slug": "375-buiryq-psihologtin-kasiptik-standarty",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-psychological-activity-law-332",
+      "slug": "332-zan-psihologiyalyk-kyzmet-kelisim-tirkelu",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-teacher-qualifications-order-338",
+      "slug": "338-buiryk-pedagogterdin-biliktilik-talaptary",
+      "category": "psychological-practice"
+    },
+    {
+      "key": "professionals-kz-teacher-status-law-293",
+      "slug": "pedagog-martebesi-turaly-zan-kukyktar-mindetter",
+      "category": "psychological-practice"
+    }
+  ]
+};
 const ids = ['guidelines', 'family-communication', 'assessment-context', 'evidence-support', 'ethics', 'practice-tools'];
 // CSS emitted assets are content-hashed. The HTML must reference our directory stylesheet
 // indirectly via Astro's static asset pipeline.
@@ -402,11 +528,18 @@ for (const [locale, copy] of Object.entries(expected)) {
       const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
       assert.ok(article.includes('article-v2__sources'), locale + ': translated article sources missing: ' + key);
     }
+    for (const { key, slug, category } of secondTranslations[locale]) {
+      const listing = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents', category, 'index.html'), 'utf8');
+      const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+      assert.ok(listing.includes('href="' + href + '"'), locale + ': translated article not linked: ' + key);
+      const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+      assert.ok(article.includes('article-v2__sources'), locale + ': translated article sources missing: ' + key);
+    }
   }
   const hub = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents/index.html'), 'utf8');
   assert.equal((hub.match(/class="kz-documents__card"/g) ?? []).length, 5, locale + ': expected five Kazakhstan document categories');
   assert.ok(hub.includes('<strong>31</strong>'), locale + ': roadmap must state 31 planned documents');
-  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 8;
+  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 20;
   assert.ok(hub.includes('Опубликовано: <strong>' + kazakhDocumentPublicationCount + '</strong>') ||
     hub.includes((locale === 'en' ? 'Published' : locale === 'kk' ? 'Жарияланғаны' : 'Опубликовано') + ': <strong>' + kazakhDocumentPublicationCount + '</strong>'),
     locale + ': published Kazakhstan article count is incorrect');
@@ -425,7 +558,7 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(categoryHtml.includes('class="kz-documents__back" href="' + returnHref + '"'), locale + ': missing back-to-expanded-categories link: ' + category);
     assert.ok(!categoryHtml.includes('href="' + hubHref + '"'), locale + ': redundant card overview link: ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__entry"/g) ?? []).length, expectedCount, locale + ': incorrect document count for ' + category);
-    const publishedHere = locale === 'ru' ? expectedCount : category === 'education-support' ? 8 : 0;
+    const publishedHere = locale === 'ru' ? expectedCount : ({ 'education-support': 9, 'healthcare-diagnosis': 5, 'psychological-practice': 6 }[category] ?? 0);
     assert.equal((categoryHtml.match(/class="kz-documents__status"/g) ?? []).length, expectedCount - publishedHere, locale + ': unpublished document statuses incorrect for ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__article-link"/g) ?? []).length, publishedHere, locale + ': published documents must link to real articles only for ' + category);
     assert.ok(!categoryHtml.includes('href="undefined"'), locale + ': undefined link in ' + category);
