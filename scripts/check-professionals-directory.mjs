@@ -283,6 +283,72 @@ const thirdTranslations = {
     }
   ]
 };
+const fourthTranslations = {
+  "en": [
+    {
+      "key": "professionals-kz-children-rights-law-345",
+      "slug": "law-345-child-rights-education-dignity",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-personal-data-law-94",
+      "slug": "law-94-personal-data-child-confidentiality",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-disability-convention-ratification-288",
+      "slug": "disability-rights-convention-kazakhstan-ratification",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-inclusion-policy-2025-2030",
+      "slug": "kazakhstan-inclusive-policy-concept-2025-2030",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-rights-child-violence-protection-38874",
+      "slug": "child-violence-protection-rules-38874",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-rights-digital-code-255",
+      "slug": "digital-code-255-digital-rights-accessibility",
+      "category": "rights-and-data"
+    }
+  ],
+  "kk": [
+    {
+      "key": "professionals-kz-children-rights-law-345",
+      "slug": "345-zan-balanyn-kukyktary-bilim-kadir-kasiet",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-personal-data-law-94",
+      "slug": "94-zan-balalardyn-derbes-derekteri-kupiyalyk",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-disability-convention-ratification-288",
+      "slug": "mugedekterdin-kukyktary-konventsiyasy-kazakstan",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-inclusion-policy-2025-2030",
+      "slug": "kazakstan-inkluzivti-sayasat-tuzhyrymdamasy-2025-2030",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-rights-child-violence-protection-38874",
+      "slug": "38874-balalardy-zorlyk-zombylyktan-korgau",
+      "category": "rights-and-data"
+    },
+    {
+      "key": "professionals-kz-rights-digital-code-255",
+      "slug": "255-tsifrlyk-kodeks-tsifrlyk-kukyktar-kolzhetimdilik",
+      "category": "rights-and-data"
+    }
+  ]
+};
 const ids = ['guidelines', 'family-communication', 'assessment-context', 'evidence-support', 'ethics', 'practice-tools'];
 // CSS emitted assets are content-hashed. The HTML must reference our directory stylesheet
 // indirectly via Astro's static asset pipeline.
@@ -584,7 +650,7 @@ for (const [locale, copy] of Object.entries(expected)) {
       const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
       assert.ok(article.includes('article-v2__sources'), locale + ': translated article sources missing: ' + key);
     }
-    for (const { key, slug, category } of [...secondTranslations[locale], ...thirdTranslations[locale]]) {
+    for (const { key, slug, category } of [...secondTranslations[locale], ...thirdTranslations[locale], ...fourthTranslations[locale]]) {
       const listing = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents', category, 'index.html'), 'utf8');
       const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
       assert.ok(listing.includes('href="' + href + '"'), locale + ': translated article not linked: ' + key);
@@ -595,7 +661,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   const hub = await readFile(path.resolve('dist/kz', locale, 'professionals/kazakhstan-documents/index.html'), 'utf8');
   assert.equal((hub.match(/class="kz-documents__card"/g) ?? []).length, 5, locale + ': expected five Kazakhstan document categories');
   assert.ok(hub.includes('<strong>31</strong>'), locale + ': roadmap must state 31 planned documents');
-  const kazakhDocumentPublicationCount = locale === 'ru' ? 31 : 25;
+  const kazakhDocumentPublicationCount = 31;
   assert.ok(hub.includes('Опубликовано: <strong>' + kazakhDocumentPublicationCount + '</strong>') ||
     hub.includes((locale === 'en' ? 'Published' : locale === 'kk' ? 'Жарияланғаны' : 'Опубликовано') + ': <strong>' + kazakhDocumentPublicationCount + '</strong>'),
     locale + ': published Kazakhstan article count is incorrect');
@@ -614,7 +680,7 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(categoryHtml.includes('class="kz-documents__back" href="' + returnHref + '"'), locale + ': missing back-to-expanded-categories link: ' + category);
     assert.ok(!categoryHtml.includes('href="' + hubHref + '"'), locale + ': redundant card overview link: ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__entry"/g) ?? []).length, expectedCount, locale + ': incorrect document count for ' + category);
-    const publishedHere = locale === 'ru' ? expectedCount : ({ 'education-support': 9, 'healthcare-diagnosis': 5, 'psychological-practice': 6, 'social-support': 5 }[category] ?? 0);
+    const publishedHere = locale === 'ru' ? expectedCount : ({ 'education-support': 9, 'healthcare-diagnosis': 5, 'psychological-practice': 6, 'social-support': 5, 'rights-and-data': 6 }[category] ?? 0);
     assert.equal((categoryHtml.match(/class="kz-documents__status"/g) ?? []).length, expectedCount - publishedHere, locale + ': unpublished document statuses incorrect for ' + category);
     assert.equal((categoryHtml.match(/class="kz-documents__article-link"/g) ?? []).length, publishedHere, locale + ': published documents must link to real articles only for ' + category);
     assert.ok(!categoryHtml.includes('href="undefined"'), locale + ': undefined link in ' + category);
