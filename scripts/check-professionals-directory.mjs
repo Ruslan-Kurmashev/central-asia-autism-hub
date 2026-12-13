@@ -578,7 +578,29 @@ for (const [locale, copy] of Object.entries(expected)) {
     "autism-crc-australia-balalardyn-funktsionaldyk-kushti-zhaktary-koldau-2024"
   ]
 };
-      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : country === 'au' ? localizedAu[locale] : [];
+      const localizedCa = {
+  "en": [
+    "cps-canada-early-autism-detection-2019",
+    "cps-canada-autism-diagnostic-assessment-2019",
+    "cps-canada-postdiagnostic-autism-support-2019"
+  ],
+  "kk": [
+    "cps-kanada-autizmdi-erte-anyktau-2019",
+    "cps-kanada-autizmdi-diagnostikalyk-bagalau-2019",
+    "cps-kanada-diagnozdan-keyingi-koldau-2019"
+  ]
+};
+      const localizedFr = {
+  "en": [
+    "has-france-autism-interventions-life-pathways-2026",
+    "has-france-autism-early-identification-diagnosis-2018"
+  ],
+  "kk": [
+    "has-frantsiya-autist-balalar-men-zhasospirimderdi-koldau-2026",
+    "has-frantsiya-autizmdi-erte-anyktau-diagnostikalau-2018"
+  ]
+};
+      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : country === 'au' ? localizedAu[locale] : country === 'ca' ? localizedCa[locale] : country === 'fr' ? localizedFr[locale] : [];
       const publishedCount = localizedPublished.length;
       assert.equal((detail.match(/class="international-guidelines__pending"/g) ?? []).length, identifiers.length - publishedCount,
         locale + ': published/unpublished status mismatch: ' + country);
@@ -593,8 +615,8 @@ for (const [locale, copy] of Object.entries(expected)) {
         assert.ok(article.includes('href="' + countryHref + '"'), 'Review must link back to issuing country: ' + slug);
         if (country === 'ca') {
           assert.ok(article.includes('cps.ca/en/documents/position/'), 'CPS original source missing: ' + slug);
-          assert.ok(article.includes('Паспорт документа'), 'Document passport missing: ' + slug);
-          assert.ok(article.includes('Казахстан'), 'National applicability warning missing: ' + slug);
+          assert.ok(article.includes({ru: 'Паспорт документа', en: 'Document profile', kk: 'Құжат'}[locale]), 'Document passport missing: ' + slug);
+          assert.ok(article.includes({ru: 'Казахстан', en: 'Kazakhstan', kk: 'Қазақстан'}[locale]), 'National applicability warning missing: ' + slug);
         }
       }
     }
