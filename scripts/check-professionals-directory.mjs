@@ -554,17 +554,29 @@ for (const [locale, copy] of Object.entries(expected)) {
         fr: ['has-franciya-podderzhka-autichnyh-detej-2026', 'has-franciya-vyyavlenie-diagnostika-autizma-2018'],
         nz: ['novaya-zelandiya-nacionalnoe-rukovodstvo-autizm-2022', 'novaya-zelandiya-gender-i-diagnostika-autizma-2024'],
       }[country];
-      const publishedCount = locale === 'ru' ? newlyPublished.length : 0;
+      const localizedUs = {
+  "en": [
+    "aap-2020-autism-identification-evaluation-management",
+    "aap-2020-developmental-surveillance-screening",
+    "aan-2020-sleep-disturbance-autistic-children"
+  ],
+  "kk": [
+    "aap-2020-autizmdi-anyktau-bagalau-koldau",
+    "aap-2020-damudy-bakylau-skrining",
+    "aan-2020-autist-balalardyn-uyky-buzylystary"
+  ]
+};
+      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : [];
+      const publishedCount = localizedPublished.length;
       assert.equal((detail.match(/class="international-guidelines__pending"/g) ?? []).length, identifiers.length - publishedCount,
         locale + ': published/unpublished status mismatch: ' + country);
       assert.equal((detail.match(/target="_blank" rel="noopener noreferrer"/g) ?? []).length, identifiers.length - publishedCount,
         locale + ': unreviewed documents must open official sources: ' + country);
-      for (const slug of newlyPublished) {
-        const href = '/central-asia-autism-hub/kz/ru/professionals/' + slug + '/';
+      for (const slug of localizedPublished) {
+        const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
         assert.ok(!html.includes('href="' + href + '"'), 'Published country guideline must only be listed in country directory: ' + slug);
-        if (locale !== 'ru') continue;
         assert.ok(detail.includes('href="' + href + '"'), 'Published review missing from its country directory: ' + slug);
-        const article = await readFile(path.resolve('dist/kz/ru/professionals', slug, 'index.html'), 'utf8');
+        const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
         assert.ok(article.includes('article-v2__sources'), 'International guideline must show its sources: ' + slug);
         assert.ok(article.includes('href="' + countryHref + '"'), 'Review must link back to issuing country: ' + slug);
         if (country === 'ca') {
