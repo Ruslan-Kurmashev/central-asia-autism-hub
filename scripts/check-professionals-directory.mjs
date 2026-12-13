@@ -566,7 +566,19 @@ for (const [locale, copy] of Object.entries(expected)) {
     "aan-2020-autist-balalardyn-uyky-buzylystary"
   ]
 };
-      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : [];
+      const localizedAu = {
+  "en": [
+    "autism-crc-australia-assessment-diagnosis-2023",
+    "autism-crc-australia-supporting-autistic-children-2023",
+    "autism-crc-australia-functional-strengths-support-needs-2024"
+  ],
+  "kk": [
+    "autism-crc-australia-autizmdi-bagalau-diagnostikalau-2023",
+    "autism-crc-australia-autist-balalar-men-otbasylaryn-koldau-2023",
+    "autism-crc-australia-balalardyn-funktsionaldyk-kushti-zhaktary-koldau-2024"
+  ]
+};
+      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : country === 'au' ? localizedAu[locale] : [];
       const publishedCount = localizedPublished.length;
       assert.equal((detail.match(/class="international-guidelines__pending"/g) ?? []).length, identifiers.length - publishedCount,
         locale + ': published/unpublished status mismatch: ' + country);
