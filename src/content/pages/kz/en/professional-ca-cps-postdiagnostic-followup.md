@@ -57,7 +57,7 @@ sources:
     url: https://doi.org/10.1136/bmj-2023-076733
     organisation: BMJ / Sandbank et al.
     publicationYear: 2023
-    note: Search through November 2021, limitations from bias and adverse-event reporting. Publisher lists a correction dated 11 May 2026 (doi:10.1136/bmj.s887). Abstract and correction notice checked 13 December 2026. Correction notice rechecked on 13 December 2026: reference details in supplementary tables S3 and S4 were completed. English.
+    note: "Search through November 2021, limitations from bias and adverse-event reporting. Publisher lists a correction dated 11 May 2026 (doi:10.1136/bmj.s887). Abstract and correction notice checked 13 December 2026. Correction notice rechecked on 13 December 2026: reference details in supplementary tables S3 and S4 were completed. English."
     accessedAt: '2026-11-25'
 ---
 
