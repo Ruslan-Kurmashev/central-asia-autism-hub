@@ -518,18 +518,34 @@ for (const [locale, copy] of Object.entries(expected)) {
       locale + ': country document count mismatch: ' + country);
     assert.ok(detail.includes('international-guidelines__disclaimer'), locale + ': missing jurisdiction warning for ' + country);
     if (country === 'uk') {
-      const slugs = [
-        'nice-cg128-diagnostika-autizma-u-detej',
-        'nice-cg170-podderzhka-detej-i-podrostkov',
-        'nice-cg142-diagnostika-i-podderzhka-vzroslyh',
-      ];
+      const slugs = {
+  "ru": [
+    "nice-cg128-diagnostika-autizma-u-detej",
+    "nice-cg170-podderzhka-detej-i-podrostkov",
+    "nice-cg142-diagnostika-i-podderzhka-vzroslyh"
+  ],
+  "en": [
+    "nice-cg128-autism-recognition-referral-diagnosis",
+    "nice-cg170-support-autistic-children-young-people",
+    "nice-cg142-autism-diagnosis-support-adults"
+  ],
+  "kk": [
+    "nice-cg128-balalarda-autizmdi-anyktau-diagnostikalau",
+    "nice-cg170-autist-balalar-men-zhasospirimderdi-koldau",
+    "nice-cg142-autist-eresekterdi-diagnostikalau-koldau"
+  ]
+}[locale];
+      assert.equal((detail.match(/class="international-guidelines__pending"/g) ?? []).length, 0,
+        locale + ': all three NICE reviews must be published');
       for (const slug of slugs) {
-        const href = '/central-asia-autism-hub/kz/ru/professionals/' + slug + '/';
+        const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
         assert.ok(!html.includes('href="' + href + '"'), 'NICE reviews must be listed only inside UK');
-        if (locale === 'ru') assert.ok(detail.includes('href="' + href + '"'), 'Published NICE review is missing from UK catalogue: ' + slug);
+        assert.ok(detail.includes('href="' + href + '"'), locale + ': NICE review missing from UK catalogue: ' + slug);
+        const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+        assert.ok(article.includes('article-v2__sources'), locale + ': NICE sources missing: ' + slug);
+        assert.ok(article.includes('guideline-flag-gb.svg'), locale + ': NICE flag missing: ' + slug);
+        assert.ok(article.includes('href="' + countryHref + '"'), locale + ': NICE country backlink missing: ' + slug);
       }
-      if (locale !== 'ru') assert.equal((detail.match(/class="international-guidelines__pending"/g) ?? []).length, 3,
-        locale + ': missing NICE translations must not be represented as published');
     } else {
       const newlyPublished = {
         us: ['aap-2020-vyyavlenie-ocenka-i-soprovozhdenie-ras', 'aap-nablyudenie-za-razvitiem-i-skrining-2020', 'aan-rekomendacii-narusheniya-sna-autizm-2020'],

@@ -1,0 +1,5 @@
+# NICE translations 33-35
+
+On 13 December 2026 the owner expressly requested publication after receiving the preparation report and caveats. Release authorization is recorded for the six EN/KK versions. The checked translation status reflects documented preparation checks and editor release authorization, not independent linguistic or clinical review. Original and display dates remain unchanged. Candidate first publication date: 13 December 2026. Preserve all limitations and medical disclaimers. No evidence verification statuses changed. No individual medical advice added.
+
+The indexed official NICE recommendations for CG128 1.3.2 and CG170 1.4.7 were checked again on 13 December, confirming the two previously reported wording clarifications. Russian originals aligned accordingly. Full repeat clinical source review was not possible. Russian-only related links remain explicitly labelled. UK catalogue checks now assert all three NICE routes in each locale, sources, country flag and backlink. All required quality gates remain enabled. Merge only after validation and browser QA pass.
