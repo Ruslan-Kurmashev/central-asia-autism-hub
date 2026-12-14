@@ -66,7 +66,7 @@ sources:
     url: "https://old.adilet.zan.kz/rus/docs/V2600038856"
     organisation: "Ministry of Education of Kazakhstan / Әділет"
     publicationYear: 2026
-    note: "Пункт 15 новой редакции Правил: ИППС, согласование, сроки реализации и мониторинг."
+    note: "Пункт 15 новой редакции Правил: ИППС согласовывается с родителями или иными законными представителями, реализуется в течение одной-трёх учебных четвертей, по завершении четверти проводится мониторинг."
     accessedAt: 2026-12-14
   - title: "Bard-Pondarré et al. Goal Attainment Scaling in rehabilitation: an educational review"
     url: "https://pubmed.ncbi.nlm.nih.gov/37317629/"

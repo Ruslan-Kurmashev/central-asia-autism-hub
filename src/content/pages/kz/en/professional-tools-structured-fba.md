@@ -102,7 +102,7 @@ It is not an autism diagnosis, a single test or a synonym for punishment or corr
 
 Injury, pain, seizure episodes, loss of skills or other concerning symptoms warrant appropriate medical assessment. Observation must not delay care. In a child with new-onset gait abnormality, arrange immediate referral to acute paediatric services. Sudden or rapidly progressive weakness of the limbs or face in a child requires immediate referral for neurological assessment (NICE NG127, 1.25.1 and 1.24.1). Local emergency arrangements apply in Kazakhstan. These NG127 recommendations apply to children under 16. Adults require appropriate medical assessment under local rules.
 
-When a person is found having convulsions, Kazakhstan's first-aid standard (Order No. ҚР ДСМ-269/2020, Annex 2, paragraph 15) calls for contacting 103 or 112. Do not delay emergency assistance for observation or a team meeting. NICE NG217 (1.1.1) recommends urgent specialist assessment after a first suspected seizure, not waiting during an ongoing seizure. This is a UK clinical reference, not a Kazakhstan service deadline.
+When a person is found having convulsions, Kazakhstan's first-aid standard (Order No. ҚР ДСМ-269/2020, Annex 2, paragraph 15) calls for contacting 103 or 112. Do not delay emergency assistance for observation or a team meeting. Do not cancel the emergency call solely because convulsions have stopped. NICE NG217 (1.1.1) recommends urgent specialist assessment after a first suspected seizure, not waiting during an ongoing seizure. This is a UK clinical reference, not a Kazakhstan service deadline.
 
 ## 2. Distinguish the form and function of behaviour
 

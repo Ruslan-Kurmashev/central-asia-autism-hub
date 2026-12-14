@@ -142,7 +142,7 @@ Identify three components: the need (what limits participation), urgency (whethe
 | Category | Features | Organisational response |
 | --- | --- | --- |
 | Emergency | Threat to life, breathing difficulty, ongoing convulsions, severe acute symptoms | Contact 103 or 112 in an emergency |
-| Urgent medical assessment | Suspected seizure that has ended, loss of skills, new concerning symptoms without immediate danger | Determine urgency with a healthcare professional, do not wait for a routine appointment if the condition worsens acutely |
+| Urgent medical assessment | After initial emergency risks have been assessed: a suspected seizure that has ended, loss of skills or other new symptoms without immediate danger | Determine urgency with a healthcare professional, do not wait for a routine appointment if the condition worsens acutely |
 | Planned interdisciplinary question | More information is needed for an individual plan | Agree consultation, tasks and timing |
 | Support without waiting for diagnosis | Accessible environment, visual schedule, communication support | Begin permissible measures within professional competence |
 
@@ -150,7 +150,7 @@ This is not a medical triage scale and does not override local emergency procedu
 
 New gait abnormalities and sudden weakness are not routine referral matters. NICE NG127 recommendation 1.25.1 calls for immediate referral to acute paediatric services for new-onset gait abnormality in a child. Recommendation 1.24.1 calls for immediate neurological assessment for sudden or rapidly progressive weakness of the limbs or face in a child. These are UK clinical urgency references. Kazakhstan's local emergency arrangements apply. These NG127 recommendations apply to children under 16. Adults require appropriate medical assessment under local rules.
 
-When a person is found having convulsions, Kazakhstan's first-aid standard (Order No. ҚР ДСМ-269/2020, Annex 2, paragraph 15) calls for contacting 103 or 112. Do not delay emergency assistance for observation or a team meeting. NICE NG217 (1.1.1) recommends urgent specialist assessment after a first suspected seizure, not waiting during an ongoing seizure. This is a UK clinical reference, not a Kazakhstan service deadline.
+When a person is found having convulsions, Kazakhstan's first-aid standard (Order No. ҚР ДСМ-269/2020, Annex 2, paragraph 15) calls for contacting 103 or 112. Do not delay emergency assistance for observation or a team meeting. Do not cancel the emergency call solely because convulsions have stopped. NICE NG217 (1.1.1) recommends urgent specialist assessment after a first suspected seizure, not waiting during an ongoing seizure. This is a UK clinical reference, not a Kazakhstan service deadline.
 
 ## 6. Kazakhstan: different systems, different legal bases
 
