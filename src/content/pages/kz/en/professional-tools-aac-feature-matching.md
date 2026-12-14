@@ -127,7 +127,7 @@ For multilingual users, check whether speech output or messages are available in
 
 ## 8. Measuring real benefit
 
-Track initiated messages, communication functions, independence, genuine communication opportunities, transfer across settings, satisfaction and rejection of the device. Do not reward any number of screen touches as success.
+Track initiated messages, communication functions, independence, genuine communication opportunities, transfer across settings, satisfaction and rejection of the device. Do not treat screen touches alone as a measure of success.
 
 For example, there were six situations in a day where the child wanted to communicate a need, and the system was used independently in four. Record 4/6 opportunities and the conditions. This does not mean 67% effectiveness of autism treatment.
 
@@ -155,8 +155,8 @@ The goal is not learning 40 pictograms, but independently expressing meaningful 
 2. Describe current communication methods.
 3. Identify barriers, available languages and life contexts.
 4. Compare low- and high-tech AAC options.
-5. Check access methods, field size and ease of navigation.
-6. Conduct accessible trial assessment in everyday life.
+5. Check access methods, selection field size and ease of navigation.
+6. Trial and assess accessible options in everyday life.
 7. Train partners in supportive communication.
 8. Record independent initiation, refusals and participation.
 9. Select a backup communication method.
@@ -164,7 +164,7 @@ The goal is not learning 40 pictograms, but independently expressing meaningful 
 
 ## 13. Existing tools and additional resources
 
-Rather than creating its own communication symbol system, AutismHub directs readers to the [ASHA AAC Practice Portal (English)](https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/) as a professional primary resource. Its Assessment section lists AAC feature comparison tools and tables, subject to their own licences and conditions. Inclusion in ASHA's list does not imply endorsement of every commercial product.
+Rather than creating its own communication symbol system, AutismHub directs readers to the [ASHA AAC Practice Portal (English)](https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/) as a professional primary resource. Its Assessment section lists AAC feature comparison tools and tables, subject to their own licences and conditions. Inclusion in ASHA's list does not imply endorsement of a particular commercial product.
 
 The AutismHub downloadable form does not copy protected instruments. It records needs, possible access methods, trial observations, partners to train and a monitoring plan.
 
@@ -178,4 +178,4 @@ The AutismHub downloadable form does not copy protected instruments. It records 
 - Blame the person when partners do not provide the system.
 - Remove AAC when the person refuses or displays “incorrect” behaviour.
 
-Evaluate AAC as sustainable access to full communication, not a technology purchase. The best option is one the person can and wants to use for meaningful messages.
+Evaluate AAC as sustainable access to full communication, not a technology purchase. Choose tools the person can and wants to use to express meaningful messages.

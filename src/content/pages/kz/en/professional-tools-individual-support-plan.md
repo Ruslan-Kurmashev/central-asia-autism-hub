@@ -94,11 +94,11 @@ A diagnostic report describes assessment findings. A support plan describes agre
 
 ## 2. Why functioning and participation matter more than therapy hours
 
-The WHO International Classification of Functioning (ICF) helps consider not only health characteristics but also activity, participation and environmental influences.
+The WHO International Classification of Functioning, Disability and Health (ICF) helps consider not only health characteristics but also activity, participation and environmental influences.
 
 | Focus | Example question | Example outcome |
 | --- | --- | --- |
-| Communication | Can the person communicate a need for a break? | Independently uses an accessible word, gesture or AAC |
+| Communication | Can the person communicate a need for a break? | Independently uses an accessible word, gesture or augmentative and alternative communication (AAC) |
 | Participation | Is shared play or a lesson accessible? | Participates in a desired activity with tolerable demands |
 | Daily living skills | Can they choose clothing and the order of activities? | Makes choices and completes manageable steps |
 | Comfort and safety | Can they leave intolerable noise? | Has access to a quiet place and a way to ask for it |
@@ -114,11 +114,11 @@ Distinguish observations (“asked for help three times during the school day”
 
 Consider the language situation: Kazakh and Russian, school conditions, access to communication tools and differences between home and the clinic.
 
-## 4. Formulating clear goals: SMART without mechanical formalism
+## 4. Formulating clear goals: SMART without rigid rules
 
 The popular SMART framework suggests specificity, measurability, achievability, relevance and a time limit. It is a tool for wording goals, not proof of quality of support.
 
-SMART helps formulate goals. Goal Attainment Scaling (GAS) comprises different methods of assessing attainment of individual goals, requiring carefully defined outcome levels and consistent measurement. The educational review by Bard-Pondarré and colleagues (2023) discusses methodological limitations of GAS in rehabilitation, not validation of the AutismHub form.
+Goal Attainment Scaling (GAS) comprises different methods of assessing attainment of individual goals, requiring carefully defined outcome levels and consistent measurement. The educational review by Bard-Pondarré and colleagues (2023) discusses methodological limitations of GAS in rehabilitation, not validation of the AutismHub form.
 
 Poor: “Improve socialisation”.
 
@@ -151,13 +151,13 @@ The editable AutismHub template contains these fields.
 
 ## 7. Who sets the goal?
 
-The best decisions involve the person and, where applicable, their legal representatives. A nonspeaking person can participate through visual choices, AAC, observable preferences and accessible explanations.
+Decisions should involve the person and, where applicable, their legal representatives. A nonspeaking person can participate through visual choices, AAC, observable preferences and accessible explanations.
 
 Goals based solely on adults' convenience require critical review. For example, forced eye contact should not be a standalone success measure if it does not meet the person's needs and causes discomfort.
 
 ## 8. Planning actions and implementation conditions
 
-Every action should answer: what will be done, in which situation, by whom, what preparation is needed and how intolerance will be recognised.
+Every action should answer: what will be done, in which situation, by whom, what preparation is needed and how discomfort or difficulty tolerating support will be recognised.
 
 For AAC, writing “provide cards” is not enough. Appropriate vocabulary, access to the system in daily life, prepared communication partners, ways to express refusal and monitoring of actual use are needed. If the plan depends on a complex device, provide an alternative communication method if the battery runs out.
 
@@ -179,7 +179,7 @@ Review timing depends on the goal, frequency of sessions and institutional requi
 
 Discuss whether there was a genuine opportunity to deliver support, whether health or environment changed, whether meaningful improvement occurred, what adverse effects were noted, whether the person agrees to continue and whether other professionals are needed.
 
-No effect despite adequate implementation is not a reason to automatically increase intensity. Reconsider the hypothesis, conditions and suitability of the approach.
+A lack of benefit despite adequate implementation is not a reason to automatically increase intensity. Reconsider the hypothesis, conditions and suitability of the approach.
 
 ## 12. Teaching scenario: preparing for a medical appointment
 

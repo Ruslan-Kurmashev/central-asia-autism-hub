@@ -30,7 +30,7 @@ keyPoints:
   - Environmental changes may be immediate and inexpensive without another diagnostic test.
   - Consider not only light and noise but also waiting, transitions, language, AAC access and ways to express pain or refusal.
   - The person’s preferences and actual participation should guide the accommodation and its review.
-  - Accommodations do not override safety requirements, other people’s accessibility, professional authority or institutional rules.
+  - Accommodations do not override safety requirements, other people’s access needs, professional authority or institutional rules.
 evidenceLimitations: This original accommodation map is not a validated sensory processing assessment, a lighting or acoustic design standard or a mandatory government form. An accommodation does not guarantee identical outcomes for everyone. NICE is an international reference. Requirements for premises and accessibility of institutions in Kazakhstan must be checked separately.
 sources:
   - title: 'NICE CG170: physical environment and processes of care'
@@ -86,15 +86,15 @@ In the WHO ICF framework, the environment can increase limitations or facilitate
 
 ## 2. Distinguish accommodations from therapy
 
-An accommodation reduces a barrier: softens irritating light, allows more time or enables a break request. It is not necessarily a separate treatment procedure and should not be sold with promises of eliminating autism.
+An accommodation reduces a barrier: reduces uncomfortable lighting, allows more time or enables a break request. It is not necessarily a separate treatment procedure and should not be sold with promises of eliminating autism.
 
-Sensory programmes, specialist exercises and commercial equipment are different categories of offerings. Evidence for a particular technology should be evaluated separately. A person's preference for a sensory room does not establish that a specific programme demonstrably changes autism.
+Sensory programmes, specialist exercises and commercial equipment are distinct from environmental accommodations. Evidence for a particular technology should be evaluated separately. A person's preference for a sensory room does not establish that a specific programme changes autism.
 
 ## 3. First ask what is difficult for the person
 
 Identify the barrier, meaningful goal and preference. A child may avoid the morning cafeteria queue not because they do not want to socialise, but because it is noisy and the waiting time is unpredictable.
 
-Participation may involve speech, gestures, AAC, a written questionnaire or observation of agreed preferences. Nonspeaking people must also be able to communicate “too bright”, “I want to leave” or “please don't touch me”.
+Participation may involve speech, gestures, augmentative and alternative communication (AAC), a written questionnaire or observation of agreed preferences. Nonspeaking people must also be able to communicate “too bright”, “I want to leave” or “please don't touch me”.
 
 ## 4. Map barriers and possible changes
 
@@ -169,7 +169,7 @@ The team needs named responsibilities: who provides the route, explains the chan
 
 Rules governing education and support include Order No. 92, Model Rules No. 385 and related instruments. They establish actual authority and mandatory procedures. AutismHub's original audit is not a replacement for these requirements or proof of compliance with sanitary, fire or building regulations.
 
-Medical settings are also governed by separate healthcare, consent and safety rules. If an accommodation conflicts with a necessary safety measure, competent assessment is required.
+Medical settings are also governed by separate healthcare, consent and safety rules. If an accommodation conflicts with a necessary safety measure, assessment by an appropriately qualified professional is required.
 
 ## 14. How to audit an environment
 

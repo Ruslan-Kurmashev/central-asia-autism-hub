@@ -92,11 +92,11 @@ sources:
     accessedAt: 2026-12-14
 ---
 
-**Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/fba-abc-observation-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/fba-abc-observation-en.docx). The form documents observations, not diagnosis or provocation of behaviour.
+**Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/fba-abc-observation-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/fba-abc-observation-en.docx). The form documents observations. It is not intended for diagnosis or deliberately provoking behaviour.
 
 ## 1. What is FBA and when is it needed?
 
-Functional Behavior Assessment (FBA) is a process of developing and examining hypotheses about the conditions under which a particular behaviour occurs and the need it may reflect. FBA can help a team adjust the environment and communication teaching.
+Functional behaviour assessment (FBA) is a process of developing and examining hypotheses about the conditions under which a particular behaviour occurs and the need it may reflect. FBA can help a team adjust the environment and communication teaching.
 
 It is not an autism diagnosis, a single test or a synonym for punishment or correcting disobedience. FBA should not begin with a predetermined assumption about the person's intentions.
 
@@ -127,7 +127,7 @@ ABC stands for Antecedent (what happened before), Behavior (what the person did)
 | --- | --- | --- |
 | Bright lights were switched on and a quick transition to a new task was requested | The child closed their eyes, pushed the notebook away and asked to leave | The light was dimmed and a break provided |
 
-This record does not establish a single cause. Fatigue, pain, fear of a new task, sensory sensitivity or other factors may contribute. A description should open questions, not close them.
+This record does not establish a single cause. Fatigue, pain, fear of a new task, sensory sensitivity or other factors may contribute. An observation should prompt further questions rather than a definitive conclusion.
 
 ## 4. What to record besides ABC
 
@@ -150,7 +150,7 @@ Do not record names and family details in unsecured copies of forms.
 
 ## 6. Frequency, duration and the relevant denominator
 
-Different measures suit different goals. Event count records how often an action occurs. Rate takes observation time into account. Duration is how long the action lasts, and latency is the time from a specified event to a response. The proportion of opportunities with the target action is the number of opportunities in which it occurred divided by all genuine opportunities provided. Availability of the means of acting is assessed separately.
+Different measures suit different goals. Event count records how often an action occurs. Rate is the event count per unit of observation time. Duration is how long the action lasts, and latency is the time from a specified event to a response. The proportion of opportunities with the target action is the number of opportunities in which it occurred divided by all genuine opportunities provided. Availability of the means of acting is assessed separately.
 
 If there was no episode during a lesson but an observer was present for only five minutes, these data are not comparable with two hours of observation in a noisy classroom. Record observation duration and conditions.
 
@@ -170,7 +170,7 @@ This specifies observable circumstances, uncertainty and a way to examine the hy
 
 ## 9. Planning support after observation
 
-When a hypothesis is sufficiently supported, environmental changes, accessible communication, predictability, treatment of an identified condition and teaching a safe alternative may help. FCT (functional communication training) may be relevant when assessment indicates a need for a more accessible way to express a request, refusal or other communicative goal. A 2025 meta-analysis by Blair and colleagues included 34 single-case design studies involving 79 autistic children aged 2-8. Only 29.4% of studies met What Works Clearinghouse quality standards with or without reservations. The findings support possible use of FCT in this population but do not guarantee effectiveness, generalisation or maintenance for an individual.
+When a hypothesis is sufficiently supported, environmental changes, accessible communication, predictability, treatment of an identified condition and teaching a safe alternative may help. FCT (functional communication training) may be relevant when assessment indicates a need for a more accessible way to express a request, refusal or other communicative goal. A 2025 meta-analysis by Blair and colleagues included 34 studies using single-case designs involving 79 autistic children aged 2-8. Only 29.4% of studies met What Works Clearinghouse (WWC) quality standards with or without reservations. The findings support possible use of FCT in this population but do not guarantee effectiveness, generalisation or maintenance for an individual.
 
 Do not teach a person to request a break and then routinely ignore it. Do not remove the right to refuse or access to AAC to improve statistics.
 

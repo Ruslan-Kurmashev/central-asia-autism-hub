@@ -30,7 +30,7 @@ keyPoints:
   - The family and autistic person should know who is responsible for the next step and what can be done while a service is unavailable.
   - Share only the information lawfully needed for the agreed purpose.
   - New medical symptoms or safety threats require review according to urgency, not the order of scheduled appointments.
-  - Assess the pathway by actual access to support, participation and reduced organisational losses.
+  - Assess the pathway by actual access to support, participation and fewer missed or unnecessarily repeated steps.
 evidenceLimitations: This model of team organisation is not an official Kazakhstan referral pathway, PMPC conclusion, medical protocol or universal requirement for organisations. Access procedures and required documents depend on region, age, organisation status and current rules. NICE is an international reference and does not create legal duties in Kazakhstan.
 sources:
   - title: 'NICE NG127: suspected neurological conditions - recognition and referral'
@@ -110,7 +110,7 @@ Coordination is particularly important after diagnosis, when starting school or 
 | Family and the person | Personal goals, preferences, access to support and choice | Responsibility for repairing every gap in the system |
 | Doctor in the relevant specialty | Clinical symptoms, medical indications and diagnosis within professional authority | Automatic control of the school programme |
 | Teacher and support service | Educational needs, lesson accessibility and accommodations | Authority to make a medical diagnosis |
-| Speech and language therapist and AAC professional within their qualifications | Functional communication and means of expression | Universal authority to prescribe treatment |
+| Speech and language therapist and augmentative and alternative communication (AAC) professional within their qualifications | Functional communication and means of expression | Universal authority to prescribe treatment |
 | Psychologist | Psychological needs and support within competence | Delegated power to change diagnoses or medication |
 | Social service | Access to legally established types of social support | Right to request the entire medical record without a lawful basis |
 | Case coordinator | Timing, coordination, named responsibilities and feedback | Replacement of every participant's professional judgement |
@@ -158,7 +158,7 @@ In Kazakhstan, medical care, education and special educational conditions, psych
 
 Do not present the AutismHub model as an official regional pathway. Before giving a family a link or document list, check the current Adilet text, service category and contact details. A PMPC (psychological, medical and pedagogical consultation) conclusion is not equivalent to a medical diagnosis.
 
-## 7. Information exchange: share only what is sufficient
+## 7. Information exchange: share only what is necessary
 
 A referral should contain only the information the next participant needs to make a decision. A school may benefit from a functional profile such as “a visual plan and short breaks are needed for written tasks”. A complete list of diagnoses, laboratory results or family details may be unnecessary.
 
@@ -180,7 +180,7 @@ Distinguish “request submitted”, “accepted”, “date assigned”, “sup
 
 ## 10. Teaching example: a new school, two languages and AAC
 
-A family moves. Kazakh is predominantly spoken at home, Russian is used in the new school, and the child communicates through AAC. The team should obtain the previous report and clarify communication languages, AAC availability at school, sensory conditions, schedules, the child's preferences and responsibilities.
+A family moves. Kazakh is predominantly spoken at home, Russian is used in the new school, and the child communicates through AAC. The team should not stop at requesting the previous report. It should also clarify the languages used for communication, AAC access at school, sensory conditions, schedules, the child's preferences and the responsibilities of team members.
 
 A meeting can produce concrete actions: the school supplies an accessible visual routine, the communication specialist checks AAC vocabulary in the required languages, the coordinator arranges necessary documents on a lawful basis, and the family receives a clear contact for feedback.
 
@@ -188,7 +188,7 @@ A meeting can produce concrete actions: the school supplies an accessible visual
 
 Reasons include loss of skills, seizure episodes or pain, refusal of a service, long waiting periods, school changes, attainment of new goals and reduced tolerance of support. A review does not necessarily require repeating the entire diagnostic assessment.
 
-Change only actions for which there is a reason, maintaining a transparent record of decisions.
+Revise only the actions that need to change, and keep a clear record of the reasons.
 
 ## 12. What to record in the practical pathway map
 
