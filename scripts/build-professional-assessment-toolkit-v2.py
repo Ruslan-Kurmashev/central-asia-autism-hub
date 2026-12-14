@@ -10,6 +10,10 @@ from __future__ import annotations
 
 import csv
 import json
+import shutil
+import subprocess
+import sys
+import tempfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -212,6 +216,31 @@ def main():
         assert filepath.stat().st_size > (90 if name.endswith(".csv") else 1300), name
         print("ASSESSMENT_RESOURCE_OK", name, filepath.stat().st_size)
     print("ASSESSMENT_TOOLKIT_V2_OK", len(created), "files", len(specs), "resource sets")
+    # Use the exact owner-approved localized generators, isolated from the
+    # original RU forms. Flatten only the explicitly released files.
+    packages = [
+        ("build-professional-assessment-forms-60-62.py", {
+            "preassessment-checklist": ("pdf", "docx"),
+            "structured-observation": ("pdf", "docx"),
+            "multidisciplinary-team-meeting": ("pdf", "docx"),
+        }),
+        ("build-professional-assessment-forms-63-64.py", {
+            "differential-assessment-map": ("pdf", "docx"),
+            "cooccurring-conditions-checklist": ("pdf", "docx"),
+            "cooccurring-conditions-sleep-log": ("csv",),
+        }),
+    ]
+    for script, stems in packages:
+        with tempfile.TemporaryDirectory() as temporary:
+            subprocess.run([sys.executable, str(ROOT / "scripts" / script), temporary], check=True)
+            generated = {p.relative_to(temporary).as_posix() for p in Path(temporary).rglob("*") if p.is_file()}
+            expected = {f"{lang}/downloads/{stem}-{lang}.{ext}" for lang in ("kk", "en") for stem, exts in stems.items() for ext in exts}
+            assert generated == expected, (script, "unexpected generated files", generated ^ expected)
+            for relative in sorted(expected):
+                source = Path(temporary) / relative
+                assert source.stat().st_size > (250 if source.suffix == ".csv" else 1500), source.name
+                shutil.copyfile(source, OUT / source.name)
+                print("LOCALIZED_ASSESSMENT_RESOURCE_OK", source.name, source.stat().st_size)
 
 if __name__ == "__main__":
     main()

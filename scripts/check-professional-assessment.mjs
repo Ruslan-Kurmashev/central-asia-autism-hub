@@ -10,7 +10,7 @@ const counts=[2,3,3,2,2];
 const files=['early-detection-pathway-ru.pdf','diagnostic-instrument-comparison-ru.pdf','diagnostic-instrument-comparison-ru.csv','diagnostic-instrument-comparison-ru.xlsx','developmental-history-template-ru.docx','developmental-history-template-ru.pdf','preassessment-checklist-ru.pdf','preassessment-checklist-ru.docx','structured-observation-ru.pdf','structured-observation-ru.docx','differential-assessment-map-ru.pdf','differential-assessment-map-ru.docx','cooccurring-conditions-checklist-ru.pdf','cooccurring-conditions-checklist-ru.docx','cooccurring-conditions-sleep-log-ru.csv','multidisciplinary-team-meeting-ru.pdf','multidisciplinary-team-meeting-ru.docx','diagnostic-report-outline-ru.pdf','diagnostic-report-outline-ru.docx','reassessment-action-plan-ru.pdf','reassessment-action-plan-ru.docx'];
 const a01Href=base+'/kz/ru/professionals/rannee-vyyavlenie-autizma-marshrut-specialista/';
 const localizedSlugs={kk:['autizmdi-erte-anyktau-mamanga-zholdau','autizm-skriningi-tandau-natizhe-kelesi-kadam'],en:['early-autism-identification-referral-pathway','autism-screening-selection-interpretation-follow-up']};
-const localizedFiles=files.slice(0,6).flatMap(file=>['kk','en'].map(lang=>file.replace('-ru.','-'+lang+'.')));
+const localizedFiles=files.slice(0,17).flatMap(file=>['kk','en'].map(lang=>file.replace('-ru.','-'+lang+'.')));
 
 for(const locale of ['ru','kk','en']) {
   const baseRoute=base+'/kz/'+locale+'/professionals/assessment/';
@@ -29,7 +29,7 @@ for(const locale of ['ru','kk','en']) {
     const stage=await readFile(path.resolve('dist/kz',locale,'professionals/assessment',stages[i],'index.html'),'utf8');
     assert.ok(stage.includes('assessment-hub__stage-articles'),locale+': no article list at '+stages[i]);
     assert.equal((stage.match(/class="assessment-hub__stage-article"/g)||[]).length,counts[i],locale+': wrong scoped article count '+stages[i]);
-    assert.ok(stage.includes('assessment-hub__stage-section')&&stage.includes('assessment-hub__stage-files')===(locale==='ru'||i<3),locale+': incorrect ready-file visibility '+stages[i]);
+    assert.ok(stage.includes('assessment-hub__stage-section')&&stage.includes('assessment-hub__stage-files')===(locale==='ru'||i<4),locale+': incorrect ready-file visibility '+stages[i]);
     assert.ok(stage.includes('href="'+baseRoute+'tools/"'),locale+': must offer library navigation within each stage');
     assert.ok(!stage.includes('assessment-flow__card'),locale+': group pages must not repeat entire main flow');
     if(i<4)assert.ok(stage.includes('href="'+baseRoute+stages[i+1]+'/'),locale+': next stage navigation missing');
@@ -50,7 +50,7 @@ for(const locale of ['ru','kk','en']) {
     }
   }
   assert.ok(tools.includes('data-assessment-category')&&tools.includes('data-assessment-search'), locale+': tools filters missing');
-  const expectedReady=locale==='ru'?10:3;
+  const expectedReady=locale==='ru'?10:8;
   assert.equal((tools.match(/class="assessment-hub__tool"/g)||[]).length,expectedReady,locale+': only actually released locale-specific resource sets should display');
   assert.ok(tools.includes('data-assessment-upcoming')===(locale!=='ru'),locale+': upcoming list should appear only for missing language resources');
   if(locale==='ru') {
@@ -90,6 +90,8 @@ for(const guide of publishedGuides) {
   const page=await readFile(path.resolve('dist/kz/ru/professionals',guide.slug,'index.html'),'utf8');
   for(const marker of [guide.cover,guide.heading,'article-v2__sources']) assert.ok(page.includes(marker),guide.key+': missing editorial component '+marker);
   const instrumentSlugs={"kk":["autizmdi-bagalau-kuralyn-tandau-zhas-til-validtilik","m-chat-r-f-koldanu-follow-up-shekteuler","ados-2-adi-r-cars-2-mumkindikteri-shekteuleri"],"en":["selecting-autism-assessment-instruments-age-language-validity","mchat-rf-use-follow-up-limitations","ados-2-adi-r-cars-2-scope-limitations"]};
+  const additionalSlugs={"kk":{"a06":"damu-anamnezin-zhinau-otbasymen-suhbat","a07":"autizmdi-bagalau-kurylymdalgan-bakylau","a08":"autizmdi-keshendi-klinikalyk-bagalau-kezenleri","a09":"autizmdi-differencialdyk-klinikalyk-bagalau","a10":"autizmmen-katar-zhuretin-zhagdailar-bagalau"},"en":{"a06":"developmental-history-family-interview","a07":"structured-observation-autism-across-settings","a08":"comprehensive-clinical-autism-assessment-stages","a09":"autism-differential-clinical-assessment","a10":"autism-cooccurring-conditions-assessment-referral"}};
+  const additionalDownloads={"a06":["developmental-history-template-LOCALE.docx","developmental-history-template-LOCALE.pdf","preassessment-checklist-LOCALE.docx","preassessment-checklist-LOCALE.pdf"],"a07":["structured-observation-LOCALE.pdf","structured-observation-LOCALE.docx"],"a08":["multidisciplinary-team-meeting-LOCALE.pdf","multidisciplinary-team-meeting-LOCALE.docx","preassessment-checklist-LOCALE.pdf","preassessment-checklist-LOCALE.docx"],"a09":["differential-assessment-map-LOCALE.pdf","differential-assessment-map-LOCALE.docx"],"a10":["cooccurring-conditions-checklist-LOCALE.pdf","cooccurring-conditions-checklist-LOCALE.docx","cooccurring-conditions-sleep-log-LOCALE.csv"]};
   const pendingLocales=['kk','en'];
   for(const locale of pendingLocales){
     const listing=await readFile(path.resolve('dist/kz',locale,'professionals/assessment',guide.group,'index.html'),'utf8');
@@ -103,6 +105,17 @@ for(const guide of publishedGuides) {
       for(const marker of [guide.cover,'article-v2__sources'])assert.ok(article.includes(marker),locale+': missing article component '+marker);
       if(guide.key!=='a04')for(const format of ['pdf','xlsx'])assert.ok(article.includes('diagnostic-instrument-comparison-'+locale+'.'+format),locale+': localized comparison link missing '+format);
       if(guide.key==='a03')assert.ok(article.includes('diagnostic-instrument-comparison-'+locale+'.csv'),locale+': localized CSV link missing');
+    }
+    const localizedSlug=additionalSlugs[locale][guide.key];
+    if(localizedSlug){
+      const localizedUrl=base+'/kz/'+locale+'/professionals/'+localizedSlug+'/';
+      assert.ok(listing.includes('href="'+localizedUrl+'"'),locale+': localized guide missing '+localizedSlug);
+      const article=await readFile(path.resolve('dist/kz',locale,'professionals',localizedSlug,'index.html'),'utf8');
+      for(const marker of [guide.cover,'article-v2__sources'])assert.ok(article.includes(marker),locale+': missing article component '+marker);
+      for(const file of additionalDownloads[guide.key]){
+        const filename=file.replace('-LOCALE.','-'+locale+'.');
+        assert.ok(article.includes(base+'/downloads/assessment/'+filename),locale+': localized download link missing '+filename);
+      }
     }
   }
 }
@@ -132,7 +145,13 @@ for(const filename of [...files,...localizedFiles]) {
   if(filename.endsWith('.csv')) {
     const s=buf.toString('utf8');
     if(filename.includes('sleep-log')) {
-      assert.ok(s.includes('Ночные пробуждения') && s.includes('14;'), '14-day sleep CSV should include 14 rows and useful columns');
+      const lang=filename.match(/-(ru|kk|en)\.csv$/)[1];
+      const header={ru:'Ночные пробуждения',kk:'Түнгі оянулар',en:'Night waking'}[lang];
+      const rows=s.replace(/^\uFEFF/,'').trimEnd().split(/\r?\n/);
+      assert.ok(rows[0].includes(header),filename+': localized sleep header missing');
+      assert.equal(rows.length,15,filename+': header and 14 days required');
+      assert.ok(rows.every(row=>row.split(';').length===10),filename+': exactly ten columns required');
+      assert.deepEqual(rows.slice(1).map(row=>row.split(';')[0]),Array.from({length:14},(_,i)=>String(i+1)),filename+': day sequence');
     } else assert.ok(s.includes('M-CHAT-R/F')&&s.includes('ADOS-2')&&s.includes('ADI-R'),'CSV comparison missing entries');
   }
 }
@@ -146,4 +165,4 @@ const registry=await readFile(path.resolve('src/data/professional-assessment.ts'
 assert.ok(!registry.includes('scoreItems')&&!registry.includes('testQuestions'),'Do not distribute protected diagnostic prompts');
 const generator=await readFile(path.resolve('scripts/build-professional-assessment-downloads.py'),'utf8');
 assert.ok(generator.includes('NICE CG128')&&generator.includes('Не валидированная шкала'),'Downloads need clinical scope and source statement');
-console.log('Assessment structure PASS: five linked white-card stages; 12 scoped articles; standalone tools page; 21 RU downloads and 12 localized downloads in three released KK/EN sets; locale-safe URLs and focus states.');
+console.log('Assessment structure PASS: five linked white-card stages; 12 scoped articles; standalone tools page; 21 RU downloads and 34 localized downloads in eight released KK/EN sets; locale-safe URLs and focus states.');
