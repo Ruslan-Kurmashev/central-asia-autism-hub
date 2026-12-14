@@ -56,6 +56,12 @@ sources:
     publicationYear: 2025
     note: Russian text. Organisational context of school support, 2026 version.
     accessedAt: 2026-12-14
+  - title: "Kazakhstan Law No. 94-V on Personal Data and their Protection"
+    url: "https://old.adilet.zan.kz/rus/docs/Z1300000094"
+    organisation: "Republic of Kazakhstan / Әділет"
+    publicationYear: 2013
+    note: "Russian official text. Articles 8-12, 14-16: consent and exceptions, confidentiality, storage and cross-border transfer."
+    accessedAt: 2026-12-14
 ---
 
 **Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/aac-feature-matching-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/aac-feature-matching-en.docx). This form compares communication needs and features. It is not a clinical test.
@@ -135,7 +141,7 @@ If only one professional knows the system, the team should train communication p
 
 Do not remove AAC as a disciplinary measure. Do not require eye contact before access to a message. Do not prohibit natural gestures or speech for the sake of exclusive device use. If the access method is uncomfortable, discuss alternatives.
 
-Photographs and videos of the user require separate consent and data protection arrangements. Health information should not automatically be uploaded to an app without examining storage conditions.
+For identifiable photographs, videos and records in AAC applications, check the processing purpose, appropriate consent or another legal basis, and confidentiality safeguards. Article 12 of Kazakhstan's personal data law requires storage in a database or digital object located in Kazakhstan. Cross-border transfer is governed separately by Article 16. Consent does not remove storage requirements. Do not upload health information to an application without checking these conditions.
 
 ## 11. Teaching example: two languages and school activities
 

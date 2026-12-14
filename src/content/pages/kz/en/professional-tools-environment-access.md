@@ -62,6 +62,18 @@ sources:
     organisation: ASHA
     note: Accessible communication and environmental barriers to AAC.
     accessedAt: 2026-10-15
+  - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
+    url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
+    organisation: "NICE"
+    publicationYear: 2012
+    note: "Recommendations 1.1.4, 1.1.5, 1.1.8, 1.2.20 and 1.5.1-1.5.3. Updated in 2021. Adult guidance, not Kazakhstan law."
+    accessedAt: 2026-12-14
+  - title: "Kazakhstan Code No. 360-VI on public health and the healthcare system"
+    url: "https://old.adilet.zan.kz/rus/docs/K2000000360"
+    organisation: "Republic of Kazakhstan / Әділет"
+    publicationYear: 2020
+    note: "Russian official text. Articles 134 and 137: informed consent and statutory exceptions. Available excerpts checked."
+    accessedAt: 2026-12-14
 ---
 
 **Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/environment-access-audit-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/environment-access-audit-en.docx). This is a supplementary worksheet for agreeing accommodations, not an official premises inspection record.
@@ -102,6 +114,8 @@ Choices depend on the person, the situation, general safety requirements and ava
 ## 5. Accessible healthcare appointments: before, during and after
 
 Before: explain the sequence of events, clarify communication methods and sensory needs, and consider a suitable appointment time without prolonged queuing. NICE CG170 explicitly discusses adjustments to appointment timing and waiting arrangements.
+
+CG170 concerns children and young people under 19. For adults, NICE CG142 (1.1.4, 1.1.5 and 1.1.8) also recommends taking account of preferences, communication needs and the physical environment, with adjustments to lighting, noise, space and the format of interaction where appropriate. Both guidelines are international professional references, not Kazakhstan legal instruments.
 
 During: use clear language, warn before touch, allow time and questions, accommodate AAC and observe actual signs of overload. If a procedure is medically necessary, consent, indications and safety are governed by applicable rules. Accommodation does not remove medical necessity.
 

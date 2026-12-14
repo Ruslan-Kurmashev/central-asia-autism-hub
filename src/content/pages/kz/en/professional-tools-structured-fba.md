@@ -66,6 +66,30 @@ sources:
     publicationYear: 2020
     note: English reference translation. Consult current Kazakh or Russian legal text. Medical indications, competence and safety.
     accessedAt: 2026-12-14
+  - title: "Kazakhstan Order No. ҚР ДСМ-269/2020: first-aid rules and standard"
+    url: "https://old.adilet.zan.kz/rus/docs/V2000021814"
+    organisation: "Ministry of Health of Kazakhstan / Әділет"
+    publicationYear: 2020
+    note: "Russian official text. Annex 2, paragraph 15: emergency contact 103 (112) for convulsions."
+    accessedAt: 2026-12-14
+  - title: "NICE NG217: Epilepsies - diagnosis and assessment"
+    url: "https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy"
+    organisation: "NICE"
+    publicationYear: 2022
+    note: "Recommendation 1.1.1: urgent assessment after first suspected seizure. Not a Kazakhstan service deadline."
+    accessedAt: 2026-12-14
+  - title: "Blair, Park and Risse. A Meta-Analysis of Functional Communication Training for Young Children with ASD and Challenging Behavior in Natural Settings"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41464031/"
+    organisation: "Behavioral Sciences"
+    publicationYear: 2025
+    note: "DOI 10.3390/bs15121688. 34 single-case studies, 79 children aged 2-8, limited methodological quality. Abstract checked."
+    accessedAt: 2026-12-14
+  - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
+    url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
+    organisation: "NICE"
+    publicationYear: 2012
+    note: "Recommendations 1.1.4, 1.1.5, 1.1.8, 1.2.20 and 1.5.1-1.5.3. Updated in 2021. Adult guidance, not Kazakhstan law."
+    accessedAt: 2026-12-14
 ---
 
 **Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/fba-abc-observation-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/fba-abc-observation-en.docx). The form documents observations, not diagnosis or provocation of behaviour.
@@ -76,7 +100,9 @@ Functional Behavior Assessment (FBA) is a process of developing and examining hy
 
 It is not an autism diagnosis, a single test or a synonym for punishment or correcting disobedience. FBA should not begin with a predetermined assumption about the person's intentions.
 
-Injury, pain, seizure episodes, loss of skills or other concerning symptoms warrant appropriate medical assessment. Observation must not delay care. In a child with new-onset gait abnormality, arrange immediate referral to acute paediatric services. Sudden or rapidly progressive weakness of the limbs or face in a child requires immediate referral for neurological assessment (NICE NG127, 1.25.1 and 1.24.1). Local emergency arrangements apply in Kazakhstan.
+Injury, pain, seizure episodes, loss of skills or other concerning symptoms warrant appropriate medical assessment. Observation must not delay care. In a child with new-onset gait abnormality, arrange immediate referral to acute paediatric services. Sudden or rapidly progressive weakness of the limbs or face in a child requires immediate referral for neurological assessment (NICE NG127, 1.25.1 and 1.24.1). Local emergency arrangements apply in Kazakhstan. These NG127 recommendations apply to children under 16. Adults require appropriate medical assessment under local rules.
+
+When a person is found having convulsions, Kazakhstan's first-aid standard (Order No. ҚР ДСМ-269/2020, Annex 2, paragraph 15) calls for contacting 103 or 112. Do not delay emergency assistance for observation or a team meeting. NICE NG217 (1.1.1) recommends urgent specialist assessment after a first suspected seizure, not waiting during an ongoing seizure. This is a UK clinical reference, not a Kazakhstan service deadline.
 
 ## 2. Distinguish the form and function of behaviour
 
@@ -124,7 +150,7 @@ Do not record names and family details in unsecured copies of forms.
 
 ## 6. Frequency, duration and the relevant denominator
 
-Different measures suit different goals. Frequency is the number of events. Duration is the time a state lasts. Latency is the time from a specified stimulus to a response. Proportion of opportunities is the number of situations with an accessible way to act out of all genuine opportunities provided.
+Different measures suit different goals. Event count records how often an action occurs. Rate takes observation time into account. Duration is how long the action lasts, and latency is the time from a specified event to a response. The proportion of opportunities with the target action is the number of opportunities in which it occurred divided by all genuine opportunities provided. Availability of the means of acting is assessed separately.
 
 If there was no episode during a lesson but an observer was present for only five minutes, these data are not comparable with two hours of observation in a noisy classroom. Record observation duration and conditions.
 
@@ -144,7 +170,7 @@ This specifies observable circumstances, uncertainty and a way to examine the hy
 
 ## 9. Planning support after observation
 
-When a hypothesis is sufficiently supported, environmental changes, accessible communication, predictability, treatment of an identified condition and teaching a safe alternative may help. FCT (functional communication training) is relevant when someone needs a more accessible way to communicate what was previously expressed through a difficult situation.
+When a hypothesis is sufficiently supported, environmental changes, accessible communication, predictability, treatment of an identified condition and teaching a safe alternative may help. FCT (functional communication training) may be relevant when assessment indicates a need for a more accessible way to express a request, refusal or other communicative goal. A 2025 meta-analysis by Blair and colleagues included 34 single-case design studies involving 79 autistic children aged 2-8. Only 29.4% of studies met What Works Clearinghouse quality standards with or without reservations. The findings support possible use of FCT in this population but do not guarantee effectiveness, generalisation or maintenance for an individual.
 
 Do not teach a person to request a break and then routinely ignore it. Do not remove the right to refuse or access to AAC to improve statistics.
 

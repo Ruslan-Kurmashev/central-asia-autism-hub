@@ -62,6 +62,24 @@ sources:
     publicationYear: 2013
     note: English reference translation. Consult current Kazakh or Russian legal text. Limits on exchange and storage of personal data.
     accessedAt: 2026-12-14
+  - title: "Kazakhstan Order No. 144-НҚ of 29 May 2026: amendment to Order No. 92"
+    url: "https://old.adilet.zan.kz/rus/docs/V2600038856"
+    organisation: "Ministry of Education of Kazakhstan / Әділет"
+    publicationYear: 2026
+    note: "Russian official text. Paragraph 15 of revised Rules: individual programme, agreement, implementation and monitoring."
+    accessedAt: 2026-12-14
+  - title: "Bard-Pondarré et al. Goal Attainment Scaling in rehabilitation: an educational review"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37317629/"
+    organisation: "Journal of Rehabilitation Medicine"
+    publicationYear: 2023
+    note: "DOI 10.2340/jrm.v55.6498. Educational review of GAS methodological challenges in rehabilitation. Abstract checked."
+    accessedAt: 2026-12-14
+  - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
+    url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
+    organisation: "NICE"
+    publicationYear: 2012
+    note: "Recommendations 1.1.4, 1.1.5, 1.1.8, 1.2.20 and 1.5.1-1.5.3. Updated in 2021. Adult guidance, not Kazakhstan law."
+    accessedAt: 2026-12-14
 ---
 
 **Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/individual-support-plan-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/individual-support-plan-en.docx). This is an example of support planning, not a mandatory individual programme of an educational or healthcare organisation.
@@ -99,6 +117,8 @@ Consider the language situation: Kazakh and Russian, school conditions, access t
 ## 4. Formulating clear goals: SMART without mechanical formalism
 
 The popular SMART framework suggests specificity, measurability, achievability, relevance and a time limit. It is a tool for wording goals, not proof of quality of support.
+
+SMART helps formulate goals. Goal Attainment Scaling (GAS) comprises different methods of assessing attainment of individual goals, requiring carefully defined outcome levels and consistent measurement. The educational review by Bard-Pondarré and colleagues (2023) discusses methodological limitations of GAS in rehabilitation, not validation of the AutismHub form.
 
 Poor: “Improve socialisation”.
 
@@ -169,7 +189,7 @@ Assess tolerability, understanding and expression of needs rather than complete 
 
 ## 13. Kazakhstan: relationship to official documentation
 
-Educational organisations in Kazakhstan may use prescribed support forms, procedures for assessing special educational needs and internal programmes. Check Order No. 92 and relevant educational instruments in their current versions.
+Paragraph 15 of the Rules approved by Kazakhstan Order No. 92, as revised by Order No. 144-НҚ of 29 May 2026, provides that psychological and pedagogical support service specialists prepare an individual psychological and pedagogical support programme (IPPS) based on assessment of needs, agree it with parents or other legal representatives, and implement it for one to three school terms. Monitoring takes place at the end of each term. This procedure applies to education institutions, not all healthcare and social services.
 
 AutismHub's original ISP does not replace mandatory documentation or create legal authority. It can be an educational example and supplementary worksheet for agreeing goals within permitted practice. Medical treatment plans are drawn up by authorised professionals under their own rules.
 

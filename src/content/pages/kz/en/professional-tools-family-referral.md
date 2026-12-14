@@ -75,6 +75,24 @@ sources:
     publicationYear: 2001
     note: Activity, participation, context and environmental factors as a basis for support goals.
     accessedAt: 2026-10-15
+  - title: "Kazakhstan Order No. ҚР ДСМ-269/2020: first-aid rules and standard"
+    url: "https://old.adilet.zan.kz/rus/docs/V2000021814"
+    organisation: "Ministry of Health of Kazakhstan / Әділет"
+    publicationYear: 2020
+    note: "Russian official text. Annex 2, paragraph 15: emergency contact 103 (112) for convulsions."
+    accessedAt: 2026-12-14
+  - title: "NICE NG217: Epilepsies - diagnosis and assessment"
+    url: "https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy"
+    organisation: "NICE"
+    publicationYear: 2022
+    note: "Recommendation 1.1.1: urgent assessment after first suspected seizure. Not a Kazakhstan service deadline."
+    accessedAt: 2026-12-14
+  - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
+    url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
+    organisation: "NICE"
+    publicationYear: 2012
+    note: "Recommendations 1.1.4, 1.1.5, 1.1.8, 1.2.20 and 1.5.1-1.5.3. Updated in 2021. Adult guidance, not Kazakhstan law."
+    accessedAt: 2026-12-14
 ---
 
 **Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/family-referral-pathway-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/family-referral-pathway-en.docx). This is an original AutismHub organisational form, not a government form or mandatory medical record.
@@ -123,14 +141,16 @@ Identify three components: the need (what limits participation), urgency (whethe
 
 | Category | Features | Organisational response |
 | --- | --- | --- |
-| Emergency | Threat to life, breathing difficulty, severe acute symptoms | Emergency medical care under current procedures |
-| Expedited medical assessment | New seizure episodes, loss of skills, severe pain | Timely referral to a doctor according to clinical indications |
+| Emergency | Threat to life, breathing difficulty, ongoing convulsions, severe acute symptoms | Contact 103 or 112 in an emergency |
+| Urgent medical assessment | Suspected seizure that has ended, loss of skills, new concerning symptoms without immediate danger | Determine urgency with a healthcare professional, do not wait for a routine appointment if the condition worsens acutely |
 | Planned interdisciplinary question | More information is needed for an individual plan | Agree consultation, tasks and timing |
 | Support without waiting for diagnosis | Accessible environment, visual schedule, communication support | Begin permissible measures within professional competence |
 
 This is not a medical triage scale and does not override local emergency procedures.
 
-New gait abnormalities and sudden weakness are not routine referral matters. NICE NG127 recommendation 1.25.1 calls for immediate referral to acute paediatric services for new-onset gait abnormality in a child. Recommendation 1.24.1 calls for immediate neurological assessment for sudden or rapidly progressive weakness of the limbs or face in a child. These are UK clinical urgency references. Kazakhstan's local emergency arrangements apply.
+New gait abnormalities and sudden weakness are not routine referral matters. NICE NG127 recommendation 1.25.1 calls for immediate referral to acute paediatric services for new-onset gait abnormality in a child. Recommendation 1.24.1 calls for immediate neurological assessment for sudden or rapidly progressive weakness of the limbs or face in a child. These are UK clinical urgency references. Kazakhstan's local emergency arrangements apply. These NG127 recommendations apply to children under 16. Adults require appropriate medical assessment under local rules.
+
+When a person is found having convulsions, Kazakhstan's first-aid standard (Order No. ҚР ДСМ-269/2020, Annex 2, paragraph 15) calls for contacting 103 or 112. Do not delay emergency assistance for observation or a team meeting. NICE NG217 (1.1.1) recommends urgent specialist assessment after a first suspected seizure, not waiting during an ongoing seizure. This is a UK clinical reference, not a Kazakhstan service deadline.
 
 ## 6. Kazakhstan: different systems, different legal bases
 
@@ -142,7 +162,7 @@ Do not present the AutismHub model as an official regional pathway. Before givin
 
 A referral should contain only the information the next participant needs to make a decision. A school may benefit from a functional profile such as “a visual plan and short breaks are needed for written tasks”. A complete list of diagnoses, laboratory results or family details may be unnecessary.
 
-Consent to medical examination does not automatically provide a lawful basis for forwarding a document to a school, external centre or group chat. For children, consider representatives' authority, the child and personal data legislation.
+Consent to a medical examination is not automatic permission to forward a document to a school, external centre or group chat. Check purpose, extent, consent or another statutory basis for transfer, confidentiality and the authority of legal representatives. Kazakhstan's personal data law (Articles 8-12, 14-16) governs these matters. Health information has additional protection under the Health Code.
 
 ## 8. Holding a short team meeting
 
