@@ -213,3 +213,5 @@ if __name__=="__main__":
     for item in [build_pdf(),build_docx()]:
         assert item.exists() and item.stat().st_size>3000
         print("EVIDENCE_CLAIMS_FORM_OK",item.name,item.stat().st_size)
+    import runpy
+    runpy.run_path(str(ROOT / 'scripts/build-localized-claims-form.py'), run_name='__main__')

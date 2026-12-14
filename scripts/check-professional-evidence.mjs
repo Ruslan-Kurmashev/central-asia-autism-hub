@@ -39,3 +39,27 @@ for(const ext of ['pdf','docx']){
  assert.ok(ext==='pdf'?b.subarray(0,4).toString()==='%PDF':b.subarray(0,2).toString()==='PK','Malformed file header '+ext);
 }
 console.log('Evidence-support editorial QA PASS: three RU theoretical articles, own distinct SVGs, real directory links, locale-safe status, original PDF/DOCX form.');
+
+for(const locale of ['kk','en']){
+  const directory=await readFile(path.resolve('dist/kz',locale,'professionals/index.html'),'utf8');
+  const panel=directory.split('id="professional-evidence-support"')[1]?.split('id="professional-ethics"')[0] || '';
+  for(const [id,,svg] of articles){
+    const file=path.resolve('src/content/pages/kz',locale,'professional-evidence-'+(
+      id==='e01'?'critical-appraisal':id==='e02'?'aac-ndbi-fct-fba':'sensory-commercial-claims')+'.md');
+    const source=await readFile(file,'utf8');
+    assert.ok(source.includes('translationKey: professionals-'+id) && source.includes('draft: false') && source.includes('translationStatus: checked'),locale+': invalid release metadata '+id);
+    assert.ok(source.includes('evidenceLimitations:') && (source.match(/^## /gm)||[]).length>=10);
+    const slug=source.match(/^slug: ([a-z0-9-]+)$/m)?.[1];
+    assert.ok(slug,locale+': missing slug '+id);
+    const html=await readFile(path.resolve('dist/kz',locale,'professionals',slug,'index.html'),'utf8');
+    assert.ok(panel.includes('href="'+prefix+'/kz/'+locale+'/professionals/'+slug+'/'),locale+': missing directory link '+id);
+    assert.ok(html.includes(svg) && html.includes('article-v2__sources') && html.includes('article-v2__layout'));
+    if(id==='e03')for(const ext of ['pdf','docx']){
+      const filename='critical-claims-appraisal-'+locale+'.'+ext;
+      assert.ok(html.includes('href="'+prefix+'/downloads/evidence/'+filename+'"'),locale+': missing '+ext+' download');
+      const b=await readFile('dist/downloads/evidence/'+filename);
+      assert.ok(b.length>3000 && (ext==='pdf'?b.subarray(0,4).toString()==='%PDF':b.subarray(0,2).toString()==='PK'));
+    }
+  }
+}
+console.log('Localized evidence-support QA PASS: all six KK/EN guides and four localized downloads.');

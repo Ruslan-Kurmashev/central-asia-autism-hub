@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Конфликт интересов не заявлен. Примеры и алгоритмы составлены AutismHub, независимое внешнее рецензирование этой статьи не проводилось."
 publishedAt: 2026-10-14
-updatedAt: 2026-10-18
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
-versionNote: "Первая русскоязычная редакция. Методологическая база: Cochrane Handbook (2024), Project AIM (BMJ, 2023), NICE CG170 (обновлено 2021). Не является систематическим обзором всей литературы по вмешательствам."
+versionNote: "Первая русскоязычная редакция. Методологическая база: Cochrane Handbook (2024), Project AIM (BMJ, 2023), NICE CG170 (обновлено 2021). Не является систематическим обзором всей литературы по вмешательствам. 14 декабря 2026 года уточнены сведения об отдельных источниках и ограничения интерпретации результатов."
 draft: false
 keyPoints:
   - "Сначала определяют конкретную потребность человека и результат, а не выбирают метод по названию."
@@ -42,26 +42,26 @@ sources:
     url: "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14"
     organisation: "Cochrane"
     publicationYear: 2024
-    note: "Подход GRADE: риск систематической ошибки, несогласованность, непрямота, неточность и публикационное смещение."
-    accessedAt: 2026-10-14
+    note: "Подход GRADE: риск систематической ошибки, несогласованность, непрямота, неточность и публикационное смещение. Версия Handbook 6.5 (2024), глава обновлена в августе 2023 года."
+    accessedAt: 2026-12-14
   - title: "Sandbank et al. Project AIM: updated meta-analysis of early childhood autism interventions"
     url: "https://doi.org/10.1136/bmj-2023-076733"
     organisation: "The BMJ"
     publicationYear: 2023
-    note: "252 исследования, 13 304 участника, зависимость оценки эффекта от дизайна и риска смещения."
-    accessedAt: 2026-10-14
+    note: "252 исследования, 13 304 участника, зависимость оценки эффекта от дизайна и риска смещения. Полный текст: https://pmc.ncbi.nlm.nih.gov/articles/PMC10644209/."
+    accessedAt: 2026-12-14
   - title: "NICE CG170: Autism spectrum disorder in under 19s - support and management"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Индивидуальные потребности, функциональные цели, адаптация среды, измерение результатов и ограничения некоторых вмешательств."
-    accessedAt: 2026-10-14
+    publicationYear: 2013
+    note: "Индивидуальные потребности, функциональные цели, адаптация среды, измерение результатов и ограничения некоторых вмешательств. Руководство впервые опубликовано в 2013 году, обновлено в 2021 году. Не является нормативным актом Казахстана."
+    accessedAt: 2026-12-14
   - title: "Cochrane Handbook: Reporting the review"
     url: "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-iii"
     organisation: "Cochrane"
     publicationYear: 2026
-    note: "Полнота представления методов и результатов систематического обзора."
-    accessedAt: 2026-10-14
+    note: "Полнота представления методов и результатов систематического обзора. Глава обновлена в июле 2026 года, Handbook 6.5."
+    accessedAt: 2026-12-14
 ---
 
 ## 1. Что именно мы называем доказательностью

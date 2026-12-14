@@ -1,0 +1,362 @@
+{
+  "en": {
+    "sections": [
+      [
+        "01 / Claim record",
+        [
+          [
+            "Exact wording of the promise",
+            "Record it verbatim, without paraphrasing."
+          ],
+          [
+            "Source and date",
+            "Web address, advertisement, brochure or recording."
+          ],
+          [
+            "Provider and interests",
+            "Who sells the service? Funding, licences and authors."
+          ],
+          [
+            "Target population",
+            "Age, needs and conditions of use."
+          ],
+          [
+            "Proposed actions",
+            "Procedure, intensity, duration and qualifications."
+          ]
+        ]
+      ],
+      [
+        "02 / Testable PICO question",
+        [
+          [
+            "P / Population",
+            "Participants, characteristics and applicability limits."
+          ],
+          [
+            "I / Intervention",
+            "Specific protocol and delivery conditions."
+          ],
+          [
+            "C / Comparison",
+            "Usual support, another programme or no intervention."
+          ],
+          [
+            "O / Promised outcome",
+            "Functional outcome, measure and timeframe."
+          ],
+          [
+            "Mechanism separately",
+            "A hypothesis about how the method works is not proof."
+          ]
+        ]
+      ],
+      [
+        "03 / Sources and certainty",
+        [
+          [
+            "Search date and strategy",
+            "Where, when and using which terms was evidence sought?"
+          ],
+          [
+            "Primary research",
+            "Title, link or DOI, design, sample and outcome."
+          ],
+          [
+            "Independent reviews and guidelines",
+            "Exact recommendation, age and review date."
+          ],
+          [
+            "Comparability",
+            "Are participants and settings similar to the situation being considered?"
+          ],
+          [
+            "Risk of bias",
+            "Comparison, blinded assessment, attrition, reporting and interests."
+          ],
+          [
+            "Magnitude and precision",
+            "Effect, uncertainty intervals and duration."
+          ],
+          [
+            "What is unknown",
+            "Missing studies, negative evidence and untested outcomes."
+          ]
+        ]
+      ],
+      [
+        "04 / Benefits, risks and ethical conditions",
+        [
+          [
+            "Outcome meaningful to the person",
+            "Communication, accessibility, participation, comfort and autonomy."
+          ],
+          [
+            "Physical and psychological risks",
+            "Pain, distress, sensory overload and contraindications."
+          ],
+          [
+            "Direct and indirect costs",
+            "Money, time, missed support and demands on the family."
+          ],
+          [
+            "Consent and refusal",
+            "How are preferences expressed and the right to stop preserved?"
+          ],
+          [
+            "Safety data",
+            "Systematic monitoring or only the provider's claims?"
+          ],
+          [
+            "Status in Kazakhstan",
+            "Verify indications, permissions and professional authority."
+          ]
+        ]
+      ],
+      [
+        "05 / Critical warning signs",
+        [
+          [
+            "Guarantee or cure",
+            "Are there excessive promises for everyone?"
+          ],
+          [
+            "Unavailable source data",
+            "Can the protocol, full report and limitations be read?"
+          ],
+          [
+            "Pressure and hidden conditions",
+            "Payment pressure, secrecy and discouraging second opinions."
+          ],
+          [
+            "Generalisation",
+            "Are findings from one programme attributed to all approaches?"
+          ]
+        ]
+      ],
+      [
+        "06 / Conclusion without a total score",
+        [
+          [
+            "What is supported",
+            "Specify a narrow claim and reliable sources."
+          ],
+          [
+            "Main uncertainty",
+            "What is unknown and why does it matter for the decision?"
+          ],
+          [
+            "Risks and outstanding questions",
+            "When is further clinical assessment needed?"
+          ],
+          [
+            "Next step",
+            "Which documents to request, what to discuss and when to review."
+          ],
+          [
+            "Date and responsible role",
+            "Use professional details, not a particular child's data."
+          ]
+        ]
+      ]
+    ],
+    "header": "AUTISMHUB / PROFESSIONAL RESOURCES",
+    "version": "Version 1.0 / Original 14.10.2026 / Localized 14.12.2026",
+    "title": "Critical appraisal of claims about autism support",
+    "intro": "One form for one specific claim. State the promise, examine evidence for the specific outcome and document safety and uncertainty. This form does not diagnose, provide a clinical opinion or certify a method.",
+    "safety": "Limitations and safety",
+    "sourcesHeading": "Primary sources for verification",
+    "warnings": [
+      "Original educational form, not a validated scale or an official form of the Republic of Kazakhstan.",
+      "Do not assign a total effectiveness score. Other items cannot offset a critical safety risk.",
+      "Do not share completed forms containing a child’s personal data publicly or via third-party public services.",
+      "A threat to health requires qualified medical assessment, not an independent trial of the method."
+    ],
+    "sources": [
+      "Cochrane Handbook, Chapter 14: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14",
+      "NICE CG170: https://www.nice.org.uk/guidance/cg170/chapter/recommendations",
+      "NCCIH Autism: https://www.nccih.nih.gov/health/autism",
+      "Acuña et al., AJOT 2025: https://doi.org/10.5014/ajot.2025.051023"
+    ]
+  },
+  "kk": {
+    "sections": [
+      [
+        "01 / Тексерілетін мәлімдеме паспорты",
+        [
+          [
+            "Уәденің дәл дәйексөзі",
+            "Мәтінді өзгертпей, сөзбе-сөз жазыңыз."
+          ],
+          [
+            "Дереккөз және күн",
+            "Бет мекенжайы, хабарландыру, жарнамалық буклет немесе жазба."
+          ],
+          [
+            "Жеткізуші және мүдделер",
+            "Қызметті кім сатады? Қаржыландыру, лицензиялар және авторлар."
+          ],
+          [
+            "Мақсатты топ",
+            "Жас, қажеттіліктер және қолдану жағдайлары."
+          ],
+          [
+            "Ұсынылған әрекеттер",
+            "Рәсім, қарқындылық, ұзақтық және біліктілік."
+          ]
+        ]
+      ],
+      [
+        "02 / Тексерілетін PICO сұрағы",
+        [
+          [
+            "P / Кімге",
+            "Қатысушылар, сипаттамалар және қолдануға жарамдылық шектері."
+          ],
+          [
+            "I / Не істеледі",
+            "Нақты хаттама және орындау жағдайлары."
+          ],
+          [
+            "C / Салыстыру",
+            "Әдеттегі көмек, басқа бағдарлама немесе араласудың болмауы."
+          ],
+          [
+            "O / Уәде етілген нәтиже",
+            "Функционалдық нәтиже, өлшеу тәсілі және мерзім."
+          ],
+          [
+            "Механизм бөлек",
+            "Әдістің қалай жұмыс істейтіні туралы гипотеза дәлел емес."
+          ]
+        ]
+      ],
+      [
+        "03 / Дереккөздер және қорытындыға сенімділік",
+        [
+          [
+            "Іздеу күні және стратегиясы",
+            "Дәлелдер қайда, қашан және қандай терминдер бойынша ізделді?"
+          ],
+          [
+            "Бастапқы зерттеулер",
+            "Атауы, сілтеме немесе DOI, дизайн, іріктеме және нәтиже."
+          ],
+          [
+            "Тәуелсіз шолулар мен ұсынымдар",
+            "Нақты ұсыным, жас және қайта қарау күні."
+          ],
+          [
+            "Салыстырмалылық",
+            "Қатысушылар мен жағдайлар қарастырылып отырған жағдайға ұқсай ма?"
+          ],
+          [
+            "Жүйелі қате қаупі",
+            "Салыстыру, бағалаушыны ақпараттан оқшаулау, қатысудан шығу, есеп беру және мүдделер."
+          ],
+          [
+            "Нәтиже шамасы мен дәлдігі",
+            "Әсер, белгісіздік аралықтары және ұзақтық."
+          ],
+          [
+            "Не белгісіз",
+            "Зерттеулердің болмауы, теріс деректер және тексерілмеген нәтижелер."
+          ]
+        ]
+      ],
+      [
+        "04 / Пайда, тәуекелдер және этикалық шарттар",
+        [
+          [
+            "Нәтиженің адам үшін маңызы",
+            "Коммуникация, қолжетімділік, қатысу, жайлылық және дербес таңдау."
+          ],
+          [
+            "Физикалық және психологиялық тәуекелдер",
+            "Ауырсыну, күйзеліс, сенсорлық жүктеме және қарсы көрсетілімдер."
+          ],
+          [
+            "Тікелей және жанама шығындар",
+            "Ақша, уақыт, басқа көмектен қағылу және отбасыға жүктеме."
+          ],
+          [
+            "Келісім және бас тарту",
+            "Қалаулар қалай білдіріледі және тоқтату құқығы қалай сақталады?"
+          ],
+          [
+            "Қауіпсіздік деректері",
+            "Жүйелі мониторинг пе, әлде жеткізушінің мәлімдемелері ғана ма?"
+          ],
+          [
+            "Қазақстандағы мәртебе",
+            "Көрсетілімдерді, рұқсаттарды және кәсіби өкілеттіктерді тексеріңіз."
+          ]
+        ]
+      ],
+      [
+        "05 / Мәлімдемедегі сыни ескерту белгілері",
+        [
+          [
+            "Кепілдік немесе «емдеп жазу»",
+            "Барлық адамға шамадан тыс уәде беріле ме?"
+          ],
+          [
+            "Бастапқы деректердің қолжетімсіздігі",
+            "Хаттаманы, толық есепті және шектеулерді оқуға бола ма?"
+          ],
+          [
+            "Қысым және жасырын шарттар",
+            "Төлемге мәжбүрлеу, құпиялылық және екінші пікірден бас тартуға үгіттеу."
+          ],
+          [
+            "Нәтижелерді тарату",
+            "Бір бағдарламаның нәтижелері барлық әдіске теліне ме?"
+          ]
+        ]
+      ],
+      [
+        "06 / Қорытынды тұжырым, жиынтық балсыз",
+        [
+          [
+            "Нақты не расталды",
+            "Шектеулі мәлімдемені және сенімді дереккөздерді көрсетіңіз."
+          ],
+          [
+            "Негізгі белгісіздік",
+            "Не белгісіз және шешім үшін неліктен маңызды?"
+          ],
+          [
+            "Тәуекелдер және шешілмеген сұрақтар",
+            "Қосымша клиникалық бағалау қашан қажет?"
+          ],
+          [
+            "Келесі қадам",
+            "Қандай құжаттарды сұрау, нені талқылау және қашан қайта қарау керек."
+          ],
+          [
+            "Күн және жауапты рөл",
+            "Нақты баланың деректерінсіз, қызметтік мақсатта толтырыңыз."
+          ]
+        ]
+      ]
+    ],
+    "header": "AUTISMHUB / КӘСІБИ ЖҰМЫС МАТЕРИАЛДАРЫ",
+    "version": "1.0 нұсқасы / Түпнұсқа 14.10.2026 / Аударма 14.12.2026",
+    "title": "Аутизм кезіндегі қолдау әдісі туралы мәлімдемелерді сыни бағалау",
+    "intro": "Бір бланк бір нақты мәлімдемеге арналған. Уәдені тұжырымдаңыз, нақты нәтиже бойынша дәлелдерді тексеріңіз, қауіпсіздік пен белгісіздікті құжаттаңыз. Бланк диагноз қоймайды, клиникалық қорытынды бермейді және әдісті сертификаттамайды.",
+    "safety": "Шектеулер және қауіпсіздік",
+    "sourcesHeading": "Тексеруге арналған бастапқы дереккөздер",
+    "warnings": [
+      "Авторлық оқу бланкісі, валидтелген шкала немесе Қазақстан Республикасының ресми бланкісі емес.",
+      "Тиімділіктің жиынтық балын бермеңіз. Қауіпсіздікке қатысты сыни тәуекел басқа тармақтармен өтелмейді.",
+      "Баланың дербес деректері бар толтырылған бланкілерді ашық ортада немесе үшінші тараптың ашық сервистерінде таратпаңыз.",
+      "Денсаулыққа қауіп төнгенде әдісті өздігінен сынау емес, білікті дәрігерлік бағалау қажет."
+    ],
+    "sources": [
+      "Cochrane Handbook, Chapter 14: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14",
+      "NICE CG170: https://www.nice.org.uk/guidance/cg170/chapter/recommendations",
+      "NCCIH Autism: https://www.nccih.nih.gov/health/autism",
+      "Acuña et al., AJOT 2025: https://doi.org/10.5014/ajot.2025.051023"
+    ]
+  }
+}

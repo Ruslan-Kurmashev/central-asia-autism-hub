@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Конфликт интересов не заявлен. Оценочный бланк и примеры созданы AutismHub, бланк не является валидированной шкалой, официальной экспертизой услуги или юридическим заключением. Независимая клиническая рецензия не проводилась."
 publishedAt: 2026-10-14
-updatedAt: 2026-10-14
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
-versionNote: "Первая редакция, NICE CG170, NCCIH, обзор ASI (AJOT 2025), Cochrane Handbook. Оценка различных сенсорных подходов не сводится к одной общей категории эффективности."
+versionNote: "Первая редакция, NICE CG170, NCCIH, обзор ASI (AJOT 2025), Cochrane Handbook. Оценка различных сенсорных подходов не сводится к одной общей категории эффективности. 14 декабря 2026 года уточнены сведения об отдельных источниках и ограничения интерпретации результатов."
 draft: false
 keyPoints:
   - "Сенсорные адаптации среды и специализированные сенсорные программы - разные виды помощи, и доказательства для них нельзя смешивать."
@@ -35,27 +35,27 @@ sources:
   - title: "NICE CG170: Autism spectrum disorder in under 19s: support and management"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Сенсорная среда, поддержка коммуникации, вмешательства, которые не следует применять для управления аутизмом."
-    accessedAt: 2026-10-14
+    publicationYear: 2013
+    note: "Сенсорная среда, поддержка коммуникации, вмешательства, которые не следует применять для управления аутизмом. Руководство впервые опубликовано в 2013 году, обновлено в 2021 году. Не является нормативным актом Казахстана."
+    accessedAt: 2026-12-14
   - title: "NCCIH: Autism"
     url: "https://www.nccih.nih.gov/health/autism"
     organisation: "US National Center for Complementary and Integrative Health"
-    publicationYear: 2025
-    note: "Научные ограничения и вопросы безопасности дополнительных, диетических и биомедицинских подходов."
-    accessedAt: 2026-10-14
+    publicationYear: 2024
+    note: "Научные ограничения и вопросы безопасности дополнительных, диетических и биомедицинских подходов. На странице указано последнее обновление в январе 2024 года."
+    accessedAt: 2026-12-14
   - title: "Acuña et al. Ayres Sensory Integration with children ages 0 to 12: systematic review of RCTs"
     url: "https://doi.org/10.5014/ajot.2025.051023"
     organisation: "American Journal of Occupational Therapy"
     publicationYear: 2025
-    note: "Девять RCT (N=344), включая шесть исследований с аутичными детьми, эффекты зависят от исходов и ограничены риском смещения."
-    accessedAt: 2026-10-14
+    note: "Девять RCT (N=344), включая шесть исследований с аутичными детьми, эффекты зависят от исходов и ограничены риском смещения. Проверена аннотация (PMID 40193295) и индексированная информация издателя, не полный текст."
+    accessedAt: 2026-12-14
   - title: "Cochrane Handbook, Chapter 14: Certainty of evidence"
     url: "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14"
     organisation: "Cochrane"
     publicationYear: 2024
-    note: "Оценка совокупных доказательств для конкретных исходов и систематических ошибок."
-    accessedAt: 2026-10-14
+    note: "Оценка совокупных доказательств для конкретных исходов и систематических ошибок. Версия Handbook 6.5 (2024), глава обновлена в августе 2023 года."
+    accessedAt: 2026-12-14
   - title: "NCCIH: Complementary health approaches for autism - what the science says"
     url: "https://www.nccih.nih.gov/health/providers/digest/autism-spectrum-disorder-and-complementary-health-approaches-science/"
     organisation: "NCCIH"
