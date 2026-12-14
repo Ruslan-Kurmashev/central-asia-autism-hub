@@ -1,0 +1,581 @@
+[
+  {
+    "filename": "family-referral-pathway",
+    "title": "Interdisciplinary family referral pathway map",
+    "audience": "Doctor, teacher, coordinator and family",
+    "purpose": "Agree a meaningful need, roles, referral to the appropriate service, interim support and feedback. One form covers one situation and agreed pathway.",
+    "sections": [
+      {
+        "title": "1. Question and need",
+        "rows": [
+          [
+            "Main need",
+            "What limits participation, communication or access to support?"
+          ],
+          [
+            "Views of the person and family",
+            "Preferences and an accessible way to express views"
+          ],
+          [
+            "Urgency and risks",
+            "Is immediate or expedited help indicated?"
+          ],
+          [
+            "Support already available",
+            "What works at home, school or appointments?"
+          ]
+        ]
+      },
+      {
+        "title": "2. Interdisciplinary roles",
+        "rows": [
+          [
+            "Coordinator",
+            "Role, professional contact channel and scope of competence"
+          ],
+          [
+            "Medical question",
+            "Which qualified professional should address it?"
+          ],
+          [
+            "Educational question",
+            "What conditions and decisions does the institution need?"
+          ],
+          [
+            "Communication support",
+            "AAC, speech and language therapy or another specialist question"
+          ],
+          [
+            "Social and family needs",
+            "Available services, without promising a particular benefit"
+          ]
+        ]
+      },
+      {
+        "title": "3. Referral and lawful information exchange",
+        "rows": [
+          [
+            "Recipient and purpose",
+            "Actual service and reason for referral"
+          ],
+          [
+            "Basis for information transfer",
+            "Consent, lawful basis and minimum data"
+          ],
+          [
+            "Referral status",
+            "Not submitted / submitted / accepted / scheduled / started"
+          ],
+          [
+            "Responsible person and next contact",
+            "Who follows up and when"
+          ],
+          [
+            "What to do while waiting",
+            "Safe actions within available competence"
+          ]
+        ]
+      },
+      {
+        "title": "4. Outcome review",
+        "rows": [
+          [
+            "Was support received?",
+            "Actual service, not just a referral"
+          ],
+          [
+            "Changes in participation and wellbeing",
+            "What changed in the person's life?"
+          ],
+          [
+            "Missing services and barriers",
+            "What cannot yet be arranged?"
+          ],
+          [
+            "Review date and reason",
+            "Who gathers feedback and updates the pathway"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Does not replace the official PMPC or healthcare organisation pathway.",
+      "In an emergency, follow emergency procedures first.",
+      "Minimise personal data transfer. Do not store a completed form on a public website.",
+      "NICE is an international reference, not a binding Kazakhstan rule."
+    ],
+    "references": [
+      [
+        "NICE CG170 (English)",
+        "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
+      ],
+      [
+        "Kazakhstan: Order No. 92, 2026 version (Russian text)",
+        "https://adilet.zan.kz/rus/docs/V2500036047"
+      ],
+      [
+        "WHO ICF (English)",
+        "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
+      ]
+    ]
+  },
+  {
+    "filename": "individual-support-plan",
+    "title": "Individual support plan: goals and monitoring",
+    "audience": "Support professionals, the person and family",
+    "purpose": "Agree personal priorities, conditions, baseline measures, specific steps and a review date. Does not replace official educational or medical programmes.",
+    "sections": [
+      {
+        "title": "1. Meaningful goals",
+        "rows": [
+          [
+            "What matters to the person",
+            "Preferences, priority and form of participation"
+          ],
+          [
+            "Strengths and interests",
+            "Resources and motivating conditions"
+          ],
+          [
+            "Barrier and environment",
+            "What actually limits daily activities?"
+          ],
+          [
+            "Functional goal",
+            "What the person will be able to communicate, do or choose"
+          ]
+        ]
+      },
+      {
+        "title": "2. Baseline and measurement",
+        "rows": [
+          [
+            "Baseline observations",
+            "Numerator / denominator / conditions / dates"
+          ],
+          [
+            "How success is defined",
+            "Objective rule without requiring typical behaviour"
+          ],
+          [
+            "Observation context",
+            "Classroom, home, clinic and communication partners"
+          ],
+          [
+            "Comfort and adverse effects",
+            "Fatigue, stress and expression of refusal"
+          ]
+        ]
+      },
+      {
+        "title": "3. Support and responsibilities",
+        "rows": [
+          [
+            "Accommodations and actions",
+            "What will change in the environment or communication methods?"
+          ],
+          [
+            "Responsible person",
+            "Who organises support and what is within their competence?"
+          ],
+          [
+            "Role of the person and family",
+            "Support by agreement only, without coercion"
+          ],
+          [
+            "Materials needed",
+            "AAC, accessible schedule and backup options"
+          ],
+          [
+            "Tolerability check",
+            "How to stop or review if discomfort occurs"
+          ]
+        ]
+      },
+      {
+        "title": "4. Monitoring and review",
+        "rows": [
+          [
+            "Actual outcome",
+            "Observations, exact measures and conditions"
+          ],
+          [
+            "Generalisation and maintenance",
+            "Does it work outside the clinic and after a break?"
+          ],
+          [
+            "Participation and quality of life",
+            "Views of the person and other participants"
+          ],
+          [
+            "Review date and next step",
+            "Retain / change / stop / consult a doctor"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Not a diagnostic scale, mandatory individual programme or therapy prescription.",
+      "Lack of effect calls for reviewing the hypothesis, not automatically increasing demands.",
+      "Consider consent, the right to refuse, confidentiality and professional limits."
+    ],
+    "references": [
+      [
+        "WHO ICF (English)",
+        "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
+      ],
+      [
+        "NICE CG170 (English)",
+        "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
+      ],
+      [
+        "Kazakhstan: Order No. 92, 2026 version (Russian text)",
+        "https://adilet.zan.kz/rus/docs/V2500036047"
+      ]
+    ]
+  },
+  {
+    "filename": "aac-feature-matching",
+    "title": "AAC assessment and selection: feature comparison",
+    "audience": "Communication professionals, teacher and family",
+    "purpose": "Match communication functions needed by the person with available AAC options, examine trial use and plan partner training.",
+    "sections": [
+      {
+        "title": "1. Communication priorities",
+        "rows": [
+          [
+            "Independent messages",
+            "Requests, refusal, questions, comments, pain and emotions"
+          ],
+          [
+            "Usual communication methods",
+            "Speech, gestures, pointing, text, devices"
+          ],
+          [
+            "Languages and contexts",
+            "Kazakh, Russian, other languages, school and home"
+          ],
+          [
+            "Views of the person",
+            "What is comfortable, acceptable and interesting?"
+          ]
+        ]
+      },
+      {
+        "title": "2. Individual access (feature matching)",
+        "rows": [
+          [
+            "Access and motor skills",
+            "Hand, gaze, switch, positioning"
+          ],
+          [
+            "Vision, hearing and sensory factors",
+            "Field size, volume, lighting, fatigue"
+          ],
+          [
+            "Vocabulary and flexibility",
+            "Beyond requests: refusal and freely composed messages"
+          ],
+          [
+            "Reliability and backup",
+            "Without Wi-Fi, when battery runs out, outside clinic"
+          ],
+          [
+            "Cost and support",
+            "Licence, repairs and partner training"
+          ]
+        ]
+      },
+      {
+        "title": "3. Trial options",
+        "rows": [
+          [
+            "AAC option A",
+            "What was tried, where and with whom?"
+          ],
+          [
+            "AAC option B",
+            "What was tried, where and with whom?"
+          ],
+          [
+            "Independent initiation observations",
+            "Actual messages out of available opportunities"
+          ],
+          [
+            "Difficulties and tolerability",
+            "Discomfort, fatigue, absent partner"
+          ]
+        ]
+      },
+      {
+        "title": "4. Outcome and next step",
+        "rows": [
+          [
+            "Selected communication methods",
+            "Several options may be used"
+          ],
+          [
+            "Partner preparation",
+            "Who needs training, in what and how?"
+          ],
+          [
+            "Monitoring",
+            "Initiation, functions, participation and right to refuse"
+          ],
+          [
+            "Review date",
+            "Reasons to change the method and who is responsible"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "AAC requires no prior threshold for IQ, age or speech.",
+      "Do not remove AAC as punishment or limit communication to requests.",
+      "Do not copy protected commercial symbol sets.",
+      "This form is not a validated AAC scale or medical test."
+    ],
+    "references": [
+      [
+        "ASHA AAC (English)",
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      ],
+      [
+        "WHO ICF (English)",
+        "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
+      ],
+      [
+        "NICE CG170 (English)",
+        "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
+      ]
+    ]
+  },
+  {
+    "filename": "fba-abc-observation",
+    "title": "Structured ABC / FBA observation",
+    "audience": "Qualified professional and team",
+    "purpose": "Document observed events and alternative hypotheses without provocation, punishment, restraint or diagnosis from a single record.",
+    "sections": [
+      {
+        "title": "1. Description and conditions",
+        "rows": [
+          [
+            "Observable action",
+            "What exactly is seen or heard, without judging intentions?"
+          ],
+          [
+            "Period, duration and setting",
+            "Time, place and observation duration"
+          ],
+          [
+            "Situations without episodes",
+            "When and under what conditions was the situation calm?"
+          ],
+          [
+            "Health and possible causes",
+            "Pain, sleep, illness, demands: questions for a doctor"
+          ]
+        ]
+      },
+      {
+        "title": "2. ABC: first sequence",
+        "rows": [
+          [
+            "A: what happened before",
+            "Sounds, transitions, instructions and context"
+          ],
+          [
+            "B: what was observed",
+            "Action, frequency and duration"
+          ],
+          [
+            "C: what happened after",
+            "Environmental response, change in conditions, communication"
+          ],
+          [
+            "Additional factors",
+            "Language, AAC availability and recent events"
+          ]
+        ]
+      },
+      {
+        "title": "3. ABC: other situations and hypotheses",
+        "rows": [
+          [
+            "Repeated observations",
+            "Dates, situations and conditions without episodes"
+          ],
+          [
+            "Working hypothesis",
+            "Possible function, not an established fact"
+          ],
+          [
+            "Alternative hypotheses",
+            "Pain, overload, misunderstanding, other causes"
+          ],
+          [
+            "Data limitations",
+            "Small amount of data, observer and contradictions"
+          ]
+        ]
+      },
+      {
+        "title": "4. Safe support and monitoring",
+        "rows": [
+          [
+            "Environmental accommodation",
+            "What will change without provocation or coercion?"
+          ],
+          [
+            "Accessible communication",
+            "How to express pain, refusal or a need for a break"
+          ],
+          [
+            "Outcome measurement",
+            "Participation, stress, safety and proportion of opportunities"
+          ],
+          [
+            "Referral and review",
+            "When a doctor is needed and when to review the hypothesis"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "ABC describes the relationship between events but does not establish causality or function.",
+      "Do not initiate experimental checks that provoke dangerous behaviour.",
+      "Injury risk and medical symptoms require qualified help.",
+      "Do not use punishment, restraint or removal of communication tools."
+    ],
+    "references": [
+      [
+        "NICE CG170 (English)",
+        "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
+      ],
+      [
+        "IRIS Center FBA (English)",
+        "https://iris.peabody.vanderbilt.edu/module/fba-sec/cresource/q2/p06/"
+      ],
+      [
+        "ASHA AAC (English)",
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      ]
+    ]
+  },
+  {
+    "filename": "environment-access-audit",
+    "title": "Environmental accessibility map: classroom and appointment",
+    "audience": "Educational institution, clinic and family",
+    "purpose": "Identify individual sensory, communication and organisational barriers, agree safe accommodations and measure participation.",
+    "sections": [
+      {
+        "title": "1. Goal and experience of the person",
+        "rows": [
+          [
+            "Meaningful activity",
+            "What does the person want to do and what limits it?"
+          ],
+          [
+            "Personal preferences",
+            "How choice is expressed and access to AAC"
+          ],
+          [
+            "Contexts",
+            "Classroom, corridor, waiting, clinic, home"
+          ],
+          [
+            "Baseline accessibility",
+            "Actual participation, stress and opportunities"
+          ]
+        ]
+      },
+      {
+        "title": "2. Sensory and physical environment",
+        "rows": [
+          [
+            "Noise and acoustics",
+            "Echoes, loud signals and access to a quiet area"
+          ],
+          [
+            "Lighting",
+            "Flicker, brightness and available choice"
+          ],
+          [
+            "Space and touch",
+            "Distance, crowds and safety"
+          ],
+          [
+            "Rest and transitions",
+            "Breaks, predictability, alternative route"
+          ]
+        ]
+      },
+      {
+        "title": "3. Communication and organisation",
+        "rows": [
+          [
+            "Instructions and language",
+            "Brief, accessible, Kazakh/Russian, visual"
+          ],
+          [
+            "AAC and backup method",
+            "Always available, not only during sessions"
+          ],
+          [
+            "Time and waiting",
+            "Appointment options and duration information"
+          ],
+          [
+            "Supporting staff member",
+            "Who prepares and helps organise?"
+          ]
+        ]
+      },
+      {
+        "title": "4. Agreed accommodation and outcome",
+        "rows": [
+          [
+            "First safe change",
+            "What exactly will change and why?"
+          ],
+          [
+            "Responsible person and date",
+            "Role and observation period"
+          ],
+          [
+            "Measurable participation",
+            "What has become possible or easier?"
+          ],
+          [
+            "Comfort and preferences",
+            "Stress, fatigue, satisfaction"
+          ],
+          [
+            "Review and safety",
+            "What to retain, replace and whom to refer to"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      "Not a medical sensory scale or building/sanitary audit.",
+      "Sensory preferences are individual. Do not impose accommodations based solely on diagnosis.",
+      "Follow institutional fire, medical and educational requirements.",
+      "Do not use restrictive equipment without specific grounds and appropriate competence."
+    ],
+    "references": [
+      [
+        "NICE CG170 (English)",
+        "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
+      ],
+      [
+        "WHO ICF (English)",
+        "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
+      ],
+      [
+        "Kazakhstan: Order No. 92, 2026 version (Russian text)",
+        "https://adilet.zan.kz/rus/docs/V2500036047"
+      ]
+    ]
+  }
+]
