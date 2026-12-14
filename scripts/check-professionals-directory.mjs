@@ -381,7 +381,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/class="professional-directory__item"/g) ?? []).length, 30, locale + ': expected 30 direct planned resources; international country folders are counted separately');
   // The RU directory has all 30 direct planned practitioner entries published.
   // Internal-link QA separately verifies that linked destination pages exist.
-  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 27, locale + ': only genuinely published direct entries should be linked');
+  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 23, locale + ': only genuinely published direct entries should be linked');
   if (locale === 'ru') {
     const articleHref = '/central-asia-autism-hub/kz/ru/professionals/kak-rabotat-s-professionalnymi-rekomendaciyami/';
     assert.ok(html.includes('href="' + articleHref + '"'), 'Russian first professional resource must have a working article link');
@@ -414,7 +414,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   const familyTopics = [
     locale === 'ru' ? 'Как обсуждать результаты скрининга с семьёй' : locale === 'kk' ? 'Скрининг нәтижелерін отбасымен қалай талқылау керек' : 'Discussing screening results with families',
     locale === 'ru' ? 'Как сообщать семье о диагнозе аутизма' : locale === 'kk' ? 'Отбасына аутизм диагнозын қалай түсіндіру керек' : 'Communicating an autism diagnosis to families',
-    locale === 'ru' ? 'Несогласие, тревога и конфликтные ситуации' : locale === 'kk' ? 'Келіспеушілік, алаңдаушылық және жанжалдар' : 'Managing disagreement, concerns and conflict with families',
+    locale === 'ru' ? 'Несогласие, тревога и конфликтные ситуации' : locale === 'kk' ? 'Келіспеушілік, алаңдаушылық және жанжал' : 'Managing disagreement, concerns and conflict',
   ];
   for (const label of familyTopics) assert.ok(familyPanel.includes(label), locale + ': family roadmap topic missing: ' + label);
   const c06Href = '/central-asia-autism-hub/kz/ru/professionals/nesoglasie-trevoga-konflikty-rabota-s-semjami/';
@@ -431,7 +431,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(c06Source.includes('не являются автоматическим подтверждением') || c06Source.includes('не являются автоматическим') || c06Source.includes('не являются'), 'C06 requires limits on conflict-related restrictions');
     assert.ok(c06Source.includes('не могут переноситься на встречу с родителями'), 'C06 must delimit coercive NG10 measures from family disagreements');
   } else {
-    assert.ok(!familyPanel.includes('href="' + c06Href + '"'), locale + ': C06 translations should remain pending, no Russian-only link');
+    assert.ok(!familyPanel.includes('href="' + c06Href + '"'), locale + ': C06 translation must not silently reuse Russian article');
+    const slug = {en: 'managing-disagreement-concerns-conflict-families-autism', kk: 'kelispeushilik-alandaushylyk-zhanzhal-otbasymen-zhumys'}[locale];
+    const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+    assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C06 missing');
+    const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+    assert.ok(article.includes('article-v2__sources'), locale + ': C06 sources missing');
+    assert.ok(article.includes('professional-family-conflict-deescalation.svg'), locale + ': C06 cover missing');
   }
   const c05Href = '/central-asia-autism-hub/kz/ru/professionals/kulturnye-yazykovye-osobennosti-obshcheniya-s-semiej/';
   if (locale === 'ru') {
@@ -446,7 +452,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     }
     assert.ok(source.includes('не являются') || source.includes('не является'), 'C05 must clarify foreign guidelines are not Kazakhstan law');
   } else {
-    assert.ok(!familyPanel.includes('href="' + c05Href + '"'), locale + ': C05 translations must remain unlinked until published');
+    assert.ok(!familyPanel.includes('href="' + c05Href + '"'), locale + ': C05 translation must not silently reuse Russian article');
+    const slug = {en: 'cultural-language-social-family-communication-autism', kk: 'otbasymen-madeni-tildik-aleumettik-karym-katynas'}[locale];
+    const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+    assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C05 missing');
+    const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+    assert.ok(article.includes('article-v2__sources'), locale + ': C05 sources missing');
+    assert.ok(article.includes('professional-family-cultural-language-access.svg'), locale + ': C05 cover missing');
   }
   const c04Href = '/central-asia-autism-hub/kz/ru/professionals/kak-soobshchat-seme-o-diagnoze-autizma/';
   if (locale === 'ru') {
@@ -461,7 +473,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     }
     assert.ok(source.includes('шести недель'), 'C04 must clarify NICE follow-up is not mandated in Kazakhstan');
   } else {
-    assert.ok(!familyPanel.includes('href="' + c04Href + '"'), locale + ': C04 unpublished translation must not link to RU article');
+    assert.ok(!familyPanel.includes('href="' + c04Href + '"'), locale + ': C04 translation must not silently reuse Russian article');
+    const slug = {en: 'communicating-autism-diagnosis-to-families', kk: 'otbasyna-autizm-diagnozyn-tusindiru'}[locale];
+    const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+    assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C04 missing');
+    const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+    assert.ok(article.includes('article-v2__sources'), locale + ': C04 sources missing');
+    assert.ok(article.includes('professional-family-diagnosis-conversation.svg'), locale + ': C04 cover missing');
   }
   const c03Href = '/central-asia-autism-hub/kz/ru/professionals/peredacha-informacii-semya-medicina-shkola/';
   if (locale === 'ru') {
@@ -476,7 +494,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     }
     assert.ok(c03Source.includes('273'), 'C03 should mention medical confidentiality provision');
   } else {
-    assert.ok(!familyPanel.includes('href="' + c03Href + '"'), locale + ': C03 translation cannot link to Russian-only material');
+    assert.ok(!familyPanel.includes('href="' + c03Href + '"'), locale + ': C03 translation must not silently reuse Russian article');
+    const slug = {en: 'information-sharing-families-health-services-schools', kk: 'otbasy-medicina-mektep-akparat-almasu'}[locale];
+    const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+    assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C03 missing');
+    const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+    assert.ok(article.includes('article-v2__sources'), locale + ': C03 sources missing');
+    assert.ok(article.includes('professional-family-information-sharing.svg'), locale + ': C03 cover missing');
   }
   const c02Href = '/central-asia-autism-hub/kz/ru/professionals/sovmestnye-resheniya-informirovannoe-soglasie-autizm/';
   if (locale === 'ru') {
