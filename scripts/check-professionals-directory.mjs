@@ -381,7 +381,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/class="professional-directory__item"/g) ?? []).length, 30, locale + ': expected 30 direct planned resources; international country folders are counted separately');
   // The RU directory has all 30 direct planned practitioner entries published.
   // Internal-link QA separately verifies that linked destination pages exist.
-  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 29, locale + ': only genuinely published direct entries should be linked');
+  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 27, locale + ': only genuinely published direct entries should be linked');
   if (locale === 'ru') {
     const articleHref = '/central-asia-autism-hub/kz/ru/professionals/kak-rabotat-s-professionalnymi-rekomendaciyami/';
     assert.ok(html.includes('href="' + articleHref + '"'), 'Russian first professional resource must have a working article link');
@@ -491,6 +491,12 @@ for (const [locale, copy] of Object.entries(expected)) {
     }
   } else {
     assert.ok(!familyPanel.includes('href="' + c02Href + '"'), locale + ': C02 translation must not silently reuse Russian article');
+    const slug = {en: 'shared-decision-making-informed-consent-autism', kk: 'birlesip-sheshim-kabyldau-akparattandyrylgan-kelisim-autizm'}[locale];
+    const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+    assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C02 missing');
+    const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+    assert.ok(article.includes('article-v2__sources'), locale + ': C02 sources missing');
+    assert.ok(article.includes('professional-family-shared-decisions.svg'), locale + ': C02 cover missing');
   }
   const c01Href = '/central-asia-autism-hub/kz/ru/professionals/kak-obsuzhdat-rezultaty-skrininga-s-semiej/';
   if (locale === 'ru') {
@@ -500,7 +506,13 @@ for (const [locale, copy] of Object.entries(expected)) {
       assert.ok(c01.includes(phrase), 'C01 article lacks practical component: ' + phrase);
     }
   } else {
-    assert.ok(!familyPanel.includes('href="' + c01Href + '"'), locale + ': untranslated C01 cannot link to Russian article');
+    assert.ok(!familyPanel.includes('href="' + c01Href + '"'), locale + ': C01 translation must not silently reuse Russian article');
+    const slug = {en: 'discussing-screening-results-with-families', kk: 'skrining-natizhelerin-otbasymen-talkylau'}[locale];
+    const href = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + slug + '/';
+    assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C01 missing');
+    const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
+    assert.ok(article.includes('article-v2__sources'), locale + ': C01 sources missing');
+    assert.ok(article.includes('professional-family-screening-conversation.svg'), locale + ': C01 cover missing');
   }
   const internationalCountries = {
     uk: ['nice-cg128', 'nice-cg170', 'nice-cg142'],
@@ -600,7 +612,11 @@ for (const [locale, copy] of Object.entries(expected)) {
     "has-frantsiya-autizmdi-erte-anyktau-diagnostikalau-2018"
   ]
 };
-      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : country === 'au' ? localizedAu[locale] : country === 'ca' ? localizedCa[locale] : country === 'fr' ? localizedFr[locale] : [];
+      const localizedNz = {
+        en: ['new-zealand-national-autism-guideline-2022', 'new-zealand-gender-in-autism-assessment-2024'],
+        kk: ['zhana-zelandiya-ulttyq-autizm-nusqaulygy-2022', 'zhana-zelandiya-gender-zhane-autizmdi-bagalau-2024']
+      };
+      const localizedPublished = locale === 'ru' ? newlyPublished : country === 'us' ? localizedUs[locale] : country === 'au' ? localizedAu[locale] : country === 'ca' ? localizedCa[locale] : country === 'fr' ? localizedFr[locale] : country === 'nz' ? localizedNz[locale] : [];
       const publishedCount = localizedPublished.length;
       assert.equal((detail.match(/class="international-guidelines__pending"/g) ?? []).length, identifiers.length - publishedCount,
         locale + ': published/unpublished status mismatch: ' + country);
