@@ -60,7 +60,8 @@ sources:
   - title: "Cochrane Handbook: Reporting the review"
     url: "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-iii"
     organisation: "Cochrane"
-    note: "Ағылшын тілінде. Жүйелі шолудың әдістері мен нәтижелерін толық ұсыну. Қолданыстағы онлайн тарау, жариялану жылы нақтыланбаған."
+    publicationYear: 2026
+    note: "Ағылшын тілінде. Жүйелі шолудың әдістері мен нәтижелерін толық ұсыну. Тарау 2026 жылғы шілдеде жаңартылған, Handbook 6.5."
     accessedAt: 2026-12-14
 ---
 

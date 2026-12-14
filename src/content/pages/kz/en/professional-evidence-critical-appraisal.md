@@ -60,7 +60,8 @@ sources:
   - title: "Cochrane Handbook: Reporting the review"
     url: "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-iii"
     organisation: "Cochrane"
-    note: "Completeness of reporting methods and results of a systematic review. Current online chapter, publication year not asserted."
+    publicationYear: 2026
+    note: "Completeness of reporting methods and results of a systematic review. Chapter last updated July 2026, Handbook 6.5."
     accessedAt: 2026-12-14
 ---
 
