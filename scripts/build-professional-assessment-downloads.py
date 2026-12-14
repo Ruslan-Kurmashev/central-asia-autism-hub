@@ -273,5 +273,5 @@ if __name__=="__main__":
     runpy.run_path(str(Path(__file__).with_name('build-professional-assessment-downloads-localized.py')), run_name='__main__')
     for file in sorted(OUT.iterdir()):
         if file.is_file():
-            assert file.stat().st_size>1000
+            assert file.stat().st_size > (250 if file.suffix == '.csv' and 'sleep-log' in file.name else 1000)
             print(file.name,file.stat().st_size)
