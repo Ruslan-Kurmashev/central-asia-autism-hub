@@ -12,7 +12,7 @@ slug: "zhana-zelandiya-ulttyq-autizm-nusqaulygy-2022"
 translationKey: "professionals-intl-nz-guideline-2022"
 translationStatus: checked
 audience:
-- "professionals"
+  - "professionals"
 author: "Ruslan Kurmashev"
 editor: "Ruslan Kurmashev"
 riskLevel: "moderate"
@@ -26,33 +26,33 @@ versionNote: "2026 жылғы 25 қарашада дәлелділік деңг�
 publishedAt: 2026-12-13
 draft: false
 keyPoints:
-- "Aotearoa New Zealand Autism Guideline үшінші басылымын Whaikaha 2022 жылы жариялады."
-- "Ресми бетте өмірдің әртүрлі кезеңдеріне арналған дәлелдерге негізделген 300-ден астам ұсыным сипатталған."
-- "Мазмұны бағалау мен диагностиканы, денсаулықты, білім беруді, отбасын қолдауды, қоғам өміріне қатысуды және кәсіби даярлықты қамтиды."
-- "Нұсқаулықта Māori және Тынық мұхиты халықтарына қатысты мәселелер, қызметтердің мәдени қолжетімділігі бөлек қарастырылады."
-- "Үнемі жаңартылатын нұсқаулық (living guideline) жекелеген тақырыптарды қосымша жарияланымдар арқылы жаңартады. Негізгі басылымды да, тақырыптық толықтыруды да тексеру қажет."
-- "Жаңа Зеландияның 2022 жылғы нұсқаулығының 1.2.10 тармағында аутизмге күдік бар немесе дамуына қатысты басқа да алаңдаушылық туындаған барлық балаға есту қабілетін аудиологиялық бағалау ұсынылады."
-- "2022 жылғы нұсқаулықтың 1.4.3 тармағында диагностикалық белгісіздік кезінде алдағы әрекеттер жоспарын әзірлеу көзделген."
+  - "Aotearoa New Zealand Autism Guideline үшінші басылымын Whaikaha 2022 жылы жариялады."
+  - "Ресми бетте өмірдің әртүрлі кезеңдеріне арналған дәлелдерге негізделген 300-ден астам ұсыным сипатталған."
+  - "Мазмұны бағалау мен диагностиканы, денсаулықты, білім беруді, отбасын қолдауды, қоғам өміріне қатысуды және кәсіби даярлықты қамтиды."
+  - "Нұсқаулықта Māori және Тынық мұхиты халықтарына қатысты мәселелер, қызметтердің мәдени қолжетімділігі бөлек қарастырылады."
+  - "Үнемі жаңартылатын нұсқаулық (living guideline) жекелеген тақырыптарды қосымша жарияланымдар арқылы жаңартады. Негізгі басылымды да, тақырыптық толықтыруды да тексеру қажет."
+  - "Жаңа Зеландияның 2022 жылғы нұсқаулығының 1.2.10 тармағында аутизмге күдік бар немесе дамуына қатысты басқа да алаңдаушылық туындаған барлық балаға есту қабілетін аудиологиялық бағалау ұсынылады."
+  - "2022 жылғы нұсқаулықтың 1.4.3 тармағында диагностикалық белгісіздік кезінде алдағы әрекеттер жоспарын әзірлеу көзделген."
 evidenceLimitations: "Бұл үшінші басылымның ресми кіріспе сипаттамасы мен негізгі бағыттарына шолу, 300-ден астам ұсынымның әрқайсысын жолма-жол тәуелсіз тексеру емес. Толықтырулардың өз жариялану күні мен мазмұны бар. AAC 2026 толықтыруының толық мәтіні тексерілмеді. Мәдени бейімдеу тұжырымдамалары Аотеароаға тән. Қаржыландыру тәртібі, қызмет алу құқығы және ұйымдардың өкілеттіктері Қазақстанға автоматты түрде көшірілмейді."
 sources:
-- title: "Aotearoa New Zealand Autism Guideline - Third Edition"
-  url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2022
-  note: "Үшінші басылым мен мазмұны туралы ресми портал. Ағылшын тілінде. Іздеу жүйесінің жаңарақ индексінде AAC 2026 көрсетілген, бірақ қолжетімді каталог көшірмесінде жоқ."
-  accessedAt: "2026-12-13"
-- title: "Aotearoa New Zealand Autism Guideline: Third Edition, PDF"
-  url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Aotearoa-New-Zealand-Autism-Guideline-Third-Edition.pdf"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2022
-  note: "416 беттік ресми PDF, ағылшын тілінде. Диагностикалық ұсынымдардың жекелеген тармақтары және 1-қосымша қайта тексерілді."
-  accessedAt: "2026-12-13"
-- title: "Autism Guideline released by Whaikaha"
-  url: "https://www.whaikaha.govt.nz/news/news/autism-guideline-released"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2022
-  note: "2022 жылғы 21 қарашадағы басылым туралы ресми хабарлама. Ағылшын тілінде."
-  accessedAt: "2026-12-13"
+  - title: "Aotearoa New Zealand Autism Guideline - Third Edition"
+    url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2022
+    note: "Үшінші басылым мен мазмұны туралы ресми портал. Ағылшын тілінде. Іздеу жүйесінің жаңарақ индексінде AAC 2026 көрсетілген, бірақ қолжетімді каталог көшірмесінде жоқ."
+    accessedAt: "2026-12-13"
+  - title: "Aotearoa New Zealand Autism Guideline: Third Edition, PDF"
+    url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Aotearoa-New-Zealand-Autism-Guideline-Third-Edition.pdf"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2022
+    note: "416 беттік ресми PDF, ағылшын тілінде. Диагностикалық ұсынымдардың жекелеген тармақтары және 1-қосымша қайта тексерілді."
+    accessedAt: "2026-12-13"
+  - title: "Autism Guideline released by Whaikaha"
+    url: "https://www.whaikaha.govt.nz/news/news/autism-guideline-released"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2022
+    note: "2022 жылғы 21 қарашадағы басылым туралы ресми хабарлама. Ағылшын тілінде."
+    accessedAt: "2026-12-13"
 ---
 
 ## Құжат туралы мәлімет

@@ -12,7 +12,7 @@ slug: "zhana-zelandiya-gender-zhane-autizmdi-bagalau-2024"
 translationKey: "professionals-intl-nz-gender-2024"
 translationStatus: checked
 audience:
-- "professionals"
+  - "professionals"
 author: "Ruslan Kurmashev"
 editor: "Ruslan Kurmashev"
 riskLevel: "moderate"
@@ -26,32 +26,32 @@ versionNote: "2026 жылғы 25 қарашада 2024 жылғы 19 қыркү�
 publishedAt: 2026-12-13
 draft: false
 keyPoints:
-- "Whaikaha Aotearoa New Zealand Autism Guideline нұсқаулығына Gender in assessment толықтыруын 2024 жылғы 19 қыркүйекте жариялады."
-- "Құжат жынысқа, гендерге және әлеуметтік күтулерге байланысты аутизм көріністерінің әртүрлілігін қарастырады."
-- "Мамандарға белгілерді бүркемелеу ықтималдығын және аутизмнің ер адамдарға тән деп саналатын көріністері туралы стереотиптерді ескеру ұсынылады."
-- "Бүркемелеу әртүрлі жастағы және гендерлік сәйкестіктегі адамдарда кездесуі мүмкін. Ол өздігінен диагностикалық критерий емес."
-- "Нәтижелерді жеке клиникалық жағдай аясында түсіндіру қажет. Олар Қазақстанда диагнозды немесе қызмет алу құқығын белгілемейді."
-- "2024 жылғы Gender in assessment ресми түйіндемесінде бағаланатын адамның ерекшеліктерін гендері бірдей және зияткерлік қабілеттері ұқсас, аутизмі жоқ құрдастарының ерекшеліктерімен салыстыру ұсынылады."
+  - "Whaikaha Aotearoa New Zealand Autism Guideline нұсқаулығына Gender in assessment толықтыруын 2024 жылғы 19 қыркүйекте жариялады."
+  - "Құжат жынысқа, гендерге және әлеуметтік күтулерге байланысты аутизм көріністерінің әртүрлілігін қарастырады."
+  - "Мамандарға белгілерді бүркемелеу ықтималдығын және аутизмнің ер адамдарға тән деп саналатын көріністері туралы стереотиптерді ескеру ұсынылады."
+  - "Бүркемелеу әртүрлі жастағы және гендерлік сәйкестіктегі адамдарда кездесуі мүмкін. Ол өздігінен диагностикалық критерий емес."
+  - "Нәтижелерді жеке клиникалық жағдай аясында түсіндіру қажет. Олар Қазақстанда диагнозды немесе қызмет алу құқығын белгілемейді."
+  - "2024 жылғы Gender in assessment ресми түйіндемесінде бағаланатын адамның ерекшеліктерін гендері бірдей және зияткерлік қабілеттері ұқсас, аутизмі жоқ құрдастарының ерекшеліктерімен салыстыру ұсынылады."
 evidenceLimitations: "Шолу Whaikaha ұйымының ресми хабарламасына және ұлттық каталогтағы толықтыру сипаттамасына негізделген. DOCX құжатындағы барлық ережелер мен бастапқы зерттеулердің толық жүйелі талдауы келтірілмейді. Топтар арасындағы айырмашылықтар белгілі бір жынысқа немесе гендерлік сәйкестікке жататын әр адамның ерекшеліктері бірдей дегенді білдірмейді. Диагностика үшін клиникалық біліктілік және жергілікті талаптарды ескеру қажет."
 sources:
-- title: "New supplementary paper updates Aotearoa New Zealand Autism Guideline"
-  url: "https://www.whaikaha.govt.nz/news/news/new-supplementary-paper-updates-aotearoa-new-zealand-autism-guideline"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2024
-  note: "2024 жылғы 19 қыркүйектегі аутизмді бағалау және белгілерді бүркемелеу туралы ресми хабарлама. Ағылшын тілінде."
-  accessedAt: "2026-12-13"
-- title: "Aotearoa New Zealand Autism Guideline: supplementary papers"
-  url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline/supporting-materials"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2024
-  note: "2024 жылғы Gender in assessment DOCX түпнұсқасы көрсетілген ресми каталог. Ағылшын тілінде."
-  accessedAt: "2026-12-13"
-- title: "Gender in assessment - original supplementary paper (DOCX)"
-  url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Autism-Guideline-Supplementary-Paper_Gender-In-Assessment_FINAL_17-May-2024-1.docx"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2024
-  note: "Ресми каталогтағы ағылшын тіліндегі түпнұсқаға сілтеме. 2026 жылғы 13 желтоқсанда файл тағы ашылмады. Қорытындылар ресми түйіндеме бойынша салыстырылды."
-  accessedAt: "2026-11-25"
+  - title: "New supplementary paper updates Aotearoa New Zealand Autism Guideline"
+    url: "https://www.whaikaha.govt.nz/news/news/new-supplementary-paper-updates-aotearoa-new-zealand-autism-guideline"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2024
+    note: "2024 жылғы 19 қыркүйектегі аутизмді бағалау және белгілерді бүркемелеу туралы ресми хабарлама. Ағылшын тілінде."
+    accessedAt: "2026-12-13"
+  - title: "Aotearoa New Zealand Autism Guideline: supplementary papers"
+    url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline/supporting-materials"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2024
+    note: "2024 жылғы Gender in assessment DOCX түпнұсқасы көрсетілген ресми каталог. Ағылшын тілінде."
+    accessedAt: "2026-12-13"
+  - title: "Gender in assessment - original supplementary paper (DOCX)"
+    url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Autism-Guideline-Supplementary-Paper_Gender-In-Assessment_FINAL_17-May-2024-1.docx"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2024
+    note: "Ресми каталогтағы ағылшын тіліндегі түпнұсқаға сілтеме. 2026 жылғы 13 желтоқсанда файл тағы ашылмады. Қорытындылар ресми түйіндеме бойынша салыстырылды."
+    accessedAt: "2026-11-25"
 ---
 
 ## Құжат туралы мәлімет

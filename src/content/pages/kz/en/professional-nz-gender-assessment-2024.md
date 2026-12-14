@@ -12,7 +12,7 @@ slug: "new-zealand-gender-in-autism-assessment-2024"
 translationKey: "professionals-intl-nz-gender-2024"
 translationStatus: checked
 audience:
-- "professionals"
+  - "professionals"
 author: "Ruslan Kurmashev"
 editor: "Ruslan Kurmashev"
 riskLevel: "moderate"
@@ -26,32 +26,32 @@ versionNote: "25 November 2026: clarified the official summary dated 19 Septembe
 publishedAt: 2026-12-13
 draft: false
 keyPoints:
-- "Whaikaha published the Gender in assessment supplement to the Aotearoa New Zealand Autism Guideline on 19 September 2024."
-- "The document examines diverse presentations of autism in relation to sex, gender and social expectations."
-- "Practitioners are advised to consider masking and stereotypes about a typical male presentation of autism."
-- "Masking can occur across ages and gender identities and is not a diagnostic criterion on its own."
-- "Findings require individual clinical context and do not establish a diagnosis or entitlement to services in Kazakhstan."
-- "The official 2024 Gender in assessment summary recommends interpreting an individual’s characteristics in relation to non-autistic peers of the same gender and similar intellectual abilities."
+  - "Whaikaha published the Gender in assessment supplement to the Aotearoa New Zealand Autism Guideline on 19 September 2024."
+  - "The document examines diverse presentations of autism in relation to sex, gender and social expectations."
+  - "Practitioners are advised to consider masking and stereotypes about a typical male presentation of autism."
+  - "Masking can occur across ages and gender identities and is not a diagnostic criterion on its own."
+  - "Findings require individual clinical context and do not establish a diagnosis or entitlement to services in Kazakhstan."
+  - "The official 2024 Gender in assessment summary recommends interpreting an individual’s characteristics in relation to non-autistic peers of the same gender and similar intellectual abilities."
 evidenceLimitations: "This review draws on the official Whaikaha announcement and the national catalogue description. It does not reproduce every statement in the DOCX or the full systematic analysis of primary research. Group differences do not mean that everyone of a particular sex or gender identity has the same characteristics. Diagnosis requires clinical competence and consideration of local rules."
 sources:
-- title: "New supplementary paper updates Aotearoa New Zealand Autism Guideline"
-  url: "https://www.whaikaha.govt.nz/news/news/new-supplementary-paper-updates-aotearoa-new-zealand-autism-guideline"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2024
-  note: "Official announcement of 19 September 2024 summarising the findings on autism assessment and masking. English."
-  accessedAt: "2026-12-13"
-- title: "Aotearoa New Zealand Autism Guideline: supplementary papers"
-  url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline/supporting-materials"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2024
-  note: "Official supplementary-paper catalogue listing the original 2024 Gender in assessment DOCX. English."
-  accessedAt: "2026-12-13"
-- title: "Gender in assessment - original supplementary paper (DOCX)"
-  url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Autism-Guideline-Supplementary-Paper_Gender-In-Assessment_FINAL_17-May-2024-1.docx"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2024
-  note: "Link to the English original in the official catalogue. Opening the file failed again on 13 December 2026. Findings checked against the official summary."
-  accessedAt: "2026-11-25"
+  - title: "New supplementary paper updates Aotearoa New Zealand Autism Guideline"
+    url: "https://www.whaikaha.govt.nz/news/news/new-supplementary-paper-updates-aotearoa-new-zealand-autism-guideline"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2024
+    note: "Official announcement of 19 September 2024 summarising the findings on autism assessment and masking. English."
+    accessedAt: "2026-12-13"
+  - title: "Aotearoa New Zealand Autism Guideline: supplementary papers"
+    url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline/supporting-materials"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2024
+    note: "Official supplementary-paper catalogue listing the original 2024 Gender in assessment DOCX. English."
+    accessedAt: "2026-12-13"
+  - title: "Gender in assessment - original supplementary paper (DOCX)"
+    url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Autism-Guideline-Supplementary-Paper_Gender-In-Assessment_FINAL_17-May-2024-1.docx"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2024
+    note: "Link to the English original in the official catalogue. Opening the file failed again on 13 December 2026. Findings checked against the official summary."
+    accessedAt: "2026-11-25"
 ---
 
 ## Document profile

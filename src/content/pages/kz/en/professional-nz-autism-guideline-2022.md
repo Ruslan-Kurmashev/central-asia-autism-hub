@@ -12,7 +12,7 @@ slug: "new-zealand-national-autism-guideline-2022"
 translationKey: "professionals-intl-nz-guideline-2022"
 translationStatus: checked
 audience:
-- "professionals"
+  - "professionals"
 author: "Ruslan Kurmashev"
 editor: "Ruslan Kurmashev"
 riskLevel: "moderate"
@@ -26,33 +26,33 @@ versionNote: "25 November 2026: clarified evidence grades, diagnostic recommenda
 publishedAt: 2026-12-13
 draft: false
 keyPoints:
-- "The third edition of the Aotearoa New Zealand Autism Guideline was published by Whaikaha in 2022."
-- "The official page describes more than 300 evidence-based recommendations across the lifespan."
-- "The content covers assessment and diagnosis, health, education, family support, participation and professional development."
-- "The guideline specifically addresses Māori and Pacific people and culturally accessible services."
-- "The living guideline updates selected topics through supplementary papers. Consult both the base edition and the relevant supplement."
-- "Point 1.2.10 of the 2022 New Zealand guideline recommends audiological assessment for all children with suspected autism or other developmental concerns."
-- "Point 1.4.3 of the 2022 guideline provides for an action plan when diagnosis remains uncertain."
+  - "The third edition of the Aotearoa New Zealand Autism Guideline was published by Whaikaha in 2022."
+  - "The official page describes more than 300 evidence-based recommendations across the lifespan."
+  - "The content covers assessment and diagnosis, health, education, family support, participation and professional development."
+  - "The guideline specifically addresses Māori and Pacific people and culturally accessible services."
+  - "The living guideline updates selected topics through supplementary papers. Consult both the base edition and the relevant supplement."
+  - "Point 1.2.10 of the 2022 New Zealand guideline recommends audiological assessment for all children with suspected autism or other developmental concerns."
+  - "Point 1.4.3 of the 2022 guideline provides for an action plan when diagnosis remains uncertain."
 evidenceLimitations: "This review covers the official overview and key areas of the third edition, not an independent line-by-line assessment of more than 300 recommendations. The supplements have their own dates and contents. The full AAC 2026 supplement was not checked. Cultural adaptation concepts are specific to Aotearoa. Funding arrangements, service entitlements and organisational responsibilities do not automatically transfer to Kazakhstan."
 sources:
-- title: "Aotearoa New Zealand Autism Guideline - Third Edition"
-  url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2022
-  note: "Official portal describing the third edition and scope. English. The more recent search index lists AAC 2026, but the accessible catalogue copy does not."
-  accessedAt: "2026-12-13"
-- title: "Aotearoa New Zealand Autism Guideline: Third Edition, PDF"
-  url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Aotearoa-New-Zealand-Autism-Guideline-Third-Edition.pdf"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2022
-  note: "Official English PDF, 416 pages. Selected diagnostic recommendations and Appendix 1 rechecked."
-  accessedAt: "2026-12-13"
-- title: "Autism Guideline released by Whaikaha"
-  url: "https://www.whaikaha.govt.nz/news/news/autism-guideline-released"
-  organisation: "Whaikaha - Ministry of Disabled People"
-  publicationYear: 2022
-  note: "Official release announcement dated 21 November 2022. English."
-  accessedAt: "2026-12-13"
+  - title: "Aotearoa New Zealand Autism Guideline - Third Edition"
+    url: "https://www.whaikaha.govt.nz/resources/strategies-and-studies/guidelines/nz-autism-guideline"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2022
+    note: "Official portal describing the third edition and scope. English. The more recent search index lists AAC 2026, but the accessible catalogue copy does not."
+    accessedAt: "2026-12-13"
+  - title: "Aotearoa New Zealand Autism Guideline: Third Edition, PDF"
+    url: "https://www.whaikaha.govt.nz/assets/Autism-Guideline/Aotearoa-New-Zealand-Autism-Guideline-Third-Edition.pdf"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2022
+    note: "Official English PDF, 416 pages. Selected diagnostic recommendations and Appendix 1 rechecked."
+    accessedAt: "2026-12-13"
+  - title: "Autism Guideline released by Whaikaha"
+    url: "https://www.whaikaha.govt.nz/news/news/autism-guideline-released"
+    organisation: "Whaikaha - Ministry of Disabled People"
+    publicationYear: 2022
+    note: "Official release announcement dated 21 November 2022. English."
+    accessedAt: "2026-12-13"
 ---
 
 ## Document profile
