@@ -19,7 +19,7 @@ riskLevel: high
 disclaimerType: medical
 conflictOfInterest: "Коммерческих интересов не заявлено. Авторский разбор не прошёл независимую клиническую и юридическую рецензию и не является официальным толкованием законодательства Казахстана."
 publishedAt: 2026-10-14
-updatedAt: 2026-10-14
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "Русскоязычная редакция 1.0. Международные правозащитные принципы приведены с оговоркой о национальной имплементации в Казахстане."
 draft: false
@@ -38,7 +38,7 @@ sources:
     publicationYear: 2015
     note: "Ратификация Конвенции о правах инвалидов, международная рамка достоинства, участия, доступности и конфиденциальности."
     accessedAt: 2026-10-14
-  - title: "Convention on the Rights of Persons with Disabilities, Articles 3, 7, 9, 21, 22 and 25"
+  - title: "Convention on the Rights of Persons with Disabilities, Articles 3, 7, 9, 12, 21, 22 and 25"
     url: "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities"
     organisation: "UN OHCHR"
     publicationYear: 2006
@@ -65,8 +65,7 @@ sources:
   - title: "ASHA Practice Portal: Augmentative and Alternative Communication"
     url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
     organisation: "ASHA"
-    publicationYear: 2025
-    note: "Доступность функциональной коммуникации и роль партнёров."
+    note: "Доступность функциональной коммуникации и роль партнёров. Обновляемый онлайн-ресурс, фиксированный год публикации не установлен."
     accessedAt: 2026-10-14
 ---
 

@@ -28,4 +28,18 @@ for(const locale of ['kk','en']){
  const index=await readFile(path.resolve('dist/kz',locale,'professionals/index.html'),'utf8');
  for(const row of rows)assert.ok(!index.includes(home+row.slug+'/'),locale+': must not substitute untranslated RU ethics guide '+row.id);
 }
-console.log('Ethics and safety QA PASS: 3/3 RU published theoretical guides, traceable official sources, distinct documented SVG covers, live directory links, untranslated KK/EN entries.');
+console.log('Ethics and safety QA PASS: 3/3 RU published theoretical guides, traceable official sources, distinct documented SVG covers, live directory links, no RU fallback routes.');
+for(const locale of ['kk','en']){
+ const index=await readFile(path.resolve('dist/kz',locale,'professionals/index.html'),'utf8');
+ const segment=index.split('id="professional-ethics"')[1]?.split('id="professional-practice-tools"')[0]??'';
+ for(const row of rows){
+  const raw=await readFile(path.resolve('src/content/pages/kz',locale,row.source),'utf8');
+  for(const meta of ['topic: ethics','translationKey: professionals-'+row.id,'draft: false','translationStatus: checked','riskLevel: high','disclaimerType: medical'])assert.ok(raw.includes(meta),locale+': invalid '+row.id+' '+meta);
+  const slug=raw.match(/^slug: ([a-z0-9-]+)$/m)?.[1];
+  assert.ok(slug,locale+': missing slug');
+  const html=await readFile(path.resolve('dist/kz',locale,'professionals',slug,'index.html'),'utf8');
+  for(const expected of [row.svg,'article-v2__layout','article-v2__sources'])assert.ok(html.includes(expected),locale+': missing '+row.id+' '+expected);
+  assert.ok(segment.includes('href="/central-asia-autism-hub/kz/'+locale+'/professionals/'+slug+'/'),locale+': missing ethics link '+row.id);
+ }
+}
+console.log('Localized ethics QA PASS: six KK/EN guides and correct directory links.');
