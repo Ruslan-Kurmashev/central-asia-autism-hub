@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Коммерческих интересов не заявлено. Авторская форма AutismHub не является валидированной шкалой или официальным индивидуальным образовательным/медицинским планом."
 publishedAt: 2026-10-15
-updatedAt: 2026-10-15
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: "Первая редакция: WHO ICF, NICE CG170, ASHA AAC и приказ РК №92 о сопровождении. Не заменяет формы организаций Казахстана."
+versionNote: "14.12.2026: уточнены требования к ИППС в организациях образования Казахстана и методологические ограничения GAS. Авторский бланк не заменяет обязательную документацию."
 draft: false
 keyPoints:
   - "Индивидуальная поддержка начинается с потребностей, предпочтений и доступности жизни, а не с набора занятий по диагнозу."
@@ -41,15 +41,14 @@ sources:
   - title: "NICE CG170: support and management of autism under 19"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Индивидуальный план, измеримые результаты, семейное участие, мониторинг."
-    accessedAt: 2026-10-15
+    publicationYear: 2013
+    note: "Индивидуальный план, измеримые результаты, семейное участие, мониторинг. Впервые опубликовано 28.08.2013, обновлено 14.06.2021."
+    accessedAt: 2026-12-14
   - title: "ASHA: Augmentative and Alternative Communication"
     url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
     organisation: "ASHA"
-    publicationYear: 2025
-    note: "Функциональная коммуникация, оценка и участие партнёров."
-    accessedAt: 2026-10-15
+    note: "Функциональная коммуникация, оценка и участие партнёров. Рекомендуемая ASHA библиографическая запись не содержит года публикации."
+    accessedAt: 2026-12-14
   - title: "Приказ РК №92 о службе психолого-педагогического сопровождения"
     url: "https://adilet.zan.kz/rus/docs/V2500036047"
     organisation: "Республика Казахстан, Әділет"

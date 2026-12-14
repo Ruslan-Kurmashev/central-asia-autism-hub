@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: First Russian edition based on the ASHA AAC Practice Portal, WHO ICF and NICE CG170. Devices and licences require individual checks. Translation pending editorial review.
+versionNote: "14 December 2026: clarified personal data storage and cross-border transfer requirements for AAC. The original worksheet is not a clinical test."
 draft: true
 keyPoints:
   - AAC is not a reward for developing speech and does not require prior IQ, age or symbolisation thresholds.
@@ -37,7 +37,7 @@ sources:
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: AAC assessment, individual feature matching, participation, absence of prerequisites and ongoing review. Current online resource, without a fixed publication year.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'WHO: International Classification of Functioning, Disability and Health'
     url: https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
     organisation: WHO
@@ -49,7 +49,7 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Communication support, participation and environmental accommodations. Published in 2013, updated in 2021.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'Kazakhstan Order No. 92: psychological and pedagogical support'
     url: https://adilet.zan.kz/rus/docs/V2500036047
     organisation: Republic of Kazakhstan, Әділет

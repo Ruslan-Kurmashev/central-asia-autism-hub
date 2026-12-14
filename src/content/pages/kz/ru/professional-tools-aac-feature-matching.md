@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Коммерческих интересов не заявлено. AutismHub не рекомендует конкретного производителя AAC, не воспроизводит коммерческие наборы символов и предлагает оригинальную образовательную форму."
 publishedAt: 2026-10-15
-updatedAt: 2026-10-15
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: "Первая редакция, профессиональная база ASHA AAC Practice Portal, WHO ICF, NICE CG170. Отдельные устройства и лицензии требуют индивидуальной проверки."
+versionNote: "14.12.2026: уточнены требования к хранению и трансграничной передаче персональных данных при использовании AAC. Авторский бланк не является клиническим тестом."
 draft: false
 keyPoints:
   - "AAC не является наградой за появление речи и не требует предварительных порогов IQ, возраста или сформированных навыков символизации."
@@ -35,9 +35,8 @@ sources:
   - title: "ASHA Practice Portal: Augmentative and Alternative Communication"
     url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
     organisation: "American Speech-Language-Hearing Association"
-    publicationYear: 2025
-    note: "Оценка AAC, индивидуальный feature matching, участие, отсутствие предпосылок и непрерывный пересмотр."
-    accessedAt: 2026-10-15
+    note: "Оценка AAC, индивидуальный feature matching, участие, отсутствие предпосылок и непрерывный пересмотр. Рекомендуемая ASHA библиографическая запись не содержит года публикации."
+    accessedAt: 2026-12-14
   - title: "WHO: International Classification of Functioning, Disability and Health"
     url: "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
     organisation: "World Health Organization"
@@ -47,9 +46,9 @@ sources:
   - title: "NICE CG170: Autism in under 19s - support and management"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Поддержка коммуникации, участие ребёнка и адаптации среды."
-    accessedAt: 2026-10-15
+    publicationYear: 2013
+    note: "Поддержка коммуникации, участие ребёнка и адаптации среды. Впервые опубликовано 28.08.2013, обновлено 14.06.2021."
+    accessedAt: 2026-12-14
   - title: "Приказ РК №92: психолого-педагогическое сопровождение"
     url: "https://adilet.zan.kz/rus/docs/V2500036047"
     organisation: "Республика Казахстан, Әділет"

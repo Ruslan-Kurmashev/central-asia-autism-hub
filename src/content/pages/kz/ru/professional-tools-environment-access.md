@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Коммерческих интересов не заявлено. Авторский аудит среды AutismHub не является обязательным нормативным актом, оценкой пожарной безопасности или медицинской лицензией."
 publishedAt: 2026-10-15
-updatedAt: 2026-10-15
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: "Первая редакция. Основные источники NICE CG170, WHO ICF, приказ РК №92 и типовые правила образования."
+versionNote: "14.12.2026: разграничены рекомендации NICE для детей и взрослых, уточнены источники по доступности среды и медицинскому согласию. Карта не удостоверяет соответствие нормативам."
 draft: false
 keyPoints:
   - "Цель адаптаций - доступ к обучению, медицинской помощи, общению и участию без необоснованного дискомфорта."
@@ -35,9 +35,9 @@ sources:
   - title: "NICE CG170: physical environment and processes of care"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Визуальные опоры, пространство, свет, шум, время записи и адаптации медицинского приёма."
-    accessedAt: 2026-10-15
+    publicationYear: 2013
+    note: "Визуальные опоры, пространство, свет, шум, время записи и адаптации медицинского приёма. Впервые опубликовано 28.08.2013, обновлено 14.06.2021."
+    accessedAt: 2026-12-14
   - title: "WHO International Classification of Functioning, Disability and Health"
     url: "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
     organisation: "WHO"
@@ -59,9 +59,8 @@ sources:
   - title: "ASHA: Augmentative and Alternative Communication"
     url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
     organisation: "ASHA"
-    publicationYear: 2025
-    note: "Доступная коммуникация и средовые барьеры для AAC."
-    accessedAt: 2026-10-15
+    note: "Доступная коммуникация и средовые барьеры для AAC. Рекомендуемая ASHA библиографическая запись не содержит года публикации."
+    accessedAt: 2026-12-14
   - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
     url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
     organisation: "NICE"

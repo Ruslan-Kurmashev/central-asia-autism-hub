@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: First Russian edition based on NICE CG170, WHO ICF, Kazakhstan Order No. 92 and model education rules. Translation pending editorial review.
+versionNote: "14 December 2026: distinguished NICE guidance for children and adults and clarified sources on environmental accessibility and medical consent. The worksheet does not certify regulatory compliance."
 draft: true
 keyPoints:
   - Accommodations aim to provide access to learning, healthcare, communication and participation without unjustified discomfort.
@@ -38,7 +38,7 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Visual supports, space, lighting, noise, appointment times and healthcare accommodations. First published in 2013, updated in 2021.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'WHO: International Classification of Functioning, Disability and Health'
     url: https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
     organisation: WHO
@@ -61,7 +61,7 @@ sources:
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Accessible communication and environmental barriers to AAC.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
     url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
     organisation: "NICE"

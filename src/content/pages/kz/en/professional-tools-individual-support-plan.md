@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: First Russian edition based on WHO ICF, NICE CG170, ASHA AAC and Kazakhstan Order No. 92. Does not replace institutional forms in Kazakhstan. Translation pending editorial review.
+versionNote: "14 December 2026: clarified Kazakhstan educational IPPS requirements and methodological limitations of GAS. The original worksheet does not replace mandatory documentation."
 draft: true
 keyPoints:
   - Individual support starts with needs, preferences and accessibility of daily life, not a set of sessions based on diagnosis.
@@ -44,12 +44,12 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Individual plans, measurable outcomes, family involvement and monitoring. Published in 2013, updated in 2021.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'ASHA: Augmentative and Alternative Communication'
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Functional communication, assessment and participation of communication partners. Current online resource, no fixed publication year asserted.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: Kazakhstan Order No. 92 on psychological and pedagogical support services
     url: https://adilet.zan.kz/rus/docs/V2500036047
     organisation: Republic of Kazakhstan, Әділет

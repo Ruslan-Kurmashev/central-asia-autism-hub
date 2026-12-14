@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: First Russian edition based on NICE CG170, IRIS Center FBA and professional competence rules in Kazakhstan. Translation pending editorial review.
+versionNote: "14 December 2026: clarified medical urgency and observation measures, and added FCT review findings and limitations. ABC does not establish causality."
 draft: true
 keyPoints:
   - FBA identifies conditions and possible functions of behaviour. It is not a diagnosis or a ready-made intervention.
@@ -44,22 +44,24 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Pain, communication, environment, functional assessment and quality-of-life outcomes. First published in 2013, updated in 2021.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'IRIS Center: FBA - Descriptive Assessments (ABC)'
     url: https://iris.peabody.vanderbilt.edu/module/fba-sec/cresource/q2/p06/
     organisation: Vanderbilt University IRIS Center
-    note: ABC observation, context, objectivity and limitations of descriptive data.
+    publicationYear: 2009
+    note: "ABC observation, context, objectivity and limitations of descriptive data. The official module citation lists 2009 and 2025 (original publication and revision)."
     accessedAt: 2026-10-15
   - title: 'IRIS Center: Functional Behavioral Assessment, elementary school module'
     url: https://iris.peabody.vanderbilt.edu/module/fba-elem/cresource/
     organisation: Vanderbilt University IRIS Center
-    note: Distinction between form and function of behaviour, hypotheses and observations.
+    publicationYear: 2009
+    note: "Distinction between form and function of behaviour, hypotheses and observations. The official module citation lists 2009 and 2025 (original publication and revision)."
     accessedAt: 2026-10-15
   - title: 'ASHA: Augmentative and Alternative Communication'
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Accessible communication and functional ways of expressing needs.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: Code of Kazakhstan on Public Health and Healthcare System
     url: https://adilet.zan.kz/eng/docs/K2000000360
     organisation: Republic of Kazakhstan, Әділет

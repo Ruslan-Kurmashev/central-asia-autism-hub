@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Коммерческих интересов не заявлено. Бланк наблюдения AutismHub - учебный инструмент, не валидированная шкала, не диагностический тест и не разрешение на экспериментальный функциональный анализ."
 publishedAt: 2026-10-15
-updatedAt: 2026-10-18
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: "Первая редакция. Основана на NICE CG170, IRIS Center FBA и правилах компетенции специалистов в Казахстане."
+versionNote: "14.12.2026: уточнены границы медицинской срочности и измерения наблюдаемого поведения, добавлены данные обзора FCT и его ограничения. ABC не устанавливает причинность."
 draft: false
 keyPoints:
   - "FBA - процесс определения условий и возможных функций поведения, не диагноз и не готовое вмешательство."
@@ -41,27 +41,26 @@ sources:
   - title: "NICE CG170: autism under 19s, functional assessment and care planning"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Учет боли, коммуникации, среды, функциональная оценка и измерение результатов по качеству жизни."
-    accessedAt: 2026-10-15
+    publicationYear: 2013
+    note: "Учет боли, коммуникации, среды, функциональная оценка и измерение результатов по качеству жизни. Впервые опубликовано 28.08.2013, обновлено 14.06.2021."
+    accessedAt: 2026-12-14
   - title: "IRIS Center: FBA - Descriptive Assessments (ABC)"
     url: "https://iris.peabody.vanderbilt.edu/module/fba-sec/cresource/q2/p06/"
     organisation: "Vanderbilt University IRIS Center"
-    publicationYear: 2025
-    note: "Наблюдение ABC, контекст, объективность и ограничения описательных данных."
+    publicationYear: 2009
+    note: "Наблюдение ABC, контекст, объективность и ограничения описательных данных. В официальной библиографической записи модуля указаны 2009 и 2025 годы (первая публикация и редакция)."
     accessedAt: 2026-10-15
   - title: "IRIS Center: Functional Behavioral Assessment, elementary school module"
     url: "https://iris.peabody.vanderbilt.edu/module/fba-elem/cresource/"
     organisation: "Vanderbilt University IRIS Center"
-    publicationYear: 2025
-    note: "Различие формы и функции поведения, формулировка гипотез и сбор наблюдений."
+    publicationYear: 2009
+    note: "Различие формы и функции поведения, формулировка гипотез и сбор наблюдений. В официальной библиографической записи модуля указаны 2009 и 2025 годы (первая публикация и редакция)."
     accessedAt: 2026-10-15
   - title: "ASHA: Augmentative and Alternative Communication"
     url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
     organisation: "ASHA"
-    publicationYear: 2025
-    note: "Доступная коммуникация и выбор функциональных способов выражения потребностей."
-    accessedAt: 2026-10-15
+    note: "Доступная коммуникация и выбор функциональных способов выражения потребностей. Рекомендуемая ASHA библиографическая запись не содержит года публикации."
+    accessedAt: 2026-12-14
   - title: "Кодекс РК «О здоровье народа и системе здравоохранения»"
     url: "https://adilet.zan.kz/rus/docs/K2000000360"
     organisation: "Республика Казахстан, Әділет"

@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: 'Алғашқы орыс тіліндегі редакция: ASHA AAC Practice Portal, WHO ICF, NICE CG170. Жекелеген құрылғылар мен лицензияларды бөлек тексеру қажет. Аударма редакциялық тексеруді күтуде.'
+versionNote: "14.12.2026: AAC қолдану кезінде дербес деректерді сақтау және трансшекаралық беру талаптары нақтыланды. Авторлық бланк клиникалық тест емес."
 draft: true
 keyPoints:
   - AAC сөйлеу пайда болғаннан кейін ғана берілетін сыйлық емес және IQ, жас немесе символдарды қолдану дағдысы бойынша алдын ала талаптар қоймайды.
@@ -37,7 +37,7 @@ sources:
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Ағылшын тілінде. AAC бағалау, жеке feature matching, қатысу, алдын ала талаптардың болмауы және тұрақты қайта қарау. Қолданыстағы онлайн ресурс, нақты жариялану жылы көрсетілмеген.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'WHO: International Classification of Functioning, Disability and Health'
     url: https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
     organisation: WHO
@@ -49,7 +49,7 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Ағылшын тілінде. Коммуникацияны қолдау, баланың қатысуы және ортаны бейімдеу. 2013 жылы жарияланған, 2021 жылы жаңартылған.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'ҚР №92 бұйрығы: психологиялық-педагогикалық қолдау'
     url: https://adilet.zan.kz/kaz/docs/V2500036047
     organisation: Қазақстан Республикасы, Әділет

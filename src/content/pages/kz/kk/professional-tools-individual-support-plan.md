@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: 'Алғашқы орыс тіліндегі редакция: WHO ICF, NICE CG170, ASHA AAC және ҚР №92 бұйрығы. Қазақстан ұйымдарының бланкілерін алмастырмайды. Аударма редакциялық тексеруді күтуде.'
+versionNote: "14.12.2026: Қазақстанның білім беру ұйымдарындағы ППҚЖБ талаптары және GAS әдістемесінің шектеулері нақтыланды. Авторлық бланк міндетті құжаттаманы алмастырмайды."
 draft: true
 keyPoints:
   - Жеке қолдау диагнозға сәйкес сабақтар жиынтығынан емес, қажеттіліктерден, қалаулардан және күнделікті өмірдің қолжетімділігінен басталады.
@@ -44,12 +44,12 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Ағылшын тілінде. Жеке жоспар, өлшенетін нәтижелер, отбасының қатысуы, мониторинг. 2013 жылы жарияланған, 2021 жылы жаңартылған.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'ASHA: Augmentative and Alternative Communication'
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Ағылшын тілінде. Функционалдық коммуникация, бағалау және серіктестердің қатысуы. Қолданыстағы онлайн ресурс, нақты жариялану жылы көрсетілмеген.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: Психологиялық-педагогикалық қолдау қызметі туралы ҚР №92 бұйрығы
     url: https://adilet.zan.kz/kaz/docs/V2500036047
     organisation: Қазақстан Республикасы, Әділет

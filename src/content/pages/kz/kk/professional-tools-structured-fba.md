@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: 'Алғашқы орыс тіліндегі редакция: NICE CG170, IRIS Center FBA және Қазақстандағы мамандар құзыретінің қағидалары. Аударма редакциялық тексеруді күтуде.'
+versionNote: "14.12.2026: медициналық көмектің шұғылдығы мен бақылау өлшемдері нақтыланды, FCT шолуының нәтижелері мен шектеулері қосылды. ABC себептілікті дәлелдемейді."
 draft: true
 keyPoints:
   - FBA мінез-құлық туындайтын жағдайлар мен ықтимал функцияларды анықтау үдерісі, диагноз немесе дайын араласу емес.
@@ -44,22 +44,24 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Ағылшын тілінде. Ауырсынуды, коммуникацияны, ортаны ескеру, функционалдық бағалау және өмір сапасы бойынша нәтижелерді өлшеу. 2013 жылы жарияланған, 2021 жылы жаңартылған.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'IRIS Center: FBA - Descriptive Assessments (ABC)'
     url: https://iris.peabody.vanderbilt.edu/module/fba-sec/cresource/q2/p06/
     organisation: Vanderbilt University IRIS Center
-    note: Ағылшын тілінде. ABC бақылауы, контекст, объективтілік және сипаттамалық деректердің шектеулері.
+    publicationYear: 2009
+    note: "Ағылшын тілінде. ABC бақылауы, контекст, объективтілік және сипаттамалық деректердің шектеулері. Модульдің ресми библиографиялық жазбасында 2009 және 2025 жылдары (алғашқы жарияланым және редакция) көрсетілген."
     accessedAt: 2026-10-15
   - title: 'IRIS Center: Functional Behavioral Assessment, elementary school module'
     url: https://iris.peabody.vanderbilt.edu/module/fba-elem/cresource/
     organisation: Vanderbilt University IRIS Center
-    note: Ағылшын тілінде. Мінез-құлықтың формасы мен функциясын ажырату, гипотеза тұжырымдау және бақылаулар жинау.
+    publicationYear: 2009
+    note: "Ағылшын тілінде. Мінез-құлықтың формасы мен функциясын ажырату, гипотеза тұжырымдау және бақылаулар жинау. Модульдің ресми библиографиялық жазбасында 2009 және 2025 жылдары (алғашқы жарияланым және редакция) көрсетілген."
     accessedAt: 2026-10-15
   - title: 'ASHA: Augmentative and Alternative Communication'
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Ағылшын тілінде. Қолжетімді коммуникация және қажеттіліктерді білдірудің функционалдық тәсілдерін таңдау.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: ҚР «Халық денсаулығы және денсаулық сақтау жүйесі туралы» кодексі
     url: https://adilet.zan.kz/kaz/docs/K2000000360
     organisation: Қазақстан Республикасы, Әділет

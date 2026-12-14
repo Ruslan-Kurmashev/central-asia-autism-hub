@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: 'Алғашқы орыс тіліндегі редакция: NICE CG170, WHO ICF, ҚР №92 бұйрығы және білім берудің үлгілік қағидалары. Аударма редакциялық тексеруді күтуде.'
+versionNote: "14.12.2026: NICE нұсқаулықтарының балалар мен ересектерге қатысты ұсынымдары ажыратылды, ортаның қолжетімділігі және медициналық келісім туралы дереккөздер нақтыланды. Карта нормативтерге сәйкестікті куәландырмайды."
 draft: true
 keyPoints:
   - Бейімдеулердің мақсаты - негізсіз жайсыздықсыз оқуға, медициналық көмекке, қарым-қатынасқа және қатысуға қол жеткізу.
@@ -38,7 +38,7 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Ағылшын тілінде. Көрнекі тіректер, кеңістік, жарық, шу, қабылдауға жазылу уақыты және медициналық қабылдауды бейімдеу. 2013 жылы жарияланған, 2021 жылы жаңартылған.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'WHO: International Classification of Functioning, Disability and Health'
     url: https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
     organisation: WHO
@@ -61,7 +61,7 @@ sources:
     url: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/
     organisation: ASHA
     note: Ағылшын тілінде. Қолжетімді коммуникация және AAC үшін орта кедергілері.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
     url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
     organisation: "NICE"

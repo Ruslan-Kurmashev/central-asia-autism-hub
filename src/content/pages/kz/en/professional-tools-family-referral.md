@@ -22,7 +22,7 @@ originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: First Russian edition. Original tools, not replacements for official medical or educational forms in Kazakhstan. Translation pending editorial review.
+versionNote: "14 December 2026: clarified medical urgency, emergency calls to 103/112 for convulsions and lawful information exchange. The original worksheet does not replace official forms."
 draft: true
 keyPoints:
   - 'A referral is more than giving out a professional’s telephone number: consent, confirmation of receipt, responsibility and feedback matter.'
@@ -44,7 +44,7 @@ sources:
     organisation: NICE
     publicationYear: 2013
     note: Team coordination, individual plans, functional assessment and environmental adjustments. First published in 2013, updated in 2021.
-    accessedAt: 2026-10-15
+    accessedAt: 2026-12-14
   - title: 'Order No. 92 of the Minister of Education of Kazakhstan: rules for psychological and pedagogical support'
     url: https://adilet.zan.kz/rus/docs/V2500036047
     organisation: Republic of Kazakhstan, Әділет
