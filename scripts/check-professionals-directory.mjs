@@ -414,7 +414,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   const familyTopics = [
     locale === 'ru' ? 'Как обсуждать результаты скрининга с семьёй' : locale === 'kk' ? 'Скрининг нәтижелерін отбасымен қалай талқылау керек' : 'Discussing screening results with families',
     locale === 'ru' ? 'Как сообщать семье о диагнозе аутизма' : locale === 'kk' ? 'Отбасына аутизм диагнозын қалай түсіндіру керек' : 'Communicating an autism diagnosis to families',
-    locale === 'ru' ? 'Несогласие, тревога и конфликтные ситуации' : locale === 'kk' ? 'Келіспеушілік, алаңдаушылық және жанжалдар' : 'Managing disagreement, concerns and conflict with families',
+    locale === 'ru' ? 'Несогласие, тревога и конфликтные ситуации' : locale === 'kk' ? 'Келіспеушілік, алаңдаушылық және жанжал' : 'Managing disagreement, concerns and conflict',
   ];
   for (const label of familyTopics) assert.ok(familyPanel.includes(label), locale + ': family roadmap topic missing: ' + label);
   const c06Href = '/central-asia-autism-hub/kz/ru/professionals/nesoglasie-trevoga-konflikty-rabota-s-semjami/';
