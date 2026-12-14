@@ -10,7 +10,7 @@ section: professionals
 topic: evidence-support
 slug: aac-ndbi-fct-fba-evidence-outcome-assessment
 translationKey: professionals-e02
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-14
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "First edition 14 October 2026. ASHA AAC Practice Portal, Project AIM (BMJ, 2023), its 2026 correction and NICE CG170. FBA is described as assessment, not therapy. Selected source details and limitations checked on 14 December 2026."
-draft: true
+publishedAt: 2026-12-14
+draft: false
 keyPoints:
   - "AAC comprises means and technologies for communication access. Do not wait for speech or a particular IQ before considering AAC."
   - "NDBI is a family of interventions using natural settings. Effects depend on goals, study design and implementation."

@@ -10,7 +10,7 @@ section: professionals
 topic: evidence-support
 slug: autizm-aralasularyn-zertteulerdi-bagalau
 translationKey: professionals-e01
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-14
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "2026 жылғы 14 қазандағы алғашқы орыс тіліндегі редакция. Cochrane Handbook, Project AIM (BMJ, 2023), оның 2026 жылғы түзетуі және NICE CG170 негізінде. 2026 жылғы 14 желтоқсанда жекелеген дереккөз мәліметтері нақтыланды. Бұл араласулар жөніндегі бүкіл әдебиеттің жүйелі шолуы емес."
-draft: true
+publishedAt: 2026-12-14
+draft: false
 keyPoints:
   - "Әдісті атауына қарап таңдаудан бұрын адамның нақты қажеттілігі мен нәтижесін анықтаңыз."
   - "Бір оң эксперимент, бағдарламаның танымалдығы және көп дәйексөз әсерге жоғары сенімділікпен тең емес."

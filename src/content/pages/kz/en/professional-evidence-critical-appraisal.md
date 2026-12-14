@@ -10,7 +10,7 @@ section: professionals
 topic: evidence-support
 slug: appraising-autism-intervention-research
 translationKey: professionals-e01
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-14
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "First Russian edition 14 October 2026. Based on Cochrane Handbook, Project AIM (BMJ, 2023), its 2026 correction and NICE CG170. Selected source metadata checked on 14 December 2026. This is not a systematic review of all intervention literature."
-draft: true
+publishedAt: 2026-12-14
+draft: false
 keyPoints:
   - "Identify a specific need and outcome before choosing a named intervention."
   - "One positive experiment, popularity or citation count does not equal high certainty of effect."

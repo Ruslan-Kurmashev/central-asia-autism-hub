@@ -10,7 +10,7 @@ section: professionals
 topic: evidence-support
 slug: autizm-sensorlyk-kommerciyalyk-adister-syni-bagalau
 translationKey: professionals-e03
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-14
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "2026 жылғы 14 қазандағы бірінші редакция. NICE CG170, NCCIH, ASI бойынша 2025 жылғы шолу және Cochrane Handbook негізінде. 2026 жылғы 14 желтоқсанда жекелеген дереккөздер тексерілді. Сенсорлық тәсілдерді бір ғана тиімділік санатына біріктіруге болмайды."
-draft: true
+publishedAt: 2026-12-14
+draft: false
 keyPoints:
   - "Ортаның сенсорлық бейімделуі және мамандандырылған сенсорлық бағдарламалар көмектің әртүрлі түрлері. Олардың дәлелдерін араластырмаңыз."
   - "Механистік түсіндіру, ғылыми терминдер және оң пікірлер клиникалық тиімділікті дәлелдемейді."

@@ -10,7 +10,7 @@ section: professionals
 topic: evidence-support
 slug: aac-ndbi-fct-fba-dalelder-natizhelerdi-bagalau
 translationKey: professionals-e02
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-14
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "2026 жылғы 14 қазандағы бірінші редакция. ASHA AAC Practice Portal, Project AIM (BMJ, 2023), оның 2026 жылғы түзетуі және NICE CG170 негізінде. FBA терапия емес, бағалау ретінде сипатталады. 2026 жылғы 14 желтоқсанда жекелеген дереккөз мәліметтері мен шектеулер нақтыланды."
-draft: true
+publishedAt: 2026-12-14
+draft: false
 keyPoints:
   - "AAC коммуникацияға қолжетімділік құралдары мен технологияларын қамтиды. AAC-ті қарастыру үшін сөйлеуді немесе белгілі бір IQ деңгейін күтудің қажеті жоқ."
   - "NDBI табиғи жағдайларда үйрететін араласулар тобы. Әсер мақсатқа, зерттеу дизайнына және іске асыруға байланысты."

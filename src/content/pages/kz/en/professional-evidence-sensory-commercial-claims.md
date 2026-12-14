@@ -10,7 +10,7 @@ section: professionals
 topic: evidence-support
 slug: autism-sensory-commercial-claims-critical-appraisal
 translationKey: professionals-e03
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -23,7 +23,8 @@ displayPublishedAt: 2026-10-14
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-14
 versionNote: "First edition 14 October 2026, based on NICE CG170, NCCIH, the 2025 ASI review and Cochrane Handbook. Selected sources checked 14 December 2026. Sensory approaches cannot be treated as one effectiveness category."
-draft: true
+publishedAt: 2026-12-14
+draft: false
 keyPoints:
   - "Environmental sensory accommodations and specialised sensory programmes are different kinds of support. Do not combine their evidence."
   - "Mechanistic explanations, scientific terminology and testimonials do not prove clinical effectiveness."
