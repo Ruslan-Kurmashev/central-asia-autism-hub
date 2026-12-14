@@ -229,6 +229,10 @@ def main():
             "cooccurring-conditions-checklist": ("pdf", "docx"),
             "cooccurring-conditions-sleep-log": ("csv",),
         }),
+        ("build-professional-assessment-forms-65-66.py", {
+            "diagnostic-report-outline": ("pdf", "docx"),
+            "reassessment-action-plan": ("pdf", "docx"),
+        }),
     ]
     for script, stems in packages:
         with tempfile.TemporaryDirectory() as temporary:
