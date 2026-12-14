@@ -89,10 +89,21 @@ for(const guide of publishedGuides) {
   assert.ok(list.includes('href="'+url+'"'),'RU: published guide not in group '+guide.key);
   const page=await readFile(path.resolve('dist/kz/ru/professionals',guide.slug,'index.html'),'utf8');
   for(const marker of [guide.cover,guide.heading,'article-v2__sources']) assert.ok(page.includes(marker),guide.key+': missing editorial component '+marker);
+  const instrumentSlugs={"kk":["autizmdi-bagalau-kuralyn-tandau-zhas-til-validtilik","m-chat-r-f-koldanu-follow-up-shekteuler","ados-2-adi-r-cars-2-mumkindikteri-shekteuleri"],"en":["selecting-autism-assessment-instruments-age-language-validity","mchat-rf-use-follow-up-limitations","ados-2-adi-r-cars-2-scope-limitations"]};
   const pendingLocales=['kk','en'];
   for(const locale of pendingLocales){
     const listing=await readFile(path.resolve('dist/kz',locale,'professionals/assessment',guide.group,'index.html'),'utf8');
-    assert.ok(!listing.includes('href="'+url+'"'),locale+': cannot substitute RU guide for untranslated '+guide.key);
+    assert.ok(!listing.includes('href="'+url+'"'),locale+': cannot substitute RU guide for '+guide.key);
+    if(guide.group==='instruments'){
+      const index=Number(guide.key.slice(1))-3;
+      const slug=instrumentSlugs[locale][index];
+      const localizedUrl=base+'/kz/'+locale+'/professionals/'+slug+'/';
+      assert.ok(listing.includes('href="'+localizedUrl+'"'),locale+': localized instrument guide missing '+slug);
+      const article=await readFile(path.resolve('dist/kz',locale,'professionals',slug,'index.html'),'utf8');
+      for(const marker of [guide.cover,'article-v2__sources'])assert.ok(article.includes(marker),locale+': missing article component '+marker);
+      if(guide.key!=='a04')for(const format of ['pdf','xlsx'])assert.ok(article.includes('diagnostic-instrument-comparison-'+locale+'.'+format),locale+': localized comparison link missing '+format);
+      if(guide.key==='a03')assert.ok(article.includes('diagnostic-instrument-comparison-'+locale+'.csv'),locale+': localized CSV link missing');
+    }
   }
 }
 const officialSources=[
