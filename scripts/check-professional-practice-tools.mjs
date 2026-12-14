@@ -37,8 +37,48 @@ for(const [id,file,slug,filename,svg] of cases){
  const vector=await readFile(path.resolve('public/images/editorial',svg),'utf8');
  assert.ok(vector.includes('<title')&&vector.includes('<desc')&&!vector.includes('<script'),id+': unsafe SVG');
 }
+const localeSlugs = {
+ en: ['autism-interdisciplinary-family-referral-pathway','individual-autism-support-plan-goals-monitoring','aac-assessment-feature-matching-monitoring','structured-observation-functional-behaviour-assessment-fba','autism-environmental-accommodations-classroom-healthcare'],
+ kk: ['autizm-panaralyk-otbasy-bagyttau','autizm-zheke-koldau-zhospary-maksattar-monitoring','aac-bagalau-kommunikaciya-kuralyn-tandau','kurylymdalgan-bakylau-minez-kulyk-funkcionaldyk-bagalau-fba','autizm-ortany-beiimdeu-synyp-medicinalyk-kabyldau']
+};
+let localizedPublic = 0;
 for(const locale of ['kk','en']){
  const html=await readFile(path.resolve('dist/kz',locale,'professionals/index.html'),'utf8');
- for(const [, ,slug] of cases) assert.ok(!html.includes('/kz/ru/professionals/'+slug+'/'),locale+': Russian article used as untranslated content');
+ const panel=html.split('id="professional-practice-tools"')[1]??'';
+ for(const [index,[id,file,ruSlug,filename,svg]] of cases.entries()){
+  assert.ok(!html.includes('/kz/ru/professionals/'+ruSlug+'/'),locale+': Russian article used as untranslated content');
+  const source=await readFile(path.resolve('src/content/pages/kz',locale,file),'utf8');
+  assert.ok(source.includes('translationKey: professionals-'+id),locale+': mismatched translation key '+id);
+  const slug=localeSlugs[locale][index];
+  assert.ok(source.includes('slug: '+slug),locale+': unexpected slug '+id);
+  const route=prefix+'/kz/'+locale+'/professionals/'+slug+'/';
+  const filePath=path.resolve('dist/kz',locale,'professionals',slug,'index.html');
+  if(/^draft: true$/m.test(source)){
+   assert.ok(!panel.includes('href="'+route+'"'),locale+': draft linked '+id);
+   await assert.rejects(readFile(filePath), {code:'ENOENT'});
+   for(const format of ['pdf','docx']){
+    await assert.rejects(readFile(path.resolve('dist/downloads/practice',filename+'-'+locale+'.'+format)), {code:'ENOENT'});
+   }
+   continue;
+  }
+  for(const required of ['draft: false','translationStatus: checked','riskLevel: moderate','evidenceLimitations:','originalPublishedAt: 2026-10-15','displayPublishedAt: 2026-10-15'])
+   assert.ok(source.includes(required),locale+': missing '+required+' '+id);
+  assert.ok(panel.includes('href="'+route+'"'),locale+': missing localized link '+id);
+  const article=await readFile(filePath,'utf8');
+  for(const required of [svg,'article-v2__sources','article-v2__layout']) assert.ok(article.includes(required),locale+': missing '+required+' '+id);
+  for(const format of ['pdf','docx']){
+   const name=filename+'-'+locale+'.'+format;
+   assert.ok(article.includes('href="'+prefix+'/downloads/practice/'+name+'"'),locale+': missing '+name);
+   const bytes=await readFile(path.resolve('dist/downloads/practice',name));
+   assert.ok(bytes.byteLength>2000 && (format==='pdf'?bytes.subarray(0,4).toString()==='%PDF':bytes.subarray(0,2).toString()==='PK'),name+': invalid download');
+  }
+  if(id==='g03'){
+   const name='multidisciplinary-team-meeting-'+locale+'.pdf';
+   assert.ok(article.includes('href="'+prefix+'/downloads/assessment/'+name+'"'),locale+': missing meeting form');
+   assert.ok((await readFile(path.resolve('dist/downloads/assessment',name))).subarray(0,4).toString()==='%PDF',name+': invalid PDF');
+  }
+  localizedPublic++;
+ }
 }
-console.log('Professional practice QA PASS: 5 complete RU guides; 5 distinct covers; 10 usable PDF/DOCX downloads; directory and locale checks.');
+assert.ok(localizedPublic===0||localizedPublic===10,'Partial release of localized practice batch');
+console.log('Professional practice QA PASS: 5 complete RU guides; '+localizedPublic+' localized public guides; locale-safe links and downloads.');
