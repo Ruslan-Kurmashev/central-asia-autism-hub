@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: autism-interdisciplinary-family-referral-pathway
 translationKey: professionals-g03
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: No commercial interests declared. The text and working templates were created by AutismHub. No independent external clinical or legal review was conducted.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14 December 2026: clarified medical urgency, emergency calls to 103/112 for convulsions and lawful information exchange. The original worksheet does not replace official forms."
-draft: true
+draft: false
 keyPoints:
   - 'A referral is more than giving out a professional’s telephone number: consent, confirmation of receipt, responsibility and feedback matter.'
   - Medical diagnosis, assessment of educational needs and social support have different legal bases and professional powers.

@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: autism-environmental-accommodations-classroom-healthcare
 translationKey: professionals-t04
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: No commercial interests declared. The original AutismHub environmental audit is not a binding legal instrument, a fire safety assessment or a medical licence.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14 December 2026: distinguished NICE guidance for children and adults and clarified sources on environmental accessibility and medical consent. The worksheet does not certify regulatory compliance."
-draft: true
+draft: false
 keyPoints:
   - Accommodations aim to provide access to learning, healthcare, communication and participation without unjustified discomfort.
   - Sensory characteristics vary. Do not prescribe one sensory diet for all autistic people.

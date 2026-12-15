@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: aac-bagalau-kommunikaciya-kuralyn-tandau
 translationKey: professionals-t02
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: Коммерциялық мүдделер мәлімделмеген. AutismHub нақты AAC өндірушісін ұсынбайды, коммерциялық символдар жинағын көшірмейді және авторлық оқу бланкін береді.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14.12.2026: AAC қолдану кезінде дербес деректерді сақтау және трансшекаралық беру талаптары нақтыланды. Авторлық бланк клиникалық тест емес."
-draft: true
+draft: false
 keyPoints:
   - AAC сөйлеу пайда болғаннан кейін ғана берілетін сыйлық емес және IQ, жас немесе символдарды қолдану дағдысы бойынша алдын ала талаптар қоймайды.
   - AAC таңдаудың мақсаты - бас тартуды, пікірді, эмоцияны, таңдауды және көмек сұрауды қамтитын толыққанды коммуникацияға қолжетімділік.

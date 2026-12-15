@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: autizm-zheke-koldau-zhospary-maksattar-monitoring
 translationKey: professionals-t01
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: Коммерциялық мүдделер мәлімделмеген. AutismHub авторлық бланкісі валидтелген шкала немесе ресми жеке білім беру не медициналық жоспар емес.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14.12.2026: Қазақстанның білім беру ұйымдарындағы ППҚЖБ талаптары және GAS әдістемесінің шектеулері нақтыланды. Авторлық бланк міндетті құжаттаманы алмастырмайды."
-draft: true
+draft: false
 keyPoints:
   - Жеке қолдау диагнозға сәйкес сабақтар жиынтығынан емес, қажеттіліктерден, қалаулардан және күнделікті өмірдің қолжетімділігінен басталады.
   - Әр мақсат үшін нақты әрекет, контекст, бастапқы деңгей, мерзім және жауаптылар тіркеледі.

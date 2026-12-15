@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: structured-observation-functional-behaviour-assessment-fba
 translationKey: professionals-t03
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: No commercial interests declared. The AutismHub observation form is an educational tool, not a validated scale, diagnostic test or permission to conduct experimental functional analysis.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14 December 2026: clarified medical urgency and observation measures, and added FCT review findings and limitations. ABC does not establish causality."
-draft: true
+draft: false
 keyPoints:
   - FBA identifies conditions and possible functions of behaviour. It is not a diagnosis or a ready-made intervention.
   - Start with an objective description rather than assumptions about manipulation or aggression.

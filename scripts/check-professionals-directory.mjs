@@ -363,7 +363,6 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.ok(html.includes('professional-directory__grid'), locale + ': missing category grid');
   assert.ok(html.includes('professional-directory__card'), locale + ': missing cards');
   assert.ok(html.includes(copy.back), locale + ': missing back navigation');
-  if (locale !== 'ru') assert.ok(html.includes(copy.pending), locale + ': missing draft markers');
   assert.equal((html.match(/class="professional-directory__title-row"/g) ?? []).length, 7, locale + ': header and six category headings must have title rows');
   assert.equal((html.match(/class="professional-directory__training-link"/g) ?? []).length, 7, locale + ': training link must sit beside each heading');
   assert.equal(html.split('<h1').length - 1, 1, locale + ': page should have exactly one H1');
@@ -387,6 +386,7 @@ for (const [locale, copy] of Object.entries(expected)) {
     return /^draft: true$/m.test(source) ? 1 : 0;
   }))).reduce((a,b) => a+b, 0);
   assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, pendingPractice, locale + ': only genuinely published direct entries should be linked');
+  if (pendingPractice > 0) assert.ok(html.includes(copy.pending), locale + ': missing draft markers');
   if (locale === 'ru') {
     const articleHref = '/central-asia-autism-hub/kz/ru/professionals/kak-rabotat-s-professionalnymi-rekomendaciyami/';
     assert.ok(html.includes('href="' + articleHref + '"'), 'Russian first professional resource must have a working article link');

@@ -14,6 +14,7 @@ import tempfile
 import unicodedata
 import zipfile
 from pathlib import Path
+from datetime import date, datetime
 
 import fitz
 from docx import Document
@@ -34,6 +35,24 @@ def normalized(text):
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text))
 
 
+def valid_publication_date(metadata):
+    match = re.search(r"^publishedAt:[ \t]*(\S+)[ \t]*$", metadata, re.M)
+    if not match:
+        return False
+    value = match.group(1)
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in ('"', "'"):
+        value = value[1:-1]
+    try:
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+            date.fromisoformat(value)
+            return True
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})", value):
+            return False
+        return datetime.fromisoformat(value.replace("Z", "+00:00")).utcoffset() is not None
+    except ValueError:
+        return False
+
+
 def publication_state():
     states = []
     for lang in LANGUAGES:
@@ -43,7 +62,7 @@ def publication_state():
             is_draft = bool(re.search(r"^draft:\s*true\s*$", metadata, re.M))
             is_public = bool(re.search(r"^draft:\s*false\s*$", metadata, re.M))
             checked = bool(re.search(r"^translationStatus:\s*checked\s*$", metadata, re.M))
-            dated = bool(re.search(r"^publishedAt:\s*\d{4}-\d{2}-\d{2}\s*$", metadata, re.M))
+            dated = valid_publication_date(metadata)
             assert is_draft or (is_public and checked and dated), (lang, article, "invalid release metadata")
             states.append(is_public)
     assert all(states) or not any(states), "Localized practice batch must be released together"

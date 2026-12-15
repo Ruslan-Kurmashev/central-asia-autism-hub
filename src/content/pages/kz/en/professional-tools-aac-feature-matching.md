@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: aac-assessment-feature-matching-monitoring
 translationKey: professionals-t02
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: No commercial interests declared. AutismHub does not recommend a particular AAC manufacturer or reproduce commercial symbol sets. It provides an original educational form.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14 December 2026: clarified personal data storage and cross-border transfer requirements for AAC. The original worksheet is not a clinical test."
-draft: true
+draft: false
 keyPoints:
   - AAC is not a reward for developing speech and does not require prior IQ, age or symbolisation thresholds.
   - AAC selection aims to provide access to full communication, including refusal, comments, emotions, choice and requests for help.

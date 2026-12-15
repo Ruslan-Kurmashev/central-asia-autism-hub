@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: kurylymdalgan-bakylau-minez-kulyk-funkcionaldyk-bagalau-fba
 translationKey: professionals-t03
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: Коммерциялық мүдделер мәлімделмеген. AutismHub бақылау бланкісі оқу құралы, валидтелген шкала, диагностикалық тест немесе эксперименттік функционалдық талдауға рұқсат емес.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14.12.2026: медициналық көмектің шұғылдығы мен бақылау өлшемдері нақтыланды, FCT шолуының нәтижелері мен шектеулері қосылды. ABC себептілікті дәлелдемейді."
-draft: true
+draft: false
 keyPoints:
   - FBA мінез-құлық туындайтын жағдайлар мен ықтимал функцияларды анықтау үдерісі, диагноз немесе дайын араласу емес.
   - «Манипуляция» немесе «агрессия» туралы жорамалдан емес, әрекетті объективті сипаттаудан бастаңыз.

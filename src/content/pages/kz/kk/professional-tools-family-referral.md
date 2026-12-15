@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: autizm-panaralyk-otbasy-bagyttau
 translationKey: professionals-g03
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: Коммерциялық мүдделер мәлімделмеген. Мәтін мен жұмыс үлгілерін AutismHub әзірледі. Тәуелсіз сыртқы клиникалық және құқықтық рецензия жүргізілмеген.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14.12.2026: медициналық көмектің шұғылдығы, құрысу кезінде 103/112 нөміріне қоңырау шалу тәртібі және ақпарат алмасудың құқықтық негіздері нақтыланды. Авторлық карта ресми бланкілерді алмастырмайды."
-draft: true
+draft: false
 keyPoints:
   - 'Бағыттау маманның телефон нөмірін берумен аяқталмайды: келісім, өтініштің қабылданғанын растау, жауапты адам және кері байланыс маңызды.'
   - Медициналық диагностика, білім беру қажеттіліктерін бағалау және әлеуметтік көмек әртүрлі құқықтық негіздерге және өкілеттіктерге ие.

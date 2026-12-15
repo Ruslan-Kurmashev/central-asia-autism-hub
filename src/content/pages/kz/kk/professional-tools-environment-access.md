@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: autizm-ortany-beiimdeu-synyp-medicinalyk-kabyldau
 translationKey: professionals-t04
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: Коммерциялық мүдделер мәлімделмеген. AutismHub авторлық орта аудиті міндетті нормативтік акт, өрт қауіпсіздігін бағалау немесе медициналық лицензия емес.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14.12.2026: NICE нұсқаулықтарының балалар мен ересектерге қатысты ұсынымдары ажыратылды, ортаның қолжетімділігі және медициналық келісім туралы дереккөздер нақтыланды. Карта нормативтерге сәйкестікті куәландырмайды."
-draft: true
+draft: false
 keyPoints:
   - Бейімдеулердің мақсаты - негізсіз жайсыздықсыз оқуға, медициналық көмекке, қарым-қатынасқа және қатысуға қол жеткізу.
   - Сенсорлық ерекшеліктер әртүрлі. Аутизмі бар барлық адамға бір «сенсорлық диетаны» тағайындауға болмайды.

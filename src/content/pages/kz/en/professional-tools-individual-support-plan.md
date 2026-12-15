@@ -10,7 +10,7 @@ section: professionals
 topic: practice-tools
 slug: individual-autism-support-plan-goals-monitoring
 translationKey: professionals-t01
-translationStatus: pending
+translationStatus: checked
 audience:
   - professionals
 author: Ruslan Kurmashev
@@ -18,12 +18,13 @@ editor: Ruslan Kurmashev
 riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: No commercial interests declared. The original AutismHub form is not a validated scale or an official individual educational or medical plan.
+publishedAt: "2026-12-15T12:28:27Z"
 originalPublishedAt: 2026-10-15
 displayPublishedAt: 2026-10-15
 updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
 versionNote: "14 December 2026: clarified Kazakhstan educational IPPS requirements and methodological limitations of GAS. The original worksheet does not replace mandatory documentation."
-draft: true
+draft: false
 keyPoints:
   - Individual support starts with needs, preferences and accessibility of daily life, not a set of sessions based on diagnosis.
   - For each goal, record a specific action, context, baseline, timeframe and responsibilities.
