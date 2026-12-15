@@ -689,11 +689,20 @@ for (const [locale, copy] of Object.entries(expected)) {
   for (const label of subgroupLabels) assert.ok(html.includes(label), locale + ': missing professional subgroup: ' + label);
   const guidelinesPanel = html.split('id="professional-guidelines"')[1]?.split('id="professional-family-communication"')[0] ?? '';
   const toolsPanel = html.split('id="professional-practice-tools"')[1] ?? '';
-  const multidisciplinaryLabel = locale === 'ru'
+  const referralSource = await readFile(path.resolve('src/content/pages/kz', locale, 'professional-tools-family-referral.md'), 'utf8');
+  const referralFront = referralSource.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+  const referralField = key => referralFront.match(new RegExp('^' + key + ': *([^\\r\\n]+)$', 'm'))?.[1]?.trim().replace(/^["']|["']$/g, '') ?? '';
+  const referralDraft = referralField('draft') === 'true';
+  assert.equal(referralField('translationKey'), 'professionals-g03', locale + ': unexpected referral key');
+  assert.equal(referralField('topic'), 'practice-tools', locale + ': referral article topic must remain practice tools');
+  const pendingReferralLabel = locale === 'ru'
     ? 'Междисциплинарное взаимодействие и маршрутизация семьи'
     : locale === 'kk'
       ? 'Пәнаралық өзара іс-қимыл және отбасын тиісті қызметтерге бағыттау'
       : 'Multidisciplinary coordination and family referral pathways';
+  const multidisciplinaryLabel = referralDraft ? pendingReferralLabel : referralField('title');
+  assert.ok(multidisciplinaryLabel && referralField('slug'), locale + ': missing referral title or slug');
+  const referralHref = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + referralField('slug') + '/';
   assert.ok(guidelinesPanel && toolsPanel, locale + ': resource panels missing');
   assert.ok(!guidelinesPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must not appear under standards');
   const countryFlags = [...guidelinesPanel.matchAll(/<img\b[^>]*class="professional-directory__country-flag"[^>]*>/g)].map(match => match[0]);
@@ -706,6 +715,15 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/class="professional-directory__country-flag"/g) ?? []).length, 7, locale + ': flags must remain scoped to country folders');
   assert.ok(!guidelinesPanel.includes('Клинические протоколы Казахстана</h4>'), locale + ': separate Kazakhstan clinical-protocol subgroup must not appear');
   assert.ok(toolsPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must appear under tools');
+  assert.ok(!guidelinesPanel.includes('href="' + referralHref + '"'), locale + ': coordination roadmap link must not appear under standards');
+  const referralItems = [...toolsPanel.matchAll(/<li class="professional-directory__item">([\s\S]*?)<\/li>/g)]
+    .map(match => match[1]).filter(item => item.includes(multidisciplinaryLabel));
+  assert.equal(referralItems.length, 1, locale + ': expected exactly one coordination roadmap item under tools');
+  if (referralDraft) {
+    assert.ok(referralItems[0].includes('professional-directory__item-pending') && !referralItems[0].includes('href='), locale + ': draft roadmap must not link');
+  } else {
+    assert.ok(referralItems[0].includes('href="' + referralHref + '"'), locale + ': published roadmap must link to its localized canonical route');
+  }
   const introductoryLabel = locale === 'ru'
     ? 'Как работать с профессиональными рекомендациями при аутизме'
     : locale === 'kk'
