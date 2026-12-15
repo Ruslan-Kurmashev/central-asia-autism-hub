@@ -363,7 +363,6 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.ok(html.includes('professional-directory__grid'), locale + ': missing category grid');
   assert.ok(html.includes('professional-directory__card'), locale + ': missing cards');
   assert.ok(html.includes(copy.back), locale + ': missing back navigation');
-  if (locale !== 'ru') assert.ok(html.includes(copy.pending), locale + ': missing draft markers');
   assert.equal((html.match(/class="professional-directory__title-row"/g) ?? []).length, 7, locale + ': header and six category headings must have title rows');
   assert.equal((html.match(/class="professional-directory__training-link"/g) ?? []).length, 7, locale + ': training link must sit beside each heading');
   assert.equal(html.split('<h1').length - 1, 1, locale + ': page should have exactly one H1');
@@ -381,7 +380,13 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/class="professional-directory__item"/g) ?? []).length, 30, locale + ': expected 30 direct planned resources; international country folders are counted separately');
   // The RU directory has all 30 direct planned practitioner entries published.
   // Internal-link QA separately verifies that linked destination pages exist.
-  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, locale === 'ru' ? 0 : 5, locale + ': only genuinely published direct entries should be linked');
+  const practiceFiles = ['family-referral','individual-support-plan','aac-feature-matching','structured-fba','environment-access'];
+  const pendingPractice = locale === 'ru' ? 0 : (await Promise.all(practiceFiles.map(async name => {
+    const source = await readFile(path.resolve('src/content/pages/kz', locale, 'professional-tools-'+name+'.md'), 'utf8');
+    return /^draft: true$/m.test(source) ? 1 : 0;
+  }))).reduce((a,b) => a+b, 0);
+  assert.equal((html.match(/class="professional-directory__status"/g) ?? []).length, pendingPractice, locale + ': only genuinely published direct entries should be linked');
+  if (pendingPractice > 0) assert.ok(html.includes(copy.pending), locale + ': missing draft markers');
   if (locale === 'ru') {
     const articleHref = '/central-asia-autism-hub/kz/ru/professionals/kak-rabotat-s-professionalnymi-rekomendaciyami/';
     assert.ok(html.includes('href="' + articleHref + '"'), 'Russian first professional resource must have a working article link');
@@ -684,11 +689,20 @@ for (const [locale, copy] of Object.entries(expected)) {
   for (const label of subgroupLabels) assert.ok(html.includes(label), locale + ': missing professional subgroup: ' + label);
   const guidelinesPanel = html.split('id="professional-guidelines"')[1]?.split('id="professional-family-communication"')[0] ?? '';
   const toolsPanel = html.split('id="professional-practice-tools"')[1] ?? '';
-  const multidisciplinaryLabel = locale === 'ru'
+  const referralSource = await readFile(path.resolve('src/content/pages/kz', locale, 'professional-tools-family-referral.md'), 'utf8');
+  const referralFront = referralSource.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+  const referralField = key => referralFront.match(new RegExp('^' + key + ': *([^\\r\\n]+)$', 'm'))?.[1]?.trim().replace(/^["']|["']$/g, '') ?? '';
+  const referralDraft = referralField('draft') === 'true';
+  assert.equal(referralField('translationKey'), 'professionals-g03', locale + ': unexpected referral key');
+  assert.equal(referralField('topic'), 'practice-tools', locale + ': referral article topic must remain practice tools');
+  const pendingReferralLabel = locale === 'ru'
     ? 'Междисциплинарное взаимодействие и маршрутизация семьи'
     : locale === 'kk'
       ? 'Пәнаралық өзара іс-қимыл және отбасын тиісті қызметтерге бағыттау'
       : 'Multidisciplinary coordination and family referral pathways';
+  const multidisciplinaryLabel = referralDraft ? pendingReferralLabel : referralField('title');
+  assert.ok(multidisciplinaryLabel && referralField('slug'), locale + ': missing referral title or slug');
+  const referralHref = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + referralField('slug') + '/';
   assert.ok(guidelinesPanel && toolsPanel, locale + ': resource panels missing');
   assert.ok(!guidelinesPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must not appear under standards');
   const countryFlags = [...guidelinesPanel.matchAll(/<img\b[^>]*class="professional-directory__country-flag"[^>]*>/g)].map(match => match[0]);
@@ -701,6 +715,15 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.equal((html.match(/class="professional-directory__country-flag"/g) ?? []).length, 7, locale + ': flags must remain scoped to country folders');
   assert.ok(!guidelinesPanel.includes('Клинические протоколы Казахстана</h4>'), locale + ': separate Kazakhstan clinical-protocol subgroup must not appear');
   assert.ok(toolsPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must appear under tools');
+  assert.ok(!guidelinesPanel.includes('href="' + referralHref + '"'), locale + ': coordination roadmap link must not appear under standards');
+  const referralItems = [...toolsPanel.matchAll(/<li class="professional-directory__item">([\s\S]*?)<\/li>/g)]
+    .map(match => match[1]).filter(item => item.includes(multidisciplinaryLabel));
+  assert.equal(referralItems.length, 1, locale + ': expected exactly one coordination roadmap item under tools');
+  if (referralDraft) {
+    assert.ok(referralItems[0].includes('professional-directory__item-pending') && !referralItems[0].includes('href='), locale + ': draft roadmap must not link');
+  } else {
+    assert.ok(referralItems[0].includes('href="' + referralHref + '"'), locale + ': published roadmap must link to its localized canonical route');
+  }
   const introductoryLabel = locale === 'ru'
     ? 'Как работать с профессиональными рекомендациями при аутизме'
     : locale === 'kk'

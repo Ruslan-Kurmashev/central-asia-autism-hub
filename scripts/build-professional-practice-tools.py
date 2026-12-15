@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +47,7 @@ def main() -> None:
         assert p.exists() and p.stat().st_size > 2000, filename
         print("PRACTICE_FORM_BUILT", filename, p.stat().st_size)
     print("PRACTICE_FORMS_BUILT", len(resources), "sets", len(created), "files")
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "integrate-localized-practice-tools.py")], check=True)
 
 if __name__ == "__main__":
     main()

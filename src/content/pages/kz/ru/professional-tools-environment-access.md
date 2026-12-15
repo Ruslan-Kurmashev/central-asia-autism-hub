@@ -19,9 +19,9 @@ riskLevel: moderate
 disclaimerType: medical
 conflictOfInterest: "Коммерческих интересов не заявлено. Авторский аудит среды AutismHub не является обязательным нормативным актом, оценкой пожарной безопасности или медицинской лицензией."
 publishedAt: 2026-10-15
-updatedAt: 2026-10-15
+updatedAt: 2026-12-14
 reviewDueAt: 2027-01-15
-versionNote: "Первая редакция. Основные источники NICE CG170, WHO ICF, приказ РК №92 и типовые правила образования."
+versionNote: "14.12.2026: разграничены рекомендации NICE для детей и взрослых, уточнены источники по доступности среды и медицинскому согласию. Карта не удостоверяет соответствие нормативам."
 draft: false
 keyPoints:
   - "Цель адаптаций - доступ к обучению, медицинской помощи, общению и участию без необоснованного дискомфорта."
@@ -35,9 +35,9 @@ sources:
   - title: "NICE CG170: physical environment and processes of care"
     url: "https://www.nice.org.uk/guidance/cg170/chapter/recommendations"
     organisation: "NICE"
-    publicationYear: 2021
-    note: "Визуальные опоры, пространство, свет, шум, время записи и адаптации медицинского приёма."
-    accessedAt: 2026-10-15
+    publicationYear: 2013
+    note: "Визуальные опоры, пространство, свет, шум, время записи и адаптации медицинского приёма. Впервые опубликовано 28.08.2013, обновлено 14.06.2021."
+    accessedAt: 2026-12-14
   - title: "WHO International Classification of Functioning, Disability and Health"
     url: "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"
     organisation: "WHO"
@@ -59,9 +59,20 @@ sources:
   - title: "ASHA: Augmentative and Alternative Communication"
     url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
     organisation: "ASHA"
-    publicationYear: 2025
-    note: "Доступная коммуникация и средовые барьеры для AAC."
-    accessedAt: 2026-10-15
+    note: "Доступная коммуникация и средовые барьеры для AAC. Рекомендуемая ASHA библиографическая запись не содержит года публикации."
+    accessedAt: 2026-12-14
+  - title: "NICE CG142: Autism spectrum disorder in adults - diagnosis and management"
+    url: "https://www.nice.org.uk/guidance/CG142/chapter/Recommendations"
+    organisation: "NICE"
+    publicationYear: 2012
+    note: "Пункты 1.1.4, 1.1.5, 1.1.8, 1.2.20 и 1.5.1-1.5.3. Обновлено в 2021 году. Рекомендации для взрослых, не нормативный акт РК."
+    accessedAt: 2026-12-14
+  - title: "Kazakhstan Code No. 360-VI on public health and the healthcare system"
+    url: "https://old.adilet.zan.kz/rus/docs/K2000000360"
+    organisation: "Republic of Kazakhstan / Әділет"
+    publicationYear: 2020
+    note: "Статьи 134, 137: информированное согласие и предусмотренные законом исключения. Проверены доступные выдержки."
+    accessedAt: 2026-12-14
 ---
 
 **Скачать карту аудита среды:** [PDF для печати](/central-asia-autism-hub/downloads/practice/environment-access-audit-ru.pdf) · [DOCX для редактирования](/central-asia-autism-hub/downloads/practice/environment-access-audit-ru.docx). Это вспомогательный рабочий лист для согласования адаптаций, не официальный акт обследования помещения.
@@ -102,6 +113,8 @@ sources:
 ## 5. Доступный медицинский приём: до, во время, после
 
 **До приёма:** можно объяснить по шагам, что будет происходить, уточнить способы коммуникации, особенности сенсорной среды и необходимость удобного времени без длительной очереди. NICE CG170 прямо упоминает адаптации времени записи и условий ожидания.
+
+CG170 относится к детям и подросткам младше 19 лет. Для взрослых NICE CG142 (1.1.4, 1.1.5 и 1.1.8) также рекомендует учитывать предпочтения, потребности в коммуникации и физическую среду, при необходимости адаптировать свет, шум, пространство и формат взаимодействия. Оба руководства служат зарубежными профессиональными ориентирами, а не нормативными актами Казахстана.
 
 **Во время:** говорите ясным языком, предупреждайте перед прикосновением, давайте время, разрешайте вопросы, учитывайте средства AAC и реальные сигналы перегрузки. Если процедура медицински необходима, согласие, показания и безопасность определяются соответствующими правилами, адаптация не отменяет медицинскую необходимость.
 
