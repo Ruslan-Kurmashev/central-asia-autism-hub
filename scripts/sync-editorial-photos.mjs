@@ -11,7 +11,7 @@ const folder = path.join(process.cwd(), 'public/images/editorial/photos');
 const photos = [
   // Evidence-support article covers (2026-12-16).
   ['professional-evidence-critical-appraisal-pexels-6550408.jpg', '6550408'],
-  ['professional-evidence-aac-ndbi-fct-fba-pexels-7156130.jpg', '7156130'],
+  ['professional-evidence-aac-ndbi-fct-fba-pexels-8087864.jpg', '8087864'],
   ['professional-evidence-sensory-commercial-claims-pexels-1330638.jpg', '1330638'],
   // Assessment and diagnosis covers, batch 1 (2026-12-16).
   ['professional-assessment-screening-pexels-8413178.jpg', '8413178'],
