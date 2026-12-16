@@ -14,7 +14,7 @@ const photos = [
   ['professional-assessment-selecting-tools-pexels-8250947.jpg', '8250947'],
   ['professional-assessment-mchat-practice-pexels-6497902.jpg', '6497902'],
   ['professional-assessment-ados-adi-cars-pexels-6693332.jpg', '6693332'],
-  ['professional-assessment-developmental-history-pexels-7176322.jpg', '7176322'],
+  ['professional-assessment-developmental-history-pexels-4195330.jpg', '4195330'],
   ['professional-assessment-structured-observation-pexels-7269695.jpg', '7269695'],
   // Owner-approved family communication covers (2026-12-16).
   ['professional-family-screening-results-pexels-7089044.jpg', '7089044'],
@@ -29,7 +29,7 @@ const photos = [
   ['professional-assessment-differential-pexels-5752269.jpg', '5752269'],
   ['professional-assessment-cooccurring-conditions-pexels-7722680.jpg', '7722680'],
   ['professional-assessment-diagnostic-report-pexels-7578814.jpg', '7578814'],
-  ['professional-assessment-reassessment-uncertainty-pexels-8730981.jpg', '8730981'],
+  ['professional-assessment-reassessment-uncertainty-pexels-7947665.jpg', '7947665'],
   // Licensed research-literacy photographs, see editorial-image-sources.md
   ['research-literacy-study-process-lab-notes.jpg', '8770721'],
   ['research-literacy-study-designs-research-team.jpg', '8770730'],

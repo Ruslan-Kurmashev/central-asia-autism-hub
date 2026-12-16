@@ -2,8 +2,8 @@
 title: "Diagnostic uncertainty in autism: second opinions and reassessment"
 summary: "A practical guide for professionals when autism remains uncertain after assessment: documenting disagreements, obtaining additional information, arranging a second opinion and avoiding delays in needs-based support."
 description: "Clinical uncertainty workflow, reasons to consider a second opinion, reassessment plan and examples of discussions with families in Kazakhstan."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-reassessment-uncertainty-pexels-8730981.jpg"
-featuredImageAlt: "Close-up of people reviewing documents together at a table."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-reassessment-uncertainty-pexels-7947665.jpg"
+featuredImageAlt: "An open book, magnifying glass, pencils and documents on a desk."
 country: kz
 language: en
 section: professionals

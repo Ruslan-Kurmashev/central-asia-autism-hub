@@ -2,8 +2,8 @@
 title: "Даму анамнезін жинау және отбасымен сұхбат: мамандарға арналған практикалық нұсқаулық"
 summary: "АСБ күдігі кезінде баланың даму тарихын жинау: дайындық, тіл, ерте даму, функционалдық дағдылар, регресс, үй мен мектептегі жағдай, белгісіздікті құжаттау."
 description: "Кәсіби сұхбаттың 11 қадамы, толтыру мысалы, толықтықты тексеру тізімі және даму тарихының тегін DOCX/PDF бланкісі."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-developmental-history-pexels-7176322.jpg"
-featuredImageAlt: "Маман әңгімелесу кезінде қойындәптерге жазба түсіріп отыр."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-developmental-history-pexels-4195330.jpg"
+featuredImageAlt: "Ағаш үстел үстіндегі ашық қойындәптер мен күміс түсті қалам."
 country: kz
 language: kk
 section: professionals
