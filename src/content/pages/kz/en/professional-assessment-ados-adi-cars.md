@@ -2,8 +2,8 @@
 title: "ADOS-2, ADI-R and CARS-2: what these instruments assess and how to interpret results"
 summary: "A practical comparison of standardised observation, developmental interviewing and rating in autism assessment: age, modules, training, language limitations, clinical integration and rights-holder requirements."
 description: "Professional guidance on ADOS-2, ADI-R and CARS-2 without reproducing protected test items: applicability criteria, clinical examples and practical checklists."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-ados-adi-cars.svg"
-featuredImageAlt: "Original diagram showing how observation, interviewing and rating contribute to a clinical conclusion. It does not depict actual testing or ADOS-2, ADI-R or CARS-2 materials."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-ados-adi-cars-pexels-6693332.jpg"
+featuredImageAlt: "Children's toys on a wooden table. These are not official diagnostic instrument materials."
 country: kz
 language: en
 section: professionals
