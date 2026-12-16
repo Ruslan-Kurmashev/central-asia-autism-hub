@@ -2,8 +2,8 @@
 title: "Как выбрать инструмент оценки при аутизме: возраст, задача, язык и валидность"
 summary: "Практическая система выбора профессиональных инструментов: скрининг и диагностика, возраст, язык, стандартизация, психометрическая точность, профессиональные полномочия и лицензии."
 description: "Матрица выбора диагностического инструмента при РАС с пошаговым алгоритмом, клиническими ситуациями, списком критериев качества и скачиваемой сравнительной таблицей."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-tool-selection.svg"
-featuredImageAlt: "Оригинальная иллюстрация: разные профессиональные инструменты оценки, контрольные критерии и символ проверенного выбора."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-selecting-tools-pexels-8250947.jpg"
+featuredImageAlt: "Открытый блокнот, калькулятор и ручка на столе."
 country: kz
 language: ru
 section: professionals

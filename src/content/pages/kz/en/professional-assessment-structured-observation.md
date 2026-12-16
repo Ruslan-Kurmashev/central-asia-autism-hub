@@ -2,8 +2,8 @@
 title: "Structured observation in autism assessment: different settings and descriptions of behaviour"
 summary: "Professional observation of children: purpose, context, languages, accessible communication, behavioural examples, home and school differences, documentation and safety."
 description: "Organising structured developmental observation when autism is suspected, without replacing ADOS-2: steps, observable facts, contextual differences and checklists."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-observation.svg"
-featuredImageAlt: "Original diagram of three observation settings and comparison of information, without real patients."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-structured-observation-pexels-7269695.jpg"
+featuredImageAlt: "An adult and child's hands arranging wooden play blocks."
 country: kz
 language: en
 section: professionals

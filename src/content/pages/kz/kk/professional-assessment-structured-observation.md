@@ -2,8 +2,8 @@
 title: "Аутизмді бағалау кезіндегі құрылымдалған бақылау: әртүрлі жағдайлар және мінез-құлықты сипаттау"
 summary: "Баланы кәсіби бақылау: мақсат, жағдай, тілдер, қолжетімді коммуникация, мінез-құлық мысалдары, үй мен мектеп айырмасы, жазба және қауіпсіздік."
 description: "АСБ күдігі кезінде ADOS-2 әдісін алмастырмай құрылымдалған бақылауды ұйымдастыру: қадамдар, байқалған фактілер, орта айырмашылықтары және тексеру тізімдері."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-observation.svg"
-featuredImageAlt: "Авторлық иллюстрация: үш түрлі бақылау жағдайы және деректерді салыстыру, нақты пациенттер бейнеленбеген."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-structured-observation-pexels-7269695.jpg"
+featuredImageAlt: "Ересек адам мен баланың қолдары ағаш текшелерді орналастырып жатыр."
 country: kz
 language: kk
 section: professionals

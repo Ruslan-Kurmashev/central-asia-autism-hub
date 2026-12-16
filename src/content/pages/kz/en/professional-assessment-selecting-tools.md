@@ -2,8 +2,8 @@
 title: "Selecting an autism assessment instrument: age, purpose, language and validity"
 summary: "A practical approach to selecting professional instruments: screening and diagnosis, age, language, standardisation, psychometric accuracy, professional authority and licensing."
 description: "An autism assessment instrument selection matrix with a step-by-step workflow, clinical scenarios, quality criteria and downloadable comparison table."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-tool-selection.svg"
-featuredImageAlt: "Original diagram showing different assessment instruments, quality criteria and a symbol of an informed choice."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-selecting-tools-pexels-8250947.jpg"
+featuredImageAlt: "An open notebook, calculator and pen on a table."
 country: kz
 language: en
 section: professionals

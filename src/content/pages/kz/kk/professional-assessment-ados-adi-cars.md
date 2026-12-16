@@ -2,8 +2,8 @@
 title: "ADOS-2, ADI-R және CARS-2: құралдар нені бағалайды және нәтижелерді қалай түсіндіру керек?"
 summary: "Аутизм кезінде стандартталған бақылауды, даму туралы сұхбатты және рейтингтік бағалауды практикалық салыстыру: жас, модульдер, оқыту, тілдік шектеулер, клиникалық біріктіру және құқық иелерінің талаптары."
 description: "Қорғалған тест тапсырмаларын көшірмей ADOS-2, ADI-R және CARS-2 құралдарын кәсіби талдау: жарамдылық өлшемдері, клиникалық мысалдар және жұмыс тізімдері."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-ados-adi-cars.svg"
-featuredImageAlt: "Түпнұсқа схема: бақылау, сұхбат және рейтингтік бағалау клиникалық қорытындыға біріктіріледі. Нақты тестілеуді немесе ADOS-2, ADI-R, CARS-2 материалдарын бейнелемейді."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-ados-adi-cars-pexels-6693332.jpg"
+featuredImageAlt: "Ағаш үстел үстіндегі балалар ойыншықтары. Бұлар диагностикалық құралдардың ресми материалдары емес."
 country: kz
 language: kk
 section: professionals
