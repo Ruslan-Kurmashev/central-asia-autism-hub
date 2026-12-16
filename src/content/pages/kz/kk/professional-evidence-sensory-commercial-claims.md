@@ -2,8 +2,8 @@
 title: "Аутизм кезіндегі сенсорлық және коммерциялық әдістер: мәлімдемелерді сыни бағалау"
 summary: "Негізделген сенсорлық бейімдеуді жарнамалық уәделерден ажырату: механизмдер, тиімділік, қауіпсіздік, мүдделер қақтығысы, зерттеу сапасы және мамандарға арналған практикалық тексеру тізімі."
 description: "Аутизм кезіндегі сенсорлық, аппараттық, биомедициналық және коммерциялық әдістерді бағалау нұсқаулығы: ғылыми критерийлер, клиникалық тәуекелдер, жарнамалық мысалдар, бағалау кестесі және PDF/DOCX бланкісі."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-claims-review.svg"
-featuredImageAlt: "Мәлімдемелерді тексеруге арналған авторлық иллюстрация: жарнамалық уәде, ғылыми құжаттар және тәуекелдерді бейтарап бағалау."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-sensory-commercial-claims-pexels-1330638.jpg"
+featuredImageAlt: "Бір түсті көк бетте жатқан сары спиннер ойыншығы."
 country: kz
 language: kk
 section: professionals

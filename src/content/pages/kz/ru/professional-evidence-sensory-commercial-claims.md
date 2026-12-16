@@ -2,8 +2,8 @@
 title: "Сенсорные и коммерческие методы при аутизме: как критически оценивать заявления"
 summary: "Как отличить обоснованные сенсорные адаптации от рекламных обещаний: механизмы, эффективность, безопасность, конфликт интересов, качество исследований и практический чек-лист для специалистов."
 description: "Полное руководство по оценке сенсорных, аппаратных, биомедицинских и коммерческих методов при аутизме: научные критерии, клинические риски, примеры рекламных утверждений, таблица оценки и скачиваемый бланк PDF/DOCX."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-claims-review.svg"
-featuredImageAlt: "Профессиональная иллюстрация проверки заявлений: карточка рекламного обещания, научные документы и нейтральная оценка рисков."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-sensory-commercial-claims-pexels-1330638.jpg"
+featuredImageAlt: "Жёлтая игрушка-спиннер на однотонной синей поверхности."
 country: kz
 language: ru
 section: professionals

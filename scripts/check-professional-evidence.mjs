@@ -4,14 +4,14 @@ import {readFile} from 'node:fs/promises';
 import path from 'node:path';
 const prefix='/central-asia-autism-hub';
 const articles=[
-  ['e01','kak-ocenivat-issledovaniya-vmeshatelstv-autizm','professional-evidence-study-appraisal.svg','## 1. Что именно мы называем доказательностью'],
-  ['e02','aac-ndbi-fct-fba-dokazatelstva-ocenka-rezultatov','professional-evidence-aac-ndbi-fct-fba.svg','## 1. Почему эти четыре понятия нельзя объединять'],
-  ['e03','sensornye-kommercheskie-metody-autizm-kriticheskaya-ocenka','professional-evidence-claims-review.svg','## 1. Почему критическая оценка нужна'],
+  ['e01','kak-ocenivat-issledovaniya-vmeshatelstv-autizm','professional-evidence-critical-appraisal-pexels-6550408.jpg','## 1. Что именно мы называем доказательностью'],
+  ['e02','aac-ndbi-fct-fba-dokazatelstva-ocenka-rezultatov','professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg','## 1. Почему эти четыре понятия нельзя объединять'],
+  ['e03','sensornye-kommercheskie-metody-autizm-kriticheskaya-ocenka','professional-evidence-sensory-commercial-claims-pexels-1330638.jpg','## 1. Почему критическая оценка нужна'],
 ];
 const directory=await readFile('dist/kz/ru/professionals/index.html','utf8');
 const panel=directory.split('id="professional-evidence-support"')[1]?.split('id="professional-ethics"')[0] || '';
 assert.ok(panel.length>500,'Evidence-support category panel not rendered');
-for(const [id,slug,svg,firstHeading] of articles) {
+for(const [id,slug,cover,firstHeading] of articles) {
   const file='src/content/pages/kz/ru/professional-evidence-'+(
       id==='e01'?'critical-appraisal':id==='e02'?'aac-ndbi-fct-fba':'sensory-commercial-claims')+'.md';
   const source=await readFile(file,'utf8');
@@ -22,7 +22,7 @@ for(const [id,slug,svg,firstHeading] of articles) {
   assert.ok((source.match(/^  - title:/gm)||[]).length>=4,'Traceable source list missing '+id);
   assert.ok(source.includes('evidenceLimitations:'),'Evidence limitations missing '+id);
   const html=await readFile(path.resolve('dist/kz/ru/professionals',slug,'index.html'),'utf8');
-  assert.ok(html.includes(svg) && html.includes('article-v2__sources'),'Image or sources missing from '+id);
+  assert.ok(html.includes(prefix+'/images/editorial/photos/'+cover) && html.includes('article-v2__sources'),'Image or sources missing from '+id);
   assert.ok(html.includes('article-v2__layout'),'Rendered article layout missing '+id);
   assert.ok(panel.includes('href="'+prefix+'/kz/ru/professionals/'+slug+'/'),'Directory link missing '+id);
 }
@@ -38,12 +38,12 @@ for(const ext of ['pdf','docx']){
  assert.ok(b.length>3000,'Form empty: '+ext);
  assert.ok(ext==='pdf'?b.subarray(0,4).toString()==='%PDF':b.subarray(0,2).toString()==='PK','Malformed file header '+ext);
 }
-console.log('Evidence-support editorial QA PASS: three RU theoretical articles, own distinct SVGs, real directory links, locale-safe status, original PDF/DOCX form.');
+console.log('Evidence-support editorial QA PASS: three RU theoretical articles, distinct licensed photo covers, real directory links, locale-safe status, original PDF/DOCX form.');
 
 for(const locale of ['kk','en']){
   const directory=await readFile(path.resolve('dist/kz',locale,'professionals/index.html'),'utf8');
   const panel=directory.split('id="professional-evidence-support"')[1]?.split('id="professional-ethics"')[0] || '';
-  for(const [id,,svg] of articles){
+  for(const [id,,cover] of articles){
     const file=path.resolve('src/content/pages/kz',locale,'professional-evidence-'+(
       id==='e01'?'critical-appraisal':id==='e02'?'aac-ndbi-fct-fba':'sensory-commercial-claims')+'.md');
     const source=await readFile(file,'utf8');
@@ -53,7 +53,7 @@ for(const locale of ['kk','en']){
     assert.ok(slug,locale+': missing slug '+id);
     const html=await readFile(path.resolve('dist/kz',locale,'professionals',slug,'index.html'),'utf8');
     assert.ok(panel.includes('href="'+prefix+'/kz/'+locale+'/professionals/'+slug+'/'),locale+': missing directory link '+id);
-    assert.ok(html.includes(svg) && html.includes('article-v2__sources') && html.includes('article-v2__layout'));
+    assert.ok(html.includes(prefix+'/images/editorial/photos/'+cover) && html.includes('article-v2__sources') && html.includes('article-v2__layout'));
     if(id==='e03')for(const ext of ['pdf','docx']){
       const filename='critical-claims-appraisal-'+locale+'.'+ext;
       assert.ok(html.includes('href="'+prefix+'/downloads/evidence/'+filename+'"'),locale+': missing '+ext+' download');

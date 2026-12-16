@@ -1858,3 +1858,13 @@ The owner explicitly requested selection and immediate publication of replacemen
 | `professional-assessment-developmental-history-pexels-4195330.jpg` | kaboompics | https://www.pexels.com/photo/opened-notebook-and-silver-pen-4195330/ | A06: Open notebook and silver pen, note-taking materials |
 | `professional-assessment-integrated-diagnosis-pexels-8949861.jpg` | Kampus Production | https://www.pexels.com/photo/medical-chat-on-clipboard-and-various-medical-items-on-the-table-8949861/ | A08: Medical supplies and clipboard; provider location Portugal |
 | `professional-assessment-reassessment-uncertainty-pexels-7947665.jpg` | RDNE Stock project | https://www.pexels.com/photo/magnifying-glass-on-white-paper-7947665/ | A12: Open book, magnifying glass and documents; review of information |
+
+### 2026-12-16: evidence-support professional article covers
+
+The owner delegated selection and explicitly requested immediate publication of three suitable real stock covers for E01-E03 in RU, KK and EN. Neutral subject-relevant object photography was selected without claiming regional provenance. Pexels source listings, creators, free-use status, landscape dimensions and [Pexels License](https://www.pexels.com/license/) checked on 2026-12-16. Direct original JPEG previews were not independently accessible through the web tool; existing build-time JPEG validation and browser QA remain required. Normal responsive crop only; no AI generation, no implication of treatment efficacy, validated equipment or endorsement. Prior SVGs remain in the repository. Article content, dates and translations are preserved.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Dimensions | Editorial role |
+| --- | --- | --- | --- | --- |
+| `professional-evidence-critical-appraisal-pexels-6550408.jpg` | Tima Miroshnichenko | https://www.pexels.com/photo/notebook-and-books-on-wooden-desk-6550408/ | 3936 x 2624 | E01: Open books and laptop, general research and reading context |
+| `professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg` | Tara Winstead | https://www.pexels.com/photo/close-up-of-a-educational-toy-6692842/ | 4679 x 3119 | E02: Wooden play materials, not a depiction of AAC, FCT or FBA protocols |
+| `professional-evidence-sensory-commercial-claims-pexels-1330638.jpg` | Stas Knop | https://www.pexels.com/photo/yellow-tri-spinner-fidget-toy-on-blue-tabletop-1330638/ | 4638 x 3092 | E03: Consumer fidget toy, not evidence of therapeutic benefit |

@@ -2,8 +2,8 @@
 title: "AAC, NDBI, FCT және FBA: қағидалар, дәлелдер және нәтижелерді бағалау"
 summary: "Аутизмі бар адамдарды қолдаудағы төрт бөлек ұғым: қосымша және баламалы коммуникация (AAC), табиғи ортадағы дамытушы-мінез-құлықтық араласулар (NDBI), функционалдық коммуникацияны үйрету (FCT) және мінез-құлықты функционалдық бағалау (FBA)."
 description: "AAC, NDBI, FCT және FBA бойынша мамандарға арналған толық нұсқаулық: қағидалар, көрсетілімдер, мақсаттар, дәлелдер, нәтижелер, мониторинг, шектеулер, қауіпсіздік және практикалық мысалдар."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-aac-ndbi-fct-fba.svg"
-featuredImageAlt: "Өзара байланысты төрт бөлек кәсіби бағыт: баламалы коммуникация, табиғи ойын, функционалдық қарым-қатынас және контексті талдау."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg"
+featuredImageAlt: "Үстел үстіндегі түрлі түсті ағаш дамытушы ойыншықтар."
 country: kz
 language: kk
 section: professionals
