@@ -71,6 +71,12 @@ for (const locale of ['ru', 'kk', 'en']) {
       const approvedRasterCovers = {
         'professionals-g01': 'professional-guideline-appraisal-documents.jpg',
         'professionals-a01': 'professional-early-referral-family-consultation.jpg',
+        'professionals-c01': 'professional-family-screening-results-pexels-7089044.jpg',
+        'professionals-c02': 'professional-family-shared-decisions-consent-pexels-8441782.jpg',
+        'professionals-c03': 'professional-family-information-sharing-pexels-4792285.jpg',
+        'professionals-c04': 'professional-family-communicating-autism-diagnosis-pexels-7176026.jpg',
+        'professionals-c05': 'professional-family-cultural-language-communication-pexels-29533557.jpg',
+        'professionals-c06': 'professional-family-conflict-communication-pexels-7176325.jpg',
       };
       const approvedFilename = approvedRasterCovers[key];
       const approvedRaster = Boolean(approvedFilename) &&

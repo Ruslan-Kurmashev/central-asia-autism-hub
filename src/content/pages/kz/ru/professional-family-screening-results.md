@@ -2,8 +2,8 @@
 title: "Как обсуждать результаты скрининга с семьёй"
 summary: "Практический алгоритм беседы после скрининга: как объяснить результат без преждевременного диагноза, ответить на тревогу родителей, согласовать направления и оформить понятный план дальнейших действий."
 description: "Профессиональное руководство AutismHub: семишаговая беседа о результатах скрининга РАС, конкретные формулировки, разные сценарии, безопасная документация и маршрутизация семьи в Казахстане."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-screening-conversation.svg"
-featuredImageAlt: "Профессиональная редакционная иллюстрация: лист результатов скрининга, диалоговые карточки и схема последующих действий в спокойных сине-золотых тонах."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-screening-results-pexels-7089044.jpg"
+featuredImageAlt: "Специалист в белом халате изучает бумажные документы."
 country: kz
 language: ru
 section: professionals

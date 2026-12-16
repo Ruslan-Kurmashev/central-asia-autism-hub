@@ -2,8 +2,8 @@
 title: Cultural, linguistic and social aspects of communicating with families about autism
 summary: Practical guidance for professionals in Kazakhstan on Kazakh, Russian and other languages, interpreting, multilingual assessment, family perspectives on autism, health literacy and support for families in remote areas.
 description: Ten steps for culturally and linguistically accessible autism consultations in Kazakhstan, interpreting, bilingual development, visual explanations, regional access, nine situations and practical checklists.
-featuredImage: /central-asia-autism-hub/images/editorial/professional-family-cultural-language-access.svg
-featuredImageAlt: Original professional illustration of speech cards, multilingual communication, a protected document and an accessible pathway to support.
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-cultural-language-communication-pexels-29533557.jpg"
+featuredImageAlt: "Bookshelves at the Central Library in Talgar, Almaty Region."
 country: kz
 language: en
 section: professionals

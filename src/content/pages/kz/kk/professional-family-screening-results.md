@@ -2,8 +2,8 @@
 title: "Скрининг нәтижелерін отбасымен қалай талқылау керек"
 summary: "Скринингтен кейінгі әңгімелесудің практикалық алгоритмі: асығыс диагноз қоймай нәтижені түсіндіру, ата-ананың алаңдаушылығына жауап беру, мамандарға жолдауды келісу және алдағы әрекеттердің түсінікті жоспарын рәсімдеу."
 description: "AutismHub кәсіби нұсқаулығы: АСБ скринингінің нәтижелерін талқылаудың жеті қадамы, нақты сөз үлгілері, түрлі жағдаяттар, қауіпсіз құжаттандыру және Қазақстанда отбасын тиісті мамандарға бағыттау."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-screening-conversation.svg"
-featuredImageAlt: "Көк және алтын түстердегі редакциялық иллюстрация: скрининг нәтижелерінің парағы, әңгімелесу белгілері және алдағы қадамдардың сызбасы."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-screening-results-pexels-7089044.jpg"
+featuredImageAlt: "Ақ халатты маман қағаз құжаттарды қарап отыр."
 country: kz
 language: kk
 section: professionals

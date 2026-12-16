@@ -2,8 +2,8 @@
 title: "Совместное принятие решений и информированное согласие при поддержке аутичных детей"
 summary: "Практическое руководство для специалистов: как обсуждать реальные варианты помощи, риски и неопределённость, вовлекать ребёнка, получать надлежащее согласие и документировать решения в Казахстане."
 description: "Shared decision-making в работе с семьями: алгоритм Choice-Option-Decision, teach-back, информированное согласие на медицинскую и психологическую помощь, отдельное согласие на данные и записи, шесть практических ситуаций."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-shared-decisions.svg"
-featuredImageAlt: "Оригинальная профессиональная иллюстрация: три карточки выбора вариантов поддержки сходятся к документу согласованного решения, без изображения пациентов."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-shared-decisions-consent-pexels-8441782.jpg"
+featuredImageAlt: "Два человека обсуждают документы за столом, один из них делает запись."
 country: kz
 language: ru
 section: professionals

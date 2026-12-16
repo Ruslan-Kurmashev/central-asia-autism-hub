@@ -2,8 +2,8 @@
 title: "Managing disagreement, concerns and conflict: professional communication with families"
 summary: "Practical guidance for handling anxiety, disagreement with a diagnosis, refusal of support and conflict between families and professionals: de-escalation, ten situations, safety boundaries and procedures in Kazakhstan."
 description: "Professional communication in autism services: eight steps to de-escalate without pressure, second opinions, refusals, family disagreements, complaints, documentation and Kazakhstan legal limits."
-featuredImage: /central-asia-autism-hub/images/editorial/professional-family-conflict-deescalation.svg
-featuredImageAlt: Original vector illustration of calm conversation, a pause and a documented plan of agreed next steps.
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-conflict-communication-pexels-7176325.jpg"
+featuredImageAlt: "Close-up of two people's hands during a supportive conversation."
 country: kz
 language: en
 section: professionals

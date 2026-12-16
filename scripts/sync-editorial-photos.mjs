@@ -9,6 +9,13 @@ import process from 'node:process';
 
 const folder = path.join(process.cwd(), 'public/images/editorial/photos');
 const photos = [
+  // Owner-approved family communication covers (2026-12-16).
+  ['professional-family-screening-results-pexels-7089044.jpg', '7089044'],
+  ['professional-family-shared-decisions-consent-pexels-8441782.jpg', '8441782'],
+  ['professional-family-information-sharing-pexels-4792285.jpg', '4792285'],
+  ['professional-family-communicating-autism-diagnosis-pexels-7176026.jpg', '7176026'],
+  ['professional-family-cultural-language-communication-pexels-29533557.jpg', '29533557'],
+  ['professional-family-conflict-communication-pexels-7176325.jpg', '7176325'],
   ['professional-guideline-appraisal-documents.jpg', '7972282'],
   // Licensed research-literacy photographs, see editorial-image-sources.md
   ['research-literacy-study-process-lab-notes.jpg', '8770721'],

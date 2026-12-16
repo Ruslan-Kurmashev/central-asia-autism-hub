@@ -2,8 +2,8 @@
 title: "Discussing screening results with families"
 summary: "A practical approach to conversations after screening: explaining results without a premature diagnosis, responding to parental concerns, agreeing referrals and documenting a clear plan for the next steps."
 description: "AutismHub professional guide: a seven-step conversation about ASD screening results, suggested wording, practical scenarios, safe documentation and referral pathways in Kazakhstan."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-screening-conversation.svg"
-featuredImageAlt: "Editorial illustration of a screening results sheet, conversation bubbles and a plan for the next steps in calm blue and gold tones."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-screening-results-pexels-7089044.jpg"
+featuredImageAlt: "A professional in a white coat reviews printed documents."
 country: kz
 language: en
 section: professionals

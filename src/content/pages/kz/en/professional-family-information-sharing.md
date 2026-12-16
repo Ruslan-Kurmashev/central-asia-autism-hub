@@ -2,8 +2,8 @@
 title: "Information sharing between families, health services and schools: a safe workflow"
 summary: "A practical guide for professionals on sharing necessary information about a child: what to share, with whom, why and on what legal basis, including an eight-step workflow, an access matrix, example messages and a template for agreed information sharing."
 description: "Confidential coordination between families, clinicians, psychological, medical and pedagogical consultations (PMPCs) and schools in autism support: data minimisation, medical confidentiality, lawful grounds, secure channels, practical scenarios and checklists for Kazakhstan."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-information-sharing.svg"
-featuredImageAlt: "Neutral vector illustration showing a document folder and secure connections between a family, clinic and school."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-information-sharing-pexels-4792285.jpg"
+featuredImageAlt: "A person's hands sort documents in a blue folder."
 country: kz
 language: en
 section: professionals

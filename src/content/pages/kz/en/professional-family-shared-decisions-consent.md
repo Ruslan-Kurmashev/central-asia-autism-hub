@@ -2,8 +2,8 @@
 title: "Shared decision making and informed consent when supporting autistic children"
 summary: "Practical guidance for professionals on discussing real support options, risks and uncertainty, involving the child, obtaining appropriate consent and documenting decisions in Kazakhstan."
 description: "Shared decision making with families: Choice-Option-Decision, teach-back, informed consent for medical and psychological care, separate considerations for data and recordings, and six practical situations."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-shared-decisions.svg"
-featuredImageAlt: "Original editorial illustration of three cards representing support options converging on a document recording an agreed decision, without depicting patients."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-shared-decisions-consent-pexels-8441782.jpg"
+featuredImageAlt: "Two people discuss documents at a table while one writes."
 country: kz
 language: en
 section: professionals
