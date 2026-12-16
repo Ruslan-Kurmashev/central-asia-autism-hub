@@ -5,7 +5,7 @@ import path from 'node:path';
 const prefix='/central-asia-autism-hub';
 const articles=[
   ['e01','kak-ocenivat-issledovaniya-vmeshatelstv-autizm','professional-evidence-critical-appraisal-pexels-6550408.jpg','## 1. Что именно мы называем доказательностью'],
-  ['e02','aac-ndbi-fct-fba-dokazatelstva-ocenka-rezultatov','professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg','## 1. Почему эти четыре понятия нельзя объединять'],
+  ['e02','aac-ndbi-fct-fba-dokazatelstva-ocenka-rezultatov','professional-evidence-aac-ndbi-fct-fba-pexels-7156130.jpg','## 1. Почему эти четыре понятия нельзя объединять'],
   ['e03','sensornye-kommercheskie-metody-autizm-kriticheskaya-ocenka','professional-evidence-sensory-commercial-claims-pexels-1330638.jpg','## 1. Почему критическая оценка нужна'],
 ];
 const directory=await readFile('dist/kz/ru/professionals/index.html','utf8');

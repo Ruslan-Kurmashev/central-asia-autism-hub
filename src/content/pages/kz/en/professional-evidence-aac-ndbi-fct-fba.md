@@ -2,8 +2,8 @@
 title: "AAC, NDBI, FCT and FBA: principles, evidence and outcome assessment"
 summary: "Four distinct concepts in autism support: augmentative and alternative communication (AAC), naturalistic developmental behavioural interventions (NDBI), functional communication training (FCT) and functional behaviour assessment (FBA)."
 description: "A professional guide to AAC, NDBI, FCT and FBA: principles, indications, goals, evidence, outcomes, monitoring, limitations, safety and practical examples."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg"
-featuredImageAlt: "Colorful wooden educational toys on a table."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-aac-ndbi-fct-fba-pexels-7156130.jpg"
+featuredImageAlt: "A teacher showing children picture cards depicting an apple and an egg during a learning activity."
 country: kz
 language: en
 section: professionals
