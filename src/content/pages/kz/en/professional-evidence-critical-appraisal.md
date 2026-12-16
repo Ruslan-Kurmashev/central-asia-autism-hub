@@ -2,8 +2,8 @@
 title: "How to appraise research on autism interventions: a complete guide"
 summary: "How professionals can read research on autism support: clinical question, study design, risk of bias, effect size, GRADE, applicability and safety."
 description: "A detailed guide to evidence-based practice: PICO, RCTs, systematic reviews, comparison groups, blinded assessment, statistical and clinical significance, Project AIM and a practical workflow."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-study-appraisal.svg"
-featuredImageAlt: "Original illustration of research appraisal, effect measurement and a decision that accounts for limitations."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-critical-appraisal-pexels-6550408.jpg"
+featuredImageAlt: "Open books and a laptop on a wooden desk."
 country: kz
 language: en
 section: professionals

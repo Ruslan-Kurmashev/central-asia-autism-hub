@@ -2,8 +2,8 @@
 title: "Аутизм кезіндегі араласуларды ғылыми зерттеу нәтижелерін қалай бағалауға болады: толық нұсқаулық"
 summary: "Маманға аутизм кезіндегі қолдау әдісінің зерттеуін оқуға көмектесетін нұсқаулық: клиникалық сұрақ, дизайн түрі, жүйелі қате қаупі, әсер шамасы, GRADE, қолдануға жарамдылық және қауіпсіздік."
 description: "Мамандарға арналған дәлелді медицина негіздері: PICO, RCT, жүйелі шолулар, бақылау топтары, бағалаушыны топ туралы ақпараттан оқшаулау, статистикалық және клиникалық маңыз, Project AIM және практикалық алгоритм."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-study-appraisal.svg"
-featuredImageAlt: "Ғылыми зерттеулерді бағалау, әсерді өлшеу және шектеулерді ескеріп шешім қабылдау туралы авторлық схема."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-critical-appraisal-pexels-6550408.jpg"
+featuredImageAlt: "Ағаш жұмыс үстеліндегі ашық кітаптар мен ноутбук."
 country: kz
 language: kk
 section: professionals

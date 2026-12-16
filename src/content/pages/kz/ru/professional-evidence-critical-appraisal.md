@@ -2,8 +2,8 @@
 title: "Как оценивать научные исследования вмешательств при аутизме: полное руководство"
 summary: "Как специалисту прочитать исследование метода поддержки при аутизме: клинический вопрос, тип дизайна, риск систематической ошибки, величина эффекта, GRADE, переносимость результатов и безопасность."
 description: "Подробный разбор доказательной медицины для специалистов: PICO, RCT, систематические обзоры, контрольные группы, слепая оценка, статистическая и клиническая значимость, Project AIM и практический алгоритм."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-study-appraisal.svg"
-featuredImageAlt: "Авторская схема научной оценки: исследования, измерение эффекта и итоговое решение с учётом ограничений."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-critical-appraisal-pexels-6550408.jpg"
+featuredImageAlt: "Раскрытые книги и ноутбук на деревянном рабочем столе."
 country: kz
 language: ru
 section: professionals

@@ -2,8 +2,8 @@
 title: "Sensory and commercial approaches to autism: critically appraising claims"
 summary: "Distinguish justified sensory accommodations from promotional promises: mechanisms, effectiveness, safety, conflicts of interest, research quality and a practical checklist for professionals."
 description: "A guide to appraising sensory, device-based, biomedical and commercial autism approaches: scientific criteria, clinical risks, promotional examples, appraisal tables and downloadable PDF/DOCX form."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-evidence-claims-review.svg"
-featuredImageAlt: "Original illustration of claim appraisal, with a promotional statement, scientific documents and neutral consideration of risks."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-sensory-commercial-claims-pexels-1330638.jpg"
+featuredImageAlt: "A yellow fidget spinner on a blue surface."
 country: kz
 language: en
 section: professionals
