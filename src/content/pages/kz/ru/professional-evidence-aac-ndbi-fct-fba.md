@@ -2,8 +2,8 @@
 title: "AAC, NDBI, FCT и FBA: теория, доказательная база и оценка результатов"
 summary: "Разбор четырёх разных понятий в поддержке аутичных людей: дополнительная коммуникация AAC, натуралистические развивающе-поведенческие вмешательства NDBI, обучение функциональной коммуникации FCT и функциональная оценка поведения FBA."
 description: "Подробное руководство для специалистов по AAC, NDBI, FCT и FBA: принципы, показания, цели, доказательства, исходы, мониторинг, ограничения, безопасность и практические примеры."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg"
-featuredImageAlt: "Разноцветные деревянные развивающие игрушки на столе."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-evidence-aac-ndbi-fct-fba-pexels-7156130.jpg"
+featuredImageAlt: "Педагог показывает детям карточки с изображениями яблока и яйца во время занятия."
 country: kz
 language: ru
 section: professionals

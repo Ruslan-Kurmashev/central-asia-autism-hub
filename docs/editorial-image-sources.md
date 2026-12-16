@@ -1868,3 +1868,11 @@ The owner delegated selection and explicitly requested immediate publication of 
 | `professional-evidence-critical-appraisal-pexels-6550408.jpg` | Tima Miroshnichenko | https://www.pexels.com/photo/notebook-and-books-on-wooden-desk-6550408/ | 3936 x 2624 | E01: Open books and laptop, general research and reading context |
 | `professional-evidence-aac-ndbi-fct-fba-pexels-6692842.jpg` | Tara Winstead | https://www.pexels.com/photo/close-up-of-a-educational-toy-6692842/ | 4679 x 3119 | E02: Wooden play materials, not a depiction of AAC, FCT or FBA protocols |
 | `professional-evidence-sensory-commercial-claims-pexels-1330638.jpg` | Stas Knop | https://www.pexels.com/photo/yellow-tri-spinner-fidget-toy-on-blue-tabletop-1330638/ | 4638 x 3092 | E03: Consumer fidget toy, not evidence of therapeutic benefit |
+
+### 2026-12-16: E02 evidence-support cover replacement
+
+The owner requested replacement of the wooden-toy cover and delegated selection of a suitable licensed stock photograph. The new Pexels listing, photographer, free-use status and license (https://www.pexels.com/license/) were checked on 2026-12-16. The exact original download preview was visually inspected: horizontal 3:2 composition, educator holding apple and egg picture cards, learners viewed from behind. Normal responsive crop only. The photograph illustrates ordinary use of visual learning materials, not a standardized AAC, NDBI, FCT or FBA procedure, a diagnosis or endorsement. Regional provenance is not established; no origin is inferred from appearance. The earlier source record remains above for history. No AI-generated image, changes to article text or publication dates.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
+| --- | --- | --- | --- |
+| `professional-evidence-aac-ndbi-fct-fba-pexels-7156130.jpg` | Gustavo Fring | https://www.pexels.com/photo/woman-holding-card-illustrations-7156130/ | E02: Teacher using illustrated cards during a learning activity |
