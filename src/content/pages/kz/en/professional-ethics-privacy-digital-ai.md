@@ -2,8 +2,8 @@
 title: "Confidentiality, personal data and digital tools in work with autistic people"
 summary: "Principles of protecting children's and medical data in Kazakhstan: lawful processing, consent, medical confidentiality, secure transfer, cloud services and AI."
 description: "A detailed guide for professionals: Kazakhstan's personal data law, including amendments in 2026, confidentiality, photographs and videos of children, AI tools, cross-border transfers and breach prevention."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-ethics-data-ai-privacy.svg"
-featuredImageAlt: "An original illustration of secure document handling, limited access permissions, cloud technology and security checks, without images of people."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-ethics-privacy-digital-ai-pexels-211151.jpg"
+featuredImageAlt: "A miniature caution cone placed on a computer keyboard."
 country: kz
 language: en
 section: professionals

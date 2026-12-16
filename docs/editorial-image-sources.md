@@ -1884,3 +1884,13 @@ The owner requested another image because the preceding photograph was already f
 | Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
 | --- | --- | --- | --- |
 | `professional-evidence-aac-ndbi-fct-fba-pexels-8087864.jpg` | Artem Podrez | https://www.pexels.com/photo/kids-holding-papers-with-alphabets-8087864/ | E02: Shared learning with letter cards |
+
+### 2026-12-16: ethics and safety professional article covers
+
+The owner explicitly approved these exact three Pexels photographs for H01-H03 in RU, KK and EN and requested publication. Source listings, authors, descriptions and [Pexels License](https://www.pexels.com/license/) checked on 2026-12-16. The exact original JPEG previews were not independently accessible through the web tool; existing build-time JPEG validation and browser QA remain required. Neutral object-based editorial illustrations, no regional provenance claimed, no AI-generated assets or clinical endorsement. Normal responsive crop only. Original SVGs, article content, publication dates and translation metadata retained.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
+| --- | --- | --- | --- |
+| `professional-ethics-clinical-risks-pexels-31837694.jpg` | Marta Branco | https://www.pexels.com/photo/comprehensive-first-aid-kit-with-medical-supplies-31837694/ | H01: First aid supplies, clinical safety illustration; not a treatment recommendation |
+| `professional-ethics-rights-autonomy-pexels-8112201.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/themis-sculpture-with-libra-8112201/ | H02: Lady Justice figurine, symbol of rights and fairness |
+| `professional-ethics-privacy-digital-ai-pexels-211151.jpg` | Fernando Arcos | https://www.pexels.com/photo/white-caution-cone-on-keyboard-211151/ | H03: Miniature caution cone on keyboard, digital safety illustration |

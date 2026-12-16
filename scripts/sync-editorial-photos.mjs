@@ -9,6 +9,10 @@ import process from 'node:process';
 
 const folder = path.join(process.cwd(), 'public/images/editorial/photos');
 const photos = [
+  // Owner-approved ethics and safety covers (2026-12-16).
+  ['professional-ethics-clinical-risks-pexels-31837694.jpg', '31837694'],
+  ['professional-ethics-rights-autonomy-pexels-8112201.jpg', '8112201'],
+  ['professional-ethics-privacy-digital-ai-pexels-211151.jpg', '211151'],
   // Evidence-support article covers (2026-12-16).
   ['professional-evidence-critical-appraisal-pexels-6550408.jpg', '6550408'],
   ['professional-evidence-aac-ndbi-fct-fba-pexels-8087864.jpg', '8087864'],

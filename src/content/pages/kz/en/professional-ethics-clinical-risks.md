@@ -2,8 +2,8 @@
 title: "Clinical risks and scope of practice when supporting autistic people"
 summary: "How health, education and social care professionals can recognise risks, understand the limits of their authority, arrange timely medical referrals, obtain consent and document decisions safely."
 description: "A detailed professional guide for Kazakhstan: clinical warning signs, interdisciplinary work, the distinction between diagnosis and educational support, restrictive interventions, incidents, consent and safety."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-ethics-clinical-scope.svg"
-featuredImageAlt: "A neutral professional diagram showing distinct areas of practice, coordinated safe referral and risk review, without depicting patients."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-ethics-clinical-risks-pexels-31837694.jpg"
+featuredImageAlt: "First aid supplies laid out together, including bandages, gloves and medications."
 country: kz
 language: en
 section: professionals

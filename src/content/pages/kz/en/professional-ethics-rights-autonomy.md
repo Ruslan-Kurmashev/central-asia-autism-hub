@@ -2,8 +2,8 @@
 title: "Ethics of supporting autistic people: rights, dignity, choice and participation"
 summary: "How to support autistic children, adolescents and adults while respecting dignity, autonomy, human rights, communication needs and personal goals, including difficult ethical situations in practice."
 description: "A detailed guide for professionals: neurodiversity, a human rights-based approach, the Convention on the Rights of Persons with Disabilities, consent, assent, AAC, restrictive practices, participation and accommodations."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-ethics-rights-participation.svg"
-featuredImageAlt: "An original abstract illustration of four equally important principles: dignity, accessible communication, choice and inclusion in society."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-ethics-rights-autonomy-pexels-8112201.jpg"
+featuredImageAlt: "A bronze Lady Justice figurine with scales and a sword against a dark background."
 country: kz
 language: en
 section: professionals

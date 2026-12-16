@@ -69,6 +69,9 @@ for (const locale of ['ru', 'kk', 'en']) {
       }
       // Only explicitly selected local raster covers are allowed; validate image bytes below.
       const approvedRasterCovers = {
+        'professionals-h01': 'professional-ethics-clinical-risks-pexels-31837694.jpg',
+        'professionals-h02': 'professional-ethics-rights-autonomy-pexels-8112201.jpg',
+        'professionals-h03': 'professional-ethics-privacy-digital-ai-pexels-211151.jpg',
         'professionals-e01': 'professional-evidence-critical-appraisal-pexels-6550408.jpg',
         'professionals-e02': 'professional-evidence-aac-ndbi-fct-fba-pexels-8087864.jpg',
         'professionals-e03': 'professional-evidence-sensory-commercial-claims-pexels-1330638.jpg',
