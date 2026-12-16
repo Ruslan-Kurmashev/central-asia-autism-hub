@@ -119,6 +119,10 @@ Pages must use:
 
 Whitespace must support comprehension without forcing excessive scrolling through decorative empty space.
 
+### 3.4. Branded homepage evidence block
+
+The owner-approved 16 December 2026 layout uses the original Autism Hub Kazakhstan brand mark, a light asymmetric introductory panel with a restrained abstract Kazakh-inspired ornament, and four original circular illustrations with consistent blue outlines and warm accents. Use the existing typography tokens, preserve the four localized descriptions and medical information boundary, and stack the panel and list on narrow screens. Do not apply this isolated redesign to unrelated sections without approval. See `docs/decisions/2026-12-16-homepage-evidence-design.md`.
+
 ## 4. Page structure
 
 The common page structure will include:

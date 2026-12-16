@@ -68,6 +68,8 @@ Read only the documents relevant to the task, but read each selected document co
 - Preserve approved assets, authentic third-party documentary materials and locked instructional references. This rule does not authorise a bulk replacement of existing photographs or override evidence, copyright or accessibility safeguards.
 - See `docs/AUTISMHUB_VISUAL_STYLE.md` and `docs/decisions/2026-12-05-regional-editorial-photography.md`.
 
+- Preserve the owner-approved 16 December 2026 homepage evidence block: original brand mark, asymmetric light introductory panel, restrained ornament, four original circular illustrations, existing type tokens and localized content. See `docs/decisions/2026-12-16-homepage-evidence-design.md`. Scope is this block only.
+
 ## Mandatory typography and publication law (all changes)
 
 - Use only `--type-*` font-size tokens and `--font-*` family tokens from `src/styles/typography.css` in site CSS and Astro components.

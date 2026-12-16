@@ -93,6 +93,7 @@ const homeV2Labels = locale === 'en'
       latestTitle: 'Latest on AutismHub',
       latestLead: 'Newly published articles across our main information sections.',
       sourcesHeading: 'What our materials are based on',
+      sourcesLead: 'Scientific knowledge, clear explanations and practical support.',
       sourceCards: [
         { title: 'Scientific publications', description: 'Research studies, systematic reviews and evidence-based findings.' },
         { title: 'Clinical guidance', description: 'International guidelines, standards of care and professional approaches.' },
@@ -106,6 +107,7 @@ const homeV2Labels = locale === 'en'
         latestTitle: 'AutismHub-тағы жаңалықтар',
         latestLead: 'Сайттың әртүрлі бөлімдерінде жақында жарияланған мақалалар мен материалдар.',
         sourcesHeading: 'Материалдарымыз неге негізделеді',
+        sourcesLead: 'Ғылыми білім, түсінікті түсіндірмелер және практикалық қолдау.',
         sourceCards: [
           { title: 'Ғылыми жарияланымдар', description: 'Зерттеулер, жүйелі шолулар және дәлелді медицина деректері.' },
           { title: 'Клиникалық ұсынымдар', description: 'Халықаралық нұсқаулықтар, көмек көрсету стандарттары және кәсіби тәсілдер.' },
@@ -118,6 +120,7 @@ const homeV2Labels = locale === 'en'
         latestTitle: 'Новое на AutismHub',
         latestLead: 'Недавно опубликованные статьи и материалы из разных разделов платформы.',
         sourcesHeading: 'На чём основаны наши материалы',
+        sourcesLead: 'Научные знания, понятные объяснения и практическая поддержка.',
         sourceCards: [
           { title: 'Научные публикации', description: 'Исследования, систематические обзоры и данные доказательной медицины.' },
           { title: 'Клинические рекомендации', description: 'Международные руководства, стандарты помощи и профессиональные подходы.' },
@@ -300,42 +303,44 @@ const dateFormatter = new Intl.DateTimeFormat(DATE_LOCALES[locale], {
 
           <section class="home-v2__sources" aria-labelledby="home-v2-sources-title">
             <div class="container">
-              <h2 id="home-v2-sources-title">{homeV2Labels.sourcesHeading}</h2>
-              <ul class="home-v2__source-grid" aria-label={homeV2Labels.sourcesHeading}>
-                {homeV2Labels.sourceCards.map((card, index) => (
-                  <li class="home-v2__source-card">
-                    <span class="home-v2__source-icon" aria-hidden="true">
-                      {index === 0 ? (
-                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
-                          <path d="M17 8h23l11 11v33a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4Z"/>
-                          <path d="M40 8v12h11M22 29h20M22 37h20M22 45h14"/>
-                        </svg>
-                      ) : index === 1 ? (
-                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
-                          <rect x="14" y="8" width="37" height="48" rx="5"/>
-                          <path d="m21 22 3 3 5-6m5 4h10M21 36l3 3 5-6m5 4h10M21 49l3 3 5-6m5 4h10"/>
-                        </svg>
-                      ) : index === 2 ? (
-                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
-                          <path d="M32 6 52 14v17c0 12-8 21-20 27C20 52 12 43 12 31V14L32 6Z"/>
-                          <circle cx="32" cy="31" r="13"/>
-                          <path d="m25 31 5 5 10-11"/>
-                        </svg>
-                      ) : (
-                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
-                          <circle cx="32" cy="28" r="7"/>
-                          <circle cx="14" cy="35" r="6"/>
-                          <circle cx="50" cy="35" r="6"/>
-                          <path d="M20 54v-3c0-7 5-12 12-12s12 5 12 12v3M3 55v-4c0-6 4-10 11-10 3 0 6 1 8 4M61 55v-4c0-6-4-10-11-10-3 0-6 1-8 4"/>
-                          <path class="home-v2__icon-accent" d="M26 11c0-3 2-5 5-5 2 0 3 1 4 3 1-2 3-3 5-3 3 0 5 2 5 5 0 4-5 8-10 12-5-4-9-8-9-12Z"/>
-                        </svg>
-                      )}
-                    </span>
-                    <h3>{card.title}</h3>
-                    <p>{card.description}</p>
-                  </li>
-                ))}
-              </ul>
+              <div class="home-v2__source-layout">
+                <div class="home-v2__source-intro">
+                  <div class="home-v2__source-brand">
+                    <img src={`${import.meta.env.BASE_URL}brand/autism-hub-kazakhstan-mark.svg`} alt="" width="80" height="80" decoding="async" />
+                    <span>Autism Hub<br />Kazakhstan</span>
+                  </div>
+                  <h2 id="home-v2-sources-title">{homeV2Labels.sourcesHeading}</h2>
+                  <p>{homeV2Labels.sourcesLead}</p>
+                  <svg class="home-v2__source-ornament" viewBox="0 0 240 200" fill="none" aria-hidden="true" focusable="false">
+                    <defs>
+                      <g id="home-evidence-horn"><path d="M0 0 C0 -22 38 -34 54 -13 C66 4 54 22 39 22 C25 22 20 10 26 3 C31 -3 42 0 41 8 M0 0 C0 22 38 34 54 13" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+                      <g id="home-evidence-motif"><use href="#home-evidence-horn"/><use href="#home-evidence-horn" transform="scale(-1 1)"/><use href="#home-evidence-horn" transform="rotate(90)"/><use href="#home-evidence-horn" transform="rotate(270)"/><path d="M0 -10 L10 0 L0 10 L-10 0Z" fill="currentColor"/></g>
+                    </defs>
+                    <use href="#home-evidence-motif" transform="translate(132 100)"/><use href="#home-evidence-motif" transform="translate(10 100)"/><use href="#home-evidence-motif" transform="translate(132 222)"/>
+                  </svg>
+                </div>
+                <ul class="home-v2__source-grid" aria-label={homeV2Labels.sourcesHeading}>
+                  {homeV2Labels.sourceCards.map((card, index) => (
+                    <li class="home-v2__source-card">
+                      <span class="home-v2__source-icon" aria-hidden="true">
+                        {index === 0 ? (
+                          <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="47" fill="#DFEDF2"/><path d="M20 24Q35 20 47 28Q59 20 75 24V64Q59 59 47 67Q34 59 20 64Z" fill="#FCFDFE" stroke="#174B68" stroke-width="2.3"/><path d="M47 28V67M27 33Q35 31 41 35M27 41Q35 39 41 43M27 49Q35 47 41 51M54 33Q62 30 68 33M54 41Q62 38 68 41" fill="none" stroke="#174B68" stroke-width="2.1" stroke-linecap="round"/><circle cx="67" cy="63" r="12" fill="#E1B85F" stroke="#174B68" stroke-width="2.3"/><circle cx="67" cy="63" r="7.8" fill="#FFF9EA" stroke="#174B68" stroke-width="1.7"/><path d="M75.5 72L84 80" stroke="#174B68" stroke-width="4.8" stroke-linecap="round"/></svg>
+                        ) : index === 1 ? (
+                          <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="47" fill="#DFEEEB"/><rect x="26" y="23" width="44" height="58" rx="6" fill="#FCFDFE" stroke="#174B68" stroke-width="2.3"/><path d="M39 21Q39 16 44 16H52Q57 16 57 21H61V29H35V21Z" fill="#C9E0DD" stroke="#174B68" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 41L38 45L45 37M34 55L38 59L45 51M34 69L38 73L45 65M51 42H62M51 56H62M51 70H62" stroke="#174B68" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="72" r="11" fill="#E3B960" stroke="#174B68" stroke-width="2"/><path d="M67 72L71 76L77 68" fill="none" stroke="#174B68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        ) : index === 2 ? (
+                          <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="47" fill="#E4ECF5"/><path d="M48 14L74 26V46C74 63 63 75 48 82C33 75 22 63 22 46V26Z" fill="#FCFDFE" stroke="#174B68" stroke-width="2.4" stroke-linejoin="round"/><path d="M48 22L66 30V46C66 58 59 67 48 73C37 67 30 58 30 46V30Z" fill="#D9E7EE"/><circle cx="48" cy="46" r="14" fill="#FDFEFE" stroke="#174B68" stroke-width="2.2"/><path d="M41 46L46 51L55 41" fill="none" stroke="#174B68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 64L51 67L48 70L45 67Z" fill="#D6AA54"/></svg>
+                        ) : (
+                          <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="47" fill="#F1EBDD"/><g stroke="#174B68" stroke-width="2.3" stroke-linejoin="round"><circle cx="30" cy="33" r="10" fill="#FCFDFE"/><circle cx="66" cy="33" r="10" fill="#FCFDFE"/><path d="M12 69V60C12 50 20 45 30 45C40 45 47 51 47 60V69Z" fill="#CEE4E5"/><path d="M49 69V60C49 51 56 45 66 45C76 45 84 50 84 60V69Z" fill="#CEE4E5"/><circle cx="48" cy="51" r="9" fill="#FCFDFE"/><path d="M33 78V72C33 64 39 60 48 60C57 60 63 64 63 72V78Z" fill="#FCFDFE"/></g><path d="M48 25C42 21 38 16 42 13C45 10 48 13 48 15C48 13 52 10 55 13C59 16 54 21 48 25Z" fill="#E2B55A" stroke="#B88C3C" stroke-width="1.2" stroke-linejoin="round"/></svg>
+                        )}
+                      </span>
+                      <div class="home-v2__source-copy">
+                        <h3>{card.title}</h3>
+                        <p>{card.description}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
               <p class="home-v2__source-note">{copy.principlesBoundary}</p>
             </div>
           </section>

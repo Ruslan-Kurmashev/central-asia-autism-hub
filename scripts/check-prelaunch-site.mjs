@@ -96,6 +96,10 @@ for (const lang of locales) {
   check(html.includes('home-v2__hero') && html.includes('home-v2__masonry'),
     id + ': homepage hero or featured grid missing');
   check(!html.includes('home-v2__topicbar'), id + ': duplicate homepage navigation must not be rendered');
+  const evidenceSection = html.match(/<section class="home-v2__sources"[\s\S]*?<\/section>/)?.[0] ?? '';
+  check(evidenceSection.includes('home-v2__source-layout') && evidenceSection.includes('brand/autism-hub-kazakhstan-mark.svg') && evidenceSection.includes('home-v2__source-ornament'), id + ': approved branded evidence layout missing');
+  check((evidenceSection.match(/class="home-v2__source-card"/g) || []).length === 4 && (evidenceSection.match(/viewBox="0 0 96 96"/g) || []).length === 4, id + ': four original evidence illustrations required');
+  check(evidenceSection.includes('home-v2__source-note'), id + ': medical information boundary missing');
   check(html.includes('class="primary-nav"'), id + ': primary header navigation must remain');
   const heroHeading = html.match(/<h1 id="home-v2-title">([\s\S]*?)<\/h1>/)?.[1] ?? '';
   const actualHeadlineLines = [...heroHeading.matchAll(/<span class="home-v2__hero-title-line(?: home-v2__hero-title-line--supporting)?">([^<]*)<\/span>/g)]
