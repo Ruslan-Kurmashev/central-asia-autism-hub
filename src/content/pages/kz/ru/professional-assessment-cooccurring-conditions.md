@@ -2,8 +2,8 @@
 title: "Сопутствующие состояния при аутизме: что оценивать и когда направлять к врачу"
 summary: "Практическое руководство о медицинских и психических сопутствующих состояниях у аутичных детей: сон, слух, эпилепсия, питание, боль, ADHD, тревога и показания к профильной оценке."
 description: "Чек-лист клинических вопросов для специалистов: сопутствующие состояния при РАС, признаки, требующие медицинского внимания, и пределы общих обследований."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-cooccurring.svg"
-featuredImageAlt: "Авторская медицинская иллюстрация четырёх направлений оценки здоровья вокруг общего профиля потребностей ребёнка."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-cooccurring-conditions-pexels-7722680.jpg"
+featuredImageAlt: "Чёрный стетоскоп рядом с чистым листом бумаги."
 country: kz
 language: ru
 section: professionals

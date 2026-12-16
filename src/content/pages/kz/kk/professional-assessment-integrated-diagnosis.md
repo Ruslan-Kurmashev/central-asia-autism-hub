@@ -2,8 +2,8 @@
 title: "АСБ-ны кешенді клиникалық бағалау: критерийлер, мамандар және кезеңдер"
 summary: "Аутизм күдігі кезінде баланың медициналық диагностикалық бағалауын ұйымдастыру: анамнез, бақылау, медициналық тексеру, дифференциалды диагноз, команда және қорытынды шешім."
 description: "Аутизмді кешенді диагностикалау алгоритмі: әртүрлі дереккөздер, критерийлер, команда рөлі, медициналық көрсетілімдер, қорытынды және Қазақстандағы кейінгі көмек."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-clinical-integration.svg"
-featuredImageAlt: "Редакциялық схема: клиникалық мәліметтердің үш көзі ортақ диагностикалық жоспарға бірігеді."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-integrated-diagnosis-pexels-6129154.jpg"
+featuredImageAlt: "Медицина мамандары медициналық картаны бірге қарап отыр."
 country: kz
 language: kk
 section: professionals

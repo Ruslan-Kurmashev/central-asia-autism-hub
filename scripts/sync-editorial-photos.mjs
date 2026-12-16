@@ -17,6 +17,12 @@ const photos = [
   ['professional-family-cultural-language-communication-pexels-29533557.jpg', '29533557'],
   ['professional-family-conflict-communication-pexels-7176325.jpg', '7176325'],
   ['professional-guideline-appraisal-documents.jpg', '7972282'],
+  // Owner-approved assessment and diagnosis covers, batch 2 (2026-12-16).
+  ['professional-assessment-integrated-diagnosis-pexels-6129154.jpg', '6129154'],
+  ['professional-assessment-differential-pexels-5752269.jpg', '5752269'],
+  ['professional-assessment-cooccurring-conditions-pexels-7722680.jpg', '7722680'],
+  ['professional-assessment-diagnostic-report-pexels-7578814.jpg', '7578814'],
+  ['professional-assessment-reassessment-uncertainty-pexels-7446988.jpg', '7446988'],
   // Licensed research-literacy photographs, see editorial-image-sources.md
   ['research-literacy-study-process-lab-notes.jpg', '8770721'],
   ['research-literacy-study-designs-research-team.jpg', '8770730'],

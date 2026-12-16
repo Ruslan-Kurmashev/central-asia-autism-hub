@@ -2,8 +2,8 @@
 title: "Comprehensive clinical assessment of autism: criteria, professionals and stages"
 summary: "Organising medical diagnostic assessment of a child when autism is suspected: history, observation, medical examination, differential diagnosis, team and final decision."
 description: "Integrated autism diagnostic assessment: multiple sources, criteria, team roles, medical indications, reporting and further support in Kazakhstan."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-clinical-integration.svg"
-featuredImageAlt: "Editorial diagram showing three sources of clinical information converging on a common diagnostic plan."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-integrated-diagnosis-pexels-6129154.jpg"
+featuredImageAlt: "Healthcare professionals reviewing a medical chart together."
 country: kz
 language: en
 section: professionals

@@ -2,8 +2,8 @@
 title: "Аутизммен қатар жүретін жағдайлар: нені бағалау және дәрігерге қашан жолдау керек?"
 summary: "Аутист балалардағы дене және психикалық денсаулыққа қатысты қатар жүретін жағдайлар: ұйқы, есту, эпилепсия, тамақтану, ауырсыну, ADHD, мазасыздық және бейінді бағалауға көрсетілімдер."
 description: "Мамандарға арналған клиникалық сұрақтар: АСБ-мен қатар жүретін жағдайлар, медициналық назарды қажет ететін белгілер және жаппай зерттеулердің шектеулері."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-cooccurring.svg"
-featuredImageAlt: "Баланың жалпы қажеттілік бейінінің айналасында денсаулықты бағалаудың төрт бағытын көрсететін авторлық медициналық схема."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-cooccurring-conditions-pexels-7722680.jpg"
+featuredImageAlt: "Ақ қағаздың жанында жатқан қара стетоскоп."
 country: kz
 language: kk
 section: professionals
