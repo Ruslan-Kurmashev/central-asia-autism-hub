@@ -2,8 +2,8 @@
 title: "Сбор анамнеза развития и интервью с семьёй: практическое руководство для специалистов"
 summary: "Как собрать клинически полезную историю развития ребёнка при подозрении на РАС: подготовка, язык общения, раннее развитие, функциональные навыки, регресс, контекст дома и школы, документирование неопределённости."
 description: "Профессиональное интервью при оценке аутизма: 11 этапов, пример заполнения, чек-лист клинической полноты и бесплатный DOCX/PDF-бланк истории развития."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-developmental-history-pexels-5699482.jpg"
-featuredImageAlt: "Специалист беседует с собеседником и делает записи."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-developmental-history-pexels-7176322.jpg"
+featuredImageAlt: "Специалист делает записи в блокноте во время беседы."
 country: kz
 language: ru
 section: professionals

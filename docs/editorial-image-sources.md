@@ -1848,3 +1848,13 @@ The owner approved these six exact Pexels photographs for RU, KK and EN. The ori
 | `professional-assessment-ados-adi-cars-pexels-6693332.jpg` | Tara Winstead | https://www.pexels.com/photo/children-toys-on-the-wooden-table-6693332/ | A05: Generic play materials, not official ADOS-2, ADI-R or CARS-2 materials |
 | `professional-assessment-developmental-history-pexels-5699482.jpg` | Alex Green | https://www.pexels.com/photo/crop-ethnic-female-consultant-talking-to-client-and-taking-notes-5699482/ | A06: Interview and note-taking |
 | `professional-assessment-structured-observation-pexels-7269695.jpg` | kaboompics | https://www.pexels.com/photo/photograph-of-hands-placing-wooden-blocks-7269695/ | A07: Shared play with wooden blocks, not a standardized assessment |
+
+### 2026-12-16: three assessment cover replacement candidates
+
+The owner requested replacement of A06, A08 and A12 across RU, KK and EN with real stock photography. The exact candidate listings, creators, landscape dimensions and [Pexels License](https://www.pexels.com/license/) were checked on 2026-12-16. The exact JPEG previews could not be visually inspected because network DNS resolution and direct preview retrieval failed. These candidates require exact owner approval before publication. No AI-generated images are used. The photos are neutral editorial illustrations, not actual autism diagnostic procedures, endorsement or evidence of regional origin. Previous source records above are retained for history. Only cover metadata and corresponding downloader and validation entries change.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
+| --- | --- | --- | --- |
+| `professional-assessment-developmental-history-pexels-7176322.jpg` | SHVETS production | https://www.pexels.com/photo/crop-psychologist-writing-in-notebook-against-patient-7176322/ | A06: Notes and conversation, close-up |
+| `professional-assessment-integrated-diagnosis-pexels-8949861.jpg` | Kampus Production | https://www.pexels.com/photo/medical-chat-on-clipboard-and-various-medical-items-on-the-table-8949861/ | A08: Medical supplies and clipboard; source location Portugal |
+| `professional-assessment-reassessment-uncertainty-pexels-8730981.jpg` | Mikhail Nilov | https://www.pexels.com/photo/a-close-up-shot-of-people-reviewing-documents-8730981/ | A12: Collaborative document review, generic office context |

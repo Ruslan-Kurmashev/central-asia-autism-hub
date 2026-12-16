@@ -2,8 +2,8 @@
 title: "Диагностическая неопределённость при аутизме: второе мнение и повторная оценка"
 summary: "Практическое руководство для специалистов: что делать, когда после обследования РАС остаётся под вопросом, как документировать разногласия, получать дополнительную информацию, организовать второе мнение и не задерживать поддержку по потребностям."
 description: "Алгоритм клинической неопределённости, таблица оснований для второго мнения, план повторного обследования и примеры разговора с семьёй в Казахстане."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-reassessment-uncertainty-pexels-7446988.jpg"
-featuredImageAlt: "Два медицинских специалиста вместе рассматривают документ на планшете с зажимом."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-reassessment-uncertainty-pexels-8730981.jpg"
+featuredImageAlt: "Совместное изучение документов за столом, крупный план."
 country: kz
 language: ru
 section: professionals

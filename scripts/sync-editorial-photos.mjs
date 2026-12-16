@@ -9,12 +9,12 @@ import process from 'node:process';
 
 const folder = path.join(process.cwd(), 'public/images/editorial/photos');
 const photos = [
-  // Owner-approved assessment and diagnosis covers, batch 1 (2026-12-16).
+  // Assessment and diagnosis covers, batch 1 (2026-12-16).
   ['professional-assessment-screening-pexels-8413178.jpg', '8413178'],
   ['professional-assessment-selecting-tools-pexels-8250947.jpg', '8250947'],
   ['professional-assessment-mchat-practice-pexels-6497902.jpg', '6497902'],
   ['professional-assessment-ados-adi-cars-pexels-6693332.jpg', '6693332'],
-  ['professional-assessment-developmental-history-pexels-5699482.jpg', '5699482'],
+  ['professional-assessment-developmental-history-pexels-7176322.jpg', '7176322'],
   ['professional-assessment-structured-observation-pexels-7269695.jpg', '7269695'],
   // Owner-approved family communication covers (2026-12-16).
   ['professional-family-screening-results-pexels-7089044.jpg', '7089044'],
@@ -24,12 +24,12 @@ const photos = [
   ['professional-family-cultural-language-communication-pexels-29533557.jpg', '29533557'],
   ['professional-family-conflict-communication-pexels-7176325.jpg', '7176325'],
   ['professional-guideline-appraisal-documents.jpg', '7972282'],
-  // Owner-approved assessment and diagnosis covers, batch 2 (2026-12-16).
-  ['professional-assessment-integrated-diagnosis-pexels-6129154.jpg', '6129154'],
+  // Assessment and diagnosis covers, batch 2 (2026-12-16).
+  ['professional-assessment-integrated-diagnosis-pexels-8949861.jpg', '8949861'],
   ['professional-assessment-differential-pexels-5752269.jpg', '5752269'],
   ['professional-assessment-cooccurring-conditions-pexels-7722680.jpg', '7722680'],
   ['professional-assessment-diagnostic-report-pexels-7578814.jpg', '7578814'],
-  ['professional-assessment-reassessment-uncertainty-pexels-7446988.jpg', '7446988'],
+  ['professional-assessment-reassessment-uncertainty-pexels-8730981.jpg', '8730981'],
   // Licensed research-literacy photographs, see editorial-image-sources.md
   ['research-literacy-study-process-lab-notes.jpg', '8770721'],
   ['research-literacy-study-designs-research-team.jpg', '8770730'],

@@ -2,8 +2,8 @@
 title: "Аутизм кезіндегі диагностикалық белгісіздік: екінші пікір және қайта бағалау"
 summary: "Бағалаудан кейін аутизм туралы қорытынды белгісіз болған жағдайда мамандарға арналған практикалық нұсқаулық: келіспеушіліктерді құжаттау, қосымша ақпарат алу, екінші пікірді ұйымдастыру және қажеттілікке сай қолдауды кешіктірмеу."
 description: "Клиникалық белгісіздік кезіндегі әрекет алгоритмі, екінші пікірдің негіздері, қайта бағалау жоспары және Қазақстандағы отбасымен әңгімелесу мысалдары."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-reassessment-uncertainty-pexels-7446988.jpg"
-featuredImageAlt: "Екі медицина маманы қысқышы бар планшеттегі құжатты бірге қарап отыр."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-reassessment-uncertainty-pexels-8730981.jpg"
+featuredImageAlt: "Үстел басында құжаттарды бірге қарап отырған адамдардың жақыннан көрінісі."
 country: kz
 language: kk
 section: professionals
