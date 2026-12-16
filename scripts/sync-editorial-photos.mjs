@@ -9,6 +9,13 @@ import process from 'node:process';
 
 const folder = path.join(process.cwd(), 'public/images/editorial/photos');
 const photos = [
+  // Owner-approved assessment and diagnosis covers, batch 1 (2026-12-16).
+  ['professional-assessment-screening-pexels-8413178.jpg', '8413178'],
+  ['professional-assessment-selecting-tools-pexels-8250947.jpg', '8250947'],
+  ['professional-assessment-mchat-practice-pexels-6497902.jpg', '6497902'],
+  ['professional-assessment-ados-adi-cars-pexels-6693332.jpg', '6693332'],
+  ['professional-assessment-developmental-history-pexels-5699482.jpg', '5699482'],
+  ['professional-assessment-structured-observation-pexels-7269695.jpg', '7269695'],
   // Owner-approved family communication covers (2026-12-16).
   ['professional-family-screening-results-pexels-7089044.jpg', '7089044'],
   ['professional-family-shared-decisions-consent-pexels-8441782.jpg', '8441782'],

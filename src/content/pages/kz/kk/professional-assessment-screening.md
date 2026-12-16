@@ -2,8 +2,8 @@
 title: "АСБ скринингі: құралды таңдау, нәтижені түсіндіру және кейінгі әрекеттер"
 summary: "Қазақстан мамандарына арналған аутизм скринингі жөніндегі практикалық нұсқаулық: бақылау мен диагностикадан айырмашылығы, құралды таңдау, тілін және дәлдігін тексеру, нәтижеге сай әрекет ету және отбасыға келесі қадамды келісу."
 description: "Шешім кестелері, мысалдар, Follow-Up орындалуын тексеру және Қазақстандағы клиникалық жолдау ерекшеліктері бар АСБ скринингі алгоритмі."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-screening-decisions.svg"
-featuredImageAlt: "Редакциялық схема: бейтарап тексеру экраны және AutismHub түстерімен берілген кейінгі бағалаудың үш бағыты."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-screening-pexels-8413178.jpg"
+featuredImageAlt: "Маман қысқышы бар планшетке жазба түсіріп отыр."
 country: kz
 language: kk
 section: professionals

@@ -2,8 +2,8 @@
 title: "M-CHAT-R/F in professional practice: use, Follow-Up and limitations"
 summary: "How to use M-CHAT-R/F without substituting it for diagnosis: age and language version, two stages, responses to different outcomes, translation errors and accurate records."
 description: "A practical guide to M-CHAT-R/F for professionals: preparation, developer procedure, Follow-Up, clinical referral, documentation and communication with families."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-mchat-workflow.svg"
-featuredImageAlt: "Original diagram of two successive screening stages leading towards further clinical assessment."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-mchat-practice-pexels-6497902.jpg"
+featuredImageAlt: "A doctor speaking on the phone and taking notes."
 country: kz
 language: en
 section: professionals

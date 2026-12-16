@@ -2,8 +2,8 @@
 title: "Кәсіби тәжірибедегі M-CHAT-R/F: қолдану, Follow-Up және шектеулер"
 summary: "M-CHAT-R/F құралын клиникалық диагноздың орнына қолданбай пайдалану: жас және тілдік нұсқа, екі кезең, нәтижелерге сай әрекет, аударма қателері және дәл құжаттау."
 description: "Мамандарға арналған M-CHAT-R/F нұсқаулығы: дайындық, авторлық рәсім, Follow-Up, клиникалық жолдау, құжаттау және отбасымен жұмыс."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-mchat-workflow.svg"
-featuredImageAlt: "Түпнұсқа схема: екі кезекті скрининг кезеңі және кейінгі клиникалық бағалауға бағытталған көрсеткі."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-mchat-practice-pexels-6497902.jpg"
+featuredImageAlt: "Дәрігер телефонмен сөйлесіп, жазба түсіріп отыр."
 country: kz
 language: kk
 section: professionals

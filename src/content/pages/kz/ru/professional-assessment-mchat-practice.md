@@ -2,8 +2,8 @@
 title: "M-CHAT-R/F в профессиональной практике: применение, Follow-Up и ограничения"
 summary: "Как применять M-CHAT-R/F без подмены клинической диагностики: выбор возрастной и языковой версии, два этапа, действия при разных исходах, ошибки перевода и точность записи."
 description: "Практическое руководство по использованию M-CHAT-R/F для специалистов: подготовка, авторская процедура, Follow-Up, клинические направления, документация и работа с семьёй."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-mchat-workflow.svg"
-featuredImageAlt: "Оригинальная иллюстрация профессионального рабочего маршрута: две последовательные карточки проверки и стрелка к дальнейшей клинической оценке."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-mchat-practice-pexels-6497902.jpg"
+featuredImageAlt: "Врач разговаривает по телефону и делает записи."
 country: kz
 language: ru
 section: professionals

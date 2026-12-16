@@ -2,8 +2,8 @@
 title: "Аутизмді бағалау құралын қалай таңдау керек: жас, мақсат, тіл және валидтілік"
 summary: "Мамандарға арналған құрал таңдау жүйесі: скрининг пен диагностика, жас, тіл, стандарттау, психометриялық дәлдік, кәсіби өкілеттік және лицензиялар."
 description: "АСБ кезінде бағалау құралын таңдау матрицасы, кезеңдік алгоритм, клиникалық жағдайлар, сапа өлшемдері және жүктелетін салыстырмалы кесте."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-tool-selection.svg"
-featuredImageAlt: "Түпнұсқа схема: әртүрлі кәсіби бағалау құралдары, сапа өлшемдері және негізделген таңдаудың белгісі."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-selecting-tools-pexels-8250947.jpg"
+featuredImageAlt: "Үстел үстіндегі ашық қойындәптер, калькулятор және қалам."
 country: kz
 language: kk
 section: professionals

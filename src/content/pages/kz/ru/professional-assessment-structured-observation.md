@@ -2,8 +2,8 @@
 title: "Структурированное наблюдение при оценке аутизма: разные ситуации и описание поведения"
 summary: "Практическое руководство по профессиональному наблюдению ребёнка: цель, контекст, языки, доступная коммуникация, поведенческие примеры, различия дома и в школе, шаблон записи и безопасность."
 description: "Как организовать структурированное наблюдение развития при подозрении на РАС без замены ADOS-2: пошаговый маршрут, наблюдаемые факты, различия по средам и чек-листы."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-observation.svg"
-featuredImageAlt: "Авторская иллюстрация трёх различных ситуаций наблюдения и проверки полученных данных без реальных пациентов."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-structured-observation-pexels-7269695.jpg"
+featuredImageAlt: "Руки взрослого и ребёнка складывают деревянные игровые бруски."
 country: kz
 language: ru
 section: professionals

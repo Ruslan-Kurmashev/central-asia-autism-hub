@@ -1835,3 +1835,16 @@ The owner approved these six exact real Pexels photographs, including the second
 | `professional-family-communicating-autism-diagnosis-pexels-7176026.jpg` | SHVETS production | https://www.pexels.com/photo/crop-psychologist-taking-notes-during-appointment-7176026/ | C04: Writing notes during a conversation |
 | `professional-family-cultural-language-communication-pexels-29533557.jpg` | Aibek Skakov | https://www.pexels.com/photo/bookshelf-in-central-library-talgar-almaty-region-29533557/ | C05: Bookshelves at the Central Library in Talgar, Almaty Region, Kazakhstan |
 | `professional-family-conflict-communication-pexels-7176325.jpg` | SHVETS production | https://www.pexels.com/photo/crop-psychologist-supporting-patient-during-counseling-indoors-7176325/ | C06: Supportive conversation, close-up of hands |
+
+### 2026-12-16: assessment and diagnosis professional article covers, batch 1
+
+The owner approved these six exact Pexels photographs for RU, KK and EN. The original source listings and the [Pexels License](https://www.pexels.com/license/) were checked in the selection stage. The A07 listing, creator, description and free-use label were reconfirmed on 2026-12-16, but its original JPEG preview could not be opened directly. Direct local acquisition is unavailable due to DNS resolution. The established build-time downloader pins the exact IDs and validates the JPEG bytes. No diagnosis, actual clinical assessment, endorsement or geographical origin is inferred. Regional provenance is not confirmed. Prior SVGs remain available for other references. Source text, dates, evidence metadata and internal illustrations are unchanged. Final CI and rendered appearance require verification before release.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
+| --- | --- | --- | --- |
+| `professional-assessment-screening-pexels-8413178.jpg` | SHVETS production | https://www.pexels.com/photo/doctor-writing-on-a-clipboard-8413178/ | A02: Writing notes on a clipboard |
+| `professional-assessment-selecting-tools-pexels-8250947.jpg` | PNW Production | https://www.pexels.com/photo/close-up-of-an-open-notebook-calculator-and-a-pen-8250947/ | A03: Notebook and calculator for quantitative assessment |
+| `professional-assessment-mchat-practice-pexels-6497902.jpg` | Gioele Fazzeri | https://www.pexels.com/photo/lady-doctor-using-phone-while-taking-notes-6497902/ | A04: Telephone conversation and note-taking |
+| `professional-assessment-ados-adi-cars-pexels-6693332.jpg` | Tara Winstead | https://www.pexels.com/photo/children-toys-on-the-wooden-table-6693332/ | A05: Generic play materials, not official ADOS-2, ADI-R or CARS-2 materials |
+| `professional-assessment-developmental-history-pexels-5699482.jpg` | Alex Green | https://www.pexels.com/photo/crop-ethnic-female-consultant-talking-to-client-and-taking-notes-5699482/ | A06: Interview and note-taking |
+| `professional-assessment-structured-observation-pexels-7269695.jpg` | kaboompics | https://www.pexels.com/photo/photograph-of-hands-placing-wooden-blocks-7269695/ | A07: Shared play with wooden blocks, not a standardized assessment |

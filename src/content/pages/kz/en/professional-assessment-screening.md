@@ -2,8 +2,8 @@
 title: "Autism screening: selection, interpretation and follow-up"
 summary: "A practical guide for professionals in Kazakhstan on distinguishing screening from surveillance and diagnosis, choosing an instrument, checking its language and accuracy, responding to outcomes and agreeing the next step with families."
 description: "Autism screening workflow with decision tables, examples, Follow-Up completion checks and clinical referral considerations in Kazakhstan."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-screening-decisions.svg"
-featuredImageAlt: "Editorial diagram showing a neutral screening display and three diverging routes for further assessment, in AutismHub colours."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-screening-pexels-8413178.jpg"
+featuredImageAlt: "A professional writing notes on a clipboard."
 country: kz
 language: en
 section: professionals

@@ -69,6 +69,12 @@ for (const locale of ['ru', 'kk', 'en']) {
       }
       // Only explicitly selected local raster covers are allowed; validate image bytes below.
       const approvedRasterCovers = {
+        'professionals-a02': 'professional-assessment-screening-pexels-8413178.jpg',
+        'professionals-a03': 'professional-assessment-selecting-tools-pexels-8250947.jpg',
+        'professionals-a04': 'professional-assessment-mchat-practice-pexels-6497902.jpg',
+        'professionals-a05': 'professional-assessment-ados-adi-cars-pexels-6693332.jpg',
+        'professionals-a06': 'professional-assessment-developmental-history-pexels-5699482.jpg',
+        'professionals-a07': 'professional-assessment-structured-observation-pexels-7269695.jpg',
         'professionals-g01': 'professional-guideline-appraisal-documents.jpg',
         'professionals-a01': 'professional-early-referral-family-consultation.jpg',
         'professionals-c01': 'professional-family-screening-results-pexels-7089044.jpg',

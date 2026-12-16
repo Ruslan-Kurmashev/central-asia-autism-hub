@@ -2,8 +2,8 @@
 title: "Taking a developmental history and interviewing families: a practical guide for professionals"
 summary: "How to gather clinically useful developmental history when autism is suspected: preparation, language, early development, functional skills, regression, home and school context and uncertainty."
 description: "An eleven-step professional interview, worked example, completeness checklist and free DOCX/PDF developmental history template."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-developmental-history.svg"
-featuredImageAlt: "Original diagram of a clinical interview with a developmental history document, timeline and family observation cards."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-developmental-history-pexels-5699482.jpg"
+featuredImageAlt: "A consultant talking with another person and taking notes."
 country: kz
 language: en
 section: professionals

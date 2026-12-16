@@ -2,8 +2,8 @@
 title: "Скрининг РАС: выбор, интерпретация результата и дальнейшие действия"
 summary: "Практическое руководство для специалистов Казахстана по скринингу аутизма: что отличается от наблюдения и диагностики, как выбирать инструмент, проверять язык и точность, реагировать на результаты и составлять следующий шаг вместе с семьёй."
 description: "Алгоритм скрининга РАС с таблицами решений, примерами, проверкой выполнения Follow-Up и особенностями клинического направления в Казахстане."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-screening-decisions.svg"
-featuredImageAlt: "Редакционная схема: нейтральный экран обследования и три расходящихся маршрута последующей оценки, выполненные в цветах AutismHub."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-screening-pexels-8413178.jpg"
+featuredImageAlt: "Специалист делает записи на планшете с зажимом."
 country: kz
 language: ru
 section: professionals
