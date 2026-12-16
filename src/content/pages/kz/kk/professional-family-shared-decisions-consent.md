@@ -2,8 +2,8 @@
 title: "Аутист балаларды қолдауда бірлесіп шешім қабылдау және ақпараттандырылған келісім"
 summary: "Мамандарға арналған практикалық нұсқаулық: көмектің нақты нұсқаларын, қауіптер мен белгісіздікті талқылау, баланы қатыстыру, тиісті келісім алу және Қазақстанда шешімдерді құжаттандыру."
 description: "Отбасымен бірлесіп шешім қабылдау: Choice-Option-Decision алгоритмі, teach-back тәсілі, медициналық және психологиялық көмекке ақпараттандырылған келісім, деректер мен жазбаларға қатысты бөлек талаптар, алты практикалық жағдай."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-shared-decisions.svg"
-featuredImageAlt: "Түпнұсқа кәсіби иллюстрация: қолдаудың үш нұсқасы бейнеленген карточкалар келісілген шешім жазылған құжатқа тоғысады, пациенттер бейнеленбеген."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-shared-decisions-consent-pexels-8441782.jpg"
+featuredImageAlt: "Екі адам үстел басында құжаттарды талқылап отыр, біреуі жазба жасауда."
 country: kz
 language: kk
 section: professionals

@@ -426,7 +426,7 @@ for (const [locale, copy] of Object.entries(expected)) {
   if (locale === 'ru') {
     assert.ok(familyPanel.includes('href="' + c06Href + '"'), 'RU: final published C06 article missing from family directory');
     const c06 = await readFile(path.resolve('dist/kz/ru/professionals/nesoglasie-trevoga-konflikty-rabota-s-semjami/index.html'), 'utf8');
-    for (const phrase of ['Алгоритм деэскалации из восьми шагов', 'Десять ситуаций из практики', 'Шаблон: карточка сложной беседы', 'Внутренний аудит команды: чек-лист', 'professional-family-conflict-deescalation.svg', 'article-v2__sources']) {
+    for (const phrase of ['Алгоритм деэскалации из восьми шагов', 'Десять ситуаций из практики', 'Шаблон: карточка сложной беседы', 'Внутренний аудит команды: чек-лист', 'photos/professional-family-conflict-communication-pexels-7176325.jpg', 'article-v2__sources']) {
       assert.ok(c06.includes(phrase), 'C06 lacks professional content or sources: ' + phrase);
     }
     const c06Source = await readFile(path.resolve('src/content/pages/kz/ru/professional-family-conflict-communication.md'), 'utf8');
@@ -442,13 +442,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C06 missing');
     const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
     assert.ok(article.includes('article-v2__sources'), locale + ': C06 sources missing');
-    assert.ok(article.includes('professional-family-conflict-deescalation.svg'), locale + ': C06 cover missing');
+    assert.ok(article.includes('photos/professional-family-conflict-communication-pexels-7176325.jpg'), locale + ': C06 cover missing');
   }
   const c05Href = '/central-asia-autism-hub/kz/ru/professionals/kulturnye-yazykovye-osobennosti-obshcheniya-s-semiej/';
   if (locale === 'ru') {
     assert.ok(familyPanel.includes('href="' + c05Href + '"'), 'RU: C05 must link to published language and culture guide');
     const c05 = await readFile(path.resolve('dist/kz/ru/professionals/kulturnye-yazykovye-osobennosti-obshcheniya-s-semiej/index.html'), 'utf8');
-    for (const phrase of ['Алгоритм культурно и языково доступной консультации: десять шагов', 'Девять ситуаций и примеры профессионального ответа', 'Рабочая карточка языковой и социальной доступности консультации', 'professional-family-cultural-language-access.svg', 'article-v2__sources']) {
+    for (const phrase of ['Алгоритм культурно и языково доступной консультации: десять шагов', 'Девять ситуаций и примеры профессионального ответа', 'Рабочая карточка языковой и социальной доступности консультации', 'photos/professional-family-cultural-language-communication-pexels-29533557.jpg', 'article-v2__sources']) {
       assert.ok(c05.includes(phrase), 'C05 missing practical source component: ' + phrase);
     }
     const source = await readFile(path.resolve('src/content/pages/kz/ru/professional-family-cultural-language-communication.md'), 'utf8');
@@ -463,13 +463,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C05 missing');
     const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
     assert.ok(article.includes('article-v2__sources'), locale + ': C05 sources missing');
-    assert.ok(article.includes('professional-family-cultural-language-access.svg'), locale + ': C05 cover missing');
+    assert.ok(article.includes('photos/professional-family-cultural-language-communication-pexels-29533557.jpg'), locale + ': C05 cover missing');
   }
   const c04Href = '/central-asia-autism-hub/kz/ru/professionals/kak-soobshchat-seme-o-diagnoze-autizma/';
   if (locale === 'ru') {
     assert.ok(familyPanel.includes('href="' + c04Href + '"'), 'RU: C04 published article link missing');
     const c04 = await readFile(path.resolve('dist/kz/ru/professionals/kak-soobshchat-seme-o-diagnoze-autizma/index.html'), 'utf8');
-    for (const phrase of ['Алгоритм сообщения диагноза: восемь шагов', 'Шесть профессиональных сценариев', 'Письменный отчёт: что проверить', 'Карточка итоговой беседы', 'professional-family-diagnosis-conversation.svg', 'article-v2__sources']) {
+    for (const phrase of ['Алгоритм сообщения диагноза: восемь шагов', 'Шесть профессиональных сценариев', 'Письменный отчёт: что проверить', 'Карточка итоговой беседы', 'photos/professional-family-communicating-autism-diagnosis-pexels-7176026.jpg', 'article-v2__sources']) {
       assert.ok(c04.includes(phrase), 'C04 missing professional guide component: ' + phrase);
     }
     const source = await readFile(path.resolve('src/content/pages/kz/ru/professional-family-communicating-autism-diagnosis.md'), 'utf8');
@@ -484,13 +484,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C04 missing');
     const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
     assert.ok(article.includes('article-v2__sources'), locale + ': C04 sources missing');
-    assert.ok(article.includes('professional-family-diagnosis-conversation.svg'), locale + ': C04 cover missing');
+    assert.ok(article.includes('photos/professional-family-communicating-autism-diagnosis-pexels-7176026.jpg'), locale + ': C04 cover missing');
   }
   const c03Href = '/central-asia-autism-hub/kz/ru/professionals/peredacha-informacii-semya-medicina-shkola/';
   if (locale === 'ru') {
     assert.ok(familyPanel.includes('href="' + c03Href + '"'), 'RU: C03 must link to its published canonical URL');
     const c03 = await readFile(path.resolve('dist/kz/ru/professionals/peredacha-informacii-semya-medicina-shkola/index.html'), 'utf8');
-    for (const phrase of ['Алгоритм обмена информацией из восьми шагов', 'краткое функциональное резюме для школы', 'professional-family-information-sharing.svg', 'article-v2__sources']) {
+    for (const phrase of ['Алгоритм обмена информацией из восьми шагов', 'краткое функциональное резюме для школы', 'photos/professional-family-information-sharing-pexels-4792285.jpg', 'article-v2__sources']) {
       assert.ok(c03.includes(phrase), 'C03 lacks practice/source component: ' + phrase);
     }
     const c03Source = await readFile(path.resolve('src/content/pages/kz/ru/professional-family-information-sharing.md'), 'utf8');
@@ -505,13 +505,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C03 missing');
     const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
     assert.ok(article.includes('article-v2__sources'), locale + ': C03 sources missing');
-    assert.ok(article.includes('professional-family-information-sharing.svg'), locale + ': C03 cover missing');
+    assert.ok(article.includes('photos/professional-family-information-sharing-pexels-4792285.jpg'), locale + ': C03 cover missing');
   }
   const c02Href = '/central-asia-autism-hub/kz/ru/professionals/sovmestnye-resheniya-informirovannoe-soglasie-autizm/';
   if (locale === 'ru') {
     assert.ok(familyPanel.includes('href="' + c02Href + '"'), 'RU: C02 must link to published canonical article');
     const c02 = await readFile(path.resolve('dist/kz/ru/professionals/sovmestnye-resheniya-informirovannoe-soglasie-autizm/index.html'), 'utf8');
-    for (const phrase of ['Алгоритм из шести шагов', 'Шесть практических ситуаций', 'Карточка совместного решения', 'professional-family-shared-decisions.svg', 'article-v2__sources']) {
+    for (const phrase of ['Алгоритм из шести шагов', 'Шесть практических ситуаций', 'Карточка совместного решения', 'photos/professional-family-shared-decisions-consent-pexels-8441782.jpg', 'article-v2__sources']) {
       assert.ok(c02.includes(phrase), 'C02 article lacks practical component: ' + phrase);
     }
     const c02Source = await readFile(path.resolve('src/content/pages/kz/ru/professional-family-shared-decisions-consent.md'), 'utf8');
@@ -525,13 +525,13 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C02 missing');
     const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
     assert.ok(article.includes('article-v2__sources'), locale + ': C02 sources missing');
-    assert.ok(article.includes('professional-family-shared-decisions.svg'), locale + ': C02 cover missing');
+    assert.ok(article.includes('photos/professional-family-shared-decisions-consent-pexels-8441782.jpg'), locale + ': C02 cover missing');
   }
   const c01Href = '/central-asia-autism-hub/kz/ru/professionals/kak-obsuzhdat-rezultaty-skrininga-s-semiej/';
   if (locale === 'ru') {
     assert.ok(familyPanel.includes('href="' + c01Href + '"'), 'RU: published C01 article must link to canonical URL');
     const c01 = await readFile(path.resolve('dist/kz/ru/professionals/kak-obsuzhdat-rezultaty-skrininga-s-semiej/index.html'), 'utf8');
-    for (const phrase of ['Алгоритм разговора из семи шагов', 'Шаблон: письменный итог встречи для семьи', 'professional-family-screening-conversation.svg', 'article-v2__sources']) {
+    for (const phrase of ['Алгоритм разговора из семи шагов', 'Шаблон: письменный итог встречи для семьи', 'photos/professional-family-screening-results-pexels-7089044.jpg', 'article-v2__sources']) {
       assert.ok(c01.includes(phrase), 'C01 article lacks practical component: ' + phrase);
     }
   } else {
@@ -541,7 +541,7 @@ for (const [locale, copy] of Object.entries(expected)) {
     assert.ok(familyPanel.includes('href="' + href + '"'), locale + ': localized C01 missing');
     const article = await readFile(path.resolve('dist/kz', locale, 'professionals', slug, 'index.html'), 'utf8');
     assert.ok(article.includes('article-v2__sources'), locale + ': C01 sources missing');
-    assert.ok(article.includes('professional-family-screening-conversation.svg'), locale + ': C01 cover missing');
+    assert.ok(article.includes('photos/professional-family-screening-results-pexels-7089044.jpg'), locale + ': C01 cover missing');
   }
   const internationalCountries = {
     uk: ['nice-cg128', 'nice-cg170', 'nice-cg142'],

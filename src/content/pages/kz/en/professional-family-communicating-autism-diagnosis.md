@@ -2,8 +2,8 @@
 title: "Communicating an autism diagnosis to families: a practical workflow for professionals"
 summary: "How to discuss a confirmed, unconfirmed or uncertain ASD diagnosis: preparing the appointment, communicating clearly, explaining the basis of the conclusion, answering difficult questions, providing a written report and planning next steps."
 description: "AutismHub professional guide to communicating an autism diagnosis: an eight-step conversation workflow, example phrases, six clinical scenarios, a report checklist, child participation, follow-up and applicability in Kazakhstan."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-family-diagnosis-conversation.svg"
-featuredImageAlt: "Neutral illustration of a professional report with separate sections for strengths and needs, a conversation and clear next steps."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-family-communicating-autism-diagnosis-pexels-7176026.jpg"
+featuredImageAlt: "A professional writes notes on a clipboard during a conversation."
 country: kz
 language: en
 section: professionals
