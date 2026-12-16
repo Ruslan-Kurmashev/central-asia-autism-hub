@@ -2,8 +2,8 @@
 title: "РАС и другие состояния: как организовать дифференциальную клиническую оценку"
 summary: "Практическое руководство по дифференциальной оценке признаков аутизма с учётом слуха, зрения, языка, интеллектуального развития, ADHD, тревоги, последствий среды и неврологических симптомов."
 description: "Матрица дифференциальной оценки при аутизме, красные флаги и вопросы для врача, примеры клинических расхождений и пределы диагностических инструментов."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-differential.svg"
-featuredImageAlt: "Оригинальная профессиональная иллюстрация нескольких диагностических ветвей и обоснованного решения."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-differential-pexels-5752269.jpg"
+featuredImageAlt: "Фороптер, оборудование для проверки зрения в кабинете оптометриста."
 country: kz
 language: ru
 section: professionals

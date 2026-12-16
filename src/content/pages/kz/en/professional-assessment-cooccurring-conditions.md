@@ -2,8 +2,8 @@
 title: "Co-occurring conditions in autism: what to assess and when to refer for medical care"
 summary: "Practical guide to physical and mental health conditions in autistic children, including sleep, hearing, epilepsy, nutrition, pain, ADHD, anxiety and indications for specialist assessment."
 description: "Clinical questions for professionals: co-occurring conditions in autism, signs requiring medical attention and limits of routine investigations."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-cooccurring.svg"
-featuredImageAlt: "Original medical diagram of four areas of health assessment around a child’s overall needs profile."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-cooccurring-conditions-pexels-7722680.jpg"
+featuredImageAlt: "A black stethoscope next to a blank sheet of paper."
 country: kz
 language: en
 section: professionals

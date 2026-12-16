@@ -2,8 +2,8 @@
 title: "Autism and other conditions: organising differential clinical assessment"
 summary: "Practical differential assessment of autism-related characteristics, considering hearing, vision, language, intellectual development, ADHD, anxiety, environmental factors and neurological symptoms."
 description: "Differential assessment matrix, signs requiring medical attention, clinical discrepancies and limits of diagnostic instruments."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-differential.svg"
-featuredImageAlt: "Original professional illustration of several diagnostic branches converging on a reasoned decision."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-differential-pexels-5752269.jpg"
+featuredImageAlt: "A phoropter used for checking eyesight in an optometry clinic."
 country: kz
 language: en
 section: professionals

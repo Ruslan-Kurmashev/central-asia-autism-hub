@@ -2,8 +2,8 @@
 title: "АСБ және басқа жағдайлар: дифференциалдық клиникалық бағалауды ұйымдастыру"
 summary: "Есту, көру, тіл, зияткерлік даму, ADHD, мазасыздық, орта ықпалы мен неврологиялық белгілерді ескеріп, аутизм ерекшеліктерін дифференциалдық бағалауға арналған практикалық нұсқаулық."
 description: "Дифференциалдық бағалау матрицасы, дәрігер назарын қажет ететін белгілер, клиникалық қайшылық мысалдары және диагностикалық құралдардың шектеулері."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-differential.svg"
-featuredImageAlt: "Бірнеше диагностикалық бағыттың негізделген шешімге келуін бейнелейтін авторлық кәсіби иллюстрация."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-differential-pexels-5752269.jpg"
+featuredImageAlt: "Көру қабілетін тексеруге арналған фороптер құралы."
 country: kz
 language: kk
 section: professionals

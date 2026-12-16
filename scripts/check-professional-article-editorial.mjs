@@ -83,6 +83,11 @@ for (const locale of ['ru', 'kk', 'en']) {
         'professionals-c04': 'professional-family-communicating-autism-diagnosis-pexels-7176026.jpg',
         'professionals-c05': 'professional-family-cultural-language-communication-pexels-29533557.jpg',
         'professionals-c06': 'professional-family-conflict-communication-pexels-7176325.jpg',
+        'professionals-a08': 'professional-assessment-integrated-diagnosis-pexels-6129154.jpg',
+        'professionals-a09': 'professional-assessment-differential-pexels-5752269.jpg',
+        'professionals-a10': 'professional-assessment-cooccurring-conditions-pexels-7722680.jpg',
+        'professionals-a11': 'professional-assessment-diagnostic-report-pexels-7578814.jpg',
+        'professionals-a12': 'professional-assessment-reassessment-uncertainty-pexels-7446988.jpg',
       };
       const approvedFilename = approvedRasterCovers[key];
       const approvedRaster = Boolean(approvedFilename) &&

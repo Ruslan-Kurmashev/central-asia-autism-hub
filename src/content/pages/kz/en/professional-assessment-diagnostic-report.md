@@ -2,8 +2,8 @@
 title: "Preparing a diagnostic report after an autism assessment"
 summary: "A practical guide to written reports after comprehensive assessment: clinical reasoning, sources, diagnostic uncertainty, the child's strengths and needs, recommendations, confidentiality and feedback to the family."
 description: "Structure of a professional autism diagnostic report, with essential content areas, examples of appropriate wording, consent checks and a quality checklist."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-assessment-report.svg"
-featuredImageAlt: "Original illustration of a clinical document with sections, completeness checks and an agreed conclusion, without personal data."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-diagnostic-report-pexels-7578814.jpg"
+featuredImageAlt: "A doctor completing a patient's medical record."
 country: kz
 language: en
 section: professionals
