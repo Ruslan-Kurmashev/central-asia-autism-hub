@@ -73,7 +73,7 @@ for (const locale of ['ru', 'kk', 'en']) {
         'professionals-a03': 'professional-assessment-selecting-tools-pexels-8250947.jpg',
         'professionals-a04': 'professional-assessment-mchat-practice-pexels-6497902.jpg',
         'professionals-a05': 'professional-assessment-ados-adi-cars-pexels-6693332.jpg',
-        'professionals-a06': 'professional-assessment-developmental-history-pexels-5699482.jpg',
+        'professionals-a06': 'professional-assessment-developmental-history-pexels-4195330.jpg',
         'professionals-a07': 'professional-assessment-structured-observation-pexels-7269695.jpg',
         'professionals-g01': 'professional-guideline-appraisal-documents.jpg',
         'professionals-a01': 'professional-early-referral-family-consultation.jpg',
@@ -83,11 +83,11 @@ for (const locale of ['ru', 'kk', 'en']) {
         'professionals-c04': 'professional-family-communicating-autism-diagnosis-pexels-7176026.jpg',
         'professionals-c05': 'professional-family-cultural-language-communication-pexels-29533557.jpg',
         'professionals-c06': 'professional-family-conflict-communication-pexels-7176325.jpg',
-        'professionals-a08': 'professional-assessment-integrated-diagnosis-pexels-6129154.jpg',
+        'professionals-a08': 'professional-assessment-integrated-diagnosis-pexels-8949861.jpg',
         'professionals-a09': 'professional-assessment-differential-pexels-5752269.jpg',
         'professionals-a10': 'professional-assessment-cooccurring-conditions-pexels-7722680.jpg',
         'professionals-a11': 'professional-assessment-diagnostic-report-pexels-7578814.jpg',
-        'professionals-a12': 'professional-assessment-reassessment-uncertainty-pexels-7446988.jpg',
+        'professionals-a12': 'professional-assessment-reassessment-uncertainty-pexels-7947665.jpg',
       };
       const approvedFilename = approvedRasterCovers[key];
       const approvedRaster = Boolean(approvedFilename) &&

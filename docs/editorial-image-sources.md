@@ -1848,3 +1848,13 @@ The owner approved these six exact Pexels photographs for RU, KK and EN. The ori
 | `professional-assessment-ados-adi-cars-pexels-6693332.jpg` | Tara Winstead | https://www.pexels.com/photo/children-toys-on-the-wooden-table-6693332/ | A05: Generic play materials, not official ADOS-2, ADI-R or CARS-2 materials |
 | `professional-assessment-developmental-history-pexels-5699482.jpg` | Alex Green | https://www.pexels.com/photo/crop-ethnic-female-consultant-talking-to-client-and-taking-notes-5699482/ | A06: Interview and note-taking |
 | `professional-assessment-structured-observation-pexels-7269695.jpg` | kaboompics | https://www.pexels.com/photo/photograph-of-hands-placing-wooden-blocks-7269695/ | A07: Shared play with wooden blocks, not a standardized assessment |
+
+### 2026-12-16: three assessment cover replacements
+
+The owner explicitly requested selection and immediate publication of replacement stock covers for A06, A08 and A12 in RU, KK and EN. Three neutral object-based photographs were selected in accordance with the regional photography standard. The exact provider listings, photographer names, landscape dimensions (6720 x 4480, 6016 x 4016, 6720 x 4480 respectively), descriptions and [Pexels License](https://www.pexels.com/license/) were verified on 2026-12-16. Exact JPEG previews could not be independently retrieved for visual inspection; CI must verify download and rendering. No AI-generated images are used. The photos are editorial illustrations of note-taking, healthcare materials and document review, not actual diagnostic procedures. No regional provenance is claimed. Historical source entries remain above. Only cover metadata and corresponding downloader and validation entries change.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
+| --- | --- | --- | --- |
+| `professional-assessment-developmental-history-pexels-4195330.jpg` | kaboompics | https://www.pexels.com/photo/opened-notebook-and-silver-pen-4195330/ | A06: Open notebook and silver pen, note-taking materials |
+| `professional-assessment-integrated-diagnosis-pexels-8949861.jpg` | Kampus Production | https://www.pexels.com/photo/medical-chat-on-clipboard-and-various-medical-items-on-the-table-8949861/ | A08: Medical supplies and clipboard; provider location Portugal |
+| `professional-assessment-reassessment-uncertainty-pexels-7947665.jpg` | RDNE Stock project | https://www.pexels.com/photo/magnifying-glass-on-white-paper-7947665/ | A12: Open book, magnifying glass and documents; review of information |

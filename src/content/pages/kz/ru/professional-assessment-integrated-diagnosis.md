@@ -2,8 +2,8 @@
 title: "Комплексная клиническая оценка РАС: критерии, специалисты и этапы"
 summary: "Как организовать медицинскую диагностическую оценку ребёнка при подозрении на аутизм: анамнез, наблюдение, медицинский осмотр, дифференциальный диагноз, команда и итоговое решение."
 description: "Алгоритм интегрированной диагностики аутизма: данные разных источников, критерии, роль команды, медицинские показания, заключение и дальнейшая помощь в Казахстане."
-featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-integrated-diagnosis-pexels-6129154.jpg"
-featuredImageAlt: "Медицинские специалисты вместе изучают медицинскую карту."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-assessment-integrated-diagnosis-pexels-8949861.jpg"
+featuredImageAlt: "Медицинские принадлежности и планшет с документами на столе."
 country: kz
 language: ru
 section: professionals
