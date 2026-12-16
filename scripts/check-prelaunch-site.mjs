@@ -231,12 +231,12 @@ for (const lang of locales) {
   }
   if (lang === 'ru') {
     const toolComparisonCard = cards.find(card => card.includes('/ados-2-adi-r-cars-2-vozmozhnosti-ogranicheniya/'));
-    if (toolComparisonCard) check(toolComparisonCard.includes('professional-assessment-ados-adi-cars.svg'),
-      id + ': ADOS-2/ADI-R/CARS-2 latest card must display the verified original non-AI assessment SVG');
+    if (toolComparisonCard) check(toolComparisonCard.includes('professional-assessment-ados-adi-cars-pexels-6693332.jpg'),
+      id + ': ADOS-2/ADI-R/CARS-2 latest card must display the owner-approved Pexels photograph');
     const toolComparisonPage = await readFile(
       path.join(dist, 'kz', lang, 'professionals', 'ados-2-adi-r-cars-2-vozmozhnosti-ogranicheniya', 'index.html'), 'utf8');
-    check(toolComparisonPage.includes('professional-assessment-ados-adi-cars.svg'),
-      id + ': ADOS-2/ADI-R/CARS-2 article hero must display the verified original non-AI assessment SVG');
+    check(toolComparisonPage.includes('professional-assessment-ados-adi-cars-pexels-6693332.jpg'),
+      id + ': ADOS-2/ADI-R/CARS-2 article hero must display the owner-approved Pexels photograph');
   }
   if (lang === 'ru') {
     const referralCard = cards.find(card => card.includes('rannee-vyyavlenie-autizma-marshrut-specialista'));

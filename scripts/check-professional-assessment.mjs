@@ -41,7 +41,7 @@ for(const locale of ['ru','kk','en']) {
           const url=base+'/kz/'+locale+'/professionals/'+slug+'/';
           assert.ok(stage.includes('href="'+url+'"'),locale+': localized early identification guide missing '+slug);
           const article=await readFile(path.resolve('dist/kz',locale,'professionals',slug,'index.html'),'utf8');
-          const cover=index===0?'professional-early-referral-family-consultation.jpg':'professional-assessment-screening-decisions.svg';
+          const cover=index===0?'professional-early-referral-family-consultation.jpg':'professional-assessment-screening-pexels-8413178.jpg';
           for(const marker of [cover,'article-v2__sources'])assert.ok(article.includes(marker),locale+': missing article component '+marker);
           assert.ok(article.includes('diagnostic-instrument-comparison-'+locale+'.pdf'),locale+': localized comparison link missing');
           if(index===0)for(const file of ['early-detection-pathway-'+locale+'.pdf','developmental-history-template-'+locale+'.docx','developmental-history-template-'+locale+'.pdf'])assert.ok(article.includes(file),locale+': localized download link missing '+file);
@@ -71,12 +71,12 @@ for(const locale of ['ru','kk','en']) {
   }
 }
 const publishedGuides=[
-  {key:'a02', group:'early-identification', slug:'skrining-autizma-vybor-rezultat-deystviya', cover:'professional-assessment-screening-decisions.svg', heading:'Девять шагов организации качественного скрининга'},
-  {key:'a03', group:'instruments', slug:'vybor-instrumenta-ocenki-autizma-vozrast-yazyk-validnost', cover:'professional-assessment-tool-selection.svg', heading:'Матрица восьми критериев выбора'},
-  {key:'a04', group:'instruments', slug:'m-chat-r-f-primenenie-follow-up-ogranicheniya', cover:'professional-assessment-mchat-workflow.svg', heading:'Второй этап Follow-Up'},
-  {key:'a05', group:'instruments', slug:'ados-2-adi-r-cars-2-vozmozhnosti-ogranicheniya', cover:'professional-assessment-ados-adi-cars.svg', heading:'Матрица пригодности метода'},
-  {key:'a06', group:'comprehensive-assessment', slug:'sbor-anamneza-razvitiya-intervyu-s-semjej', cover:'professional-assessment-developmental-history.svg', heading:'Алгоритм интервью из одиннадцати шагов'},
-  {key:'a07', group:'comprehensive-assessment', slug:'strukturirovannoe-nablyudenie-autizm-raznye-situacii', cover:'professional-assessment-observation.svg', heading:'Шесть этапов наблюдения'},
+  {key:'a02', group:'early-identification', slug:'skrining-autizma-vybor-rezultat-deystviya', cover:'professional-assessment-screening-pexels-8413178.jpg', heading:'Девять шагов организации качественного скрининга'},
+  {key:'a03', group:'instruments', slug:'vybor-instrumenta-ocenki-autizma-vozrast-yazyk-validnost', cover:'professional-assessment-selecting-tools-pexels-8250947.jpg', heading:'Матрица восьми критериев выбора'},
+  {key:'a04', group:'instruments', slug:'m-chat-r-f-primenenie-follow-up-ogranicheniya', cover:'professional-assessment-mchat-practice-pexels-6497902.jpg', heading:'Второй этап Follow-Up'},
+  {key:'a05', group:'instruments', slug:'ados-2-adi-r-cars-2-vozmozhnosti-ogranicheniya', cover:'professional-assessment-ados-adi-cars-pexels-6693332.jpg', heading:'Матрица пригодности метода'},
+  {key:'a06', group:'comprehensive-assessment', slug:'sbor-anamneza-razvitiya-intervyu-s-semjej', cover:'professional-assessment-developmental-history-pexels-5699482.jpg', heading:'Алгоритм интервью из одиннадцати шагов'},
+  {key:'a07', group:'comprehensive-assessment', slug:'strukturirovannoe-nablyudenie-autizm-raznye-situacii', cover:'professional-assessment-structured-observation-pexels-7269695.jpg', heading:'Шесть этапов наблюдения'},
   {key:'a08', group:'comprehensive-assessment', slug:'kompleksnaya-klinicheskaya-ocenka-autizma-etapy', cover:'professional-assessment-clinical-integration.svg', heading:'Семь основных компонентов'},
   {key:'a09', group:'differential-assessment', slug:'differencialnaya-diagnostika-autizma-drugie-sostoyaniya', cover:'professional-assessment-differential.svg', heading:'Шесть шагов клинического рассмотрения'},
   {key:'a10', group:'differential-assessment', slug:'soputstvuyushchie-sostoyaniya-pri-autizme-ocenka', cover:'professional-assessment-cooccurring.svg', heading:'Карта основных направлений оценки'},
