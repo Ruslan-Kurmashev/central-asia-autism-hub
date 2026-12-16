@@ -2,8 +2,8 @@
 title: 'Сыныпта және қабылдауда ортаны бейімдеу: қолжетімді әрі қауіпсіз жағдайларды ұйымдастыру'
 summary: 'Аутизмі бар балаға немесе ересек адамға кедергілерді анықтап, қолжетімді орта құру: жарық, шу, күту, тіл, AAC, болжамдылық, көрнекі жоспарлар және әл-ауқат мониторингі.'
 description: Сыныпта, клиникада және қызмет көрсету орындарында сенсорлық және ұйымдастырушылық бейімдеулер бойынша кәсіби нұсқаулық, кестелер, оқу мысалдары және жүктелетін PDF/DOCX орта аудиті.
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-environment-access.svg
-featuredImageAlt: 'Үй-жайды бейімдеудің бейтарап сызбасы: бәсең жарық, тыныш аймақ, түсінікті кесте және қолжетімді коммуникация.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-environment-access-pexels-8423439.jpg
+featuredImageAlt: "Ақ үстелдері, қызыл орындықтары және үлкен терезелері бар бос оқу сыныбы."
 country: kz
 language: kk
 section: professionals

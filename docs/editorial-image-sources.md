@@ -1894,3 +1894,15 @@ The owner explicitly approved these exact three Pexels photographs for H01-H03 i
 | `professional-ethics-clinical-risks-pexels-31837694.jpg` | Marta Branco | https://www.pexels.com/photo/comprehensive-first-aid-kit-with-medical-supplies-31837694/ | H01: First aid supplies, clinical safety illustration; not a treatment recommendation |
 | `professional-ethics-rights-autonomy-pexels-8112201.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/themis-sculpture-with-libra-8112201/ | H02: Lady Justice figurine, symbol of rights and fairness |
 | `professional-ethics-privacy-digital-ai-pexels-211151.jpg` | Fernando Arcos | https://www.pexels.com/photo/white-caution-cone-on-keyboard-211151/ | H03: Miniature caution cone on keyboard, digital safety illustration |
+
+### 2026-12-16: owner-approved professional practice-tool covers
+
+The owner approved all five exact photographs for G03 and T01-T04 in RU, KK and EN. Original image previews, source listings and licenses inspected on 2026-12-16. Four Pexels photographs are licensed under the [Pexels License](https://www.pexels.com/license/) and downloaded at the existing display size. The T02 photograph is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), credited to Poule (English Wikipedia), titled Communication book. The original JPEG (3067 x 1959, 1762367 bytes, SHA-1 c4427e6b2b87be5919203ce098e87f592a3142fd) is retrieved from the pinned Commons original URL and verified at build time without modification; responsive display cropping is disclosed in the visible credit on all three T02 pages. Any adapted image remains CC BY-SA 3.0. The image is an example of a communication book, not a standardized tool or recommended vocabulary. All other photos are illustrative, not claims about local provenance or clinical effectiveness. Original SVGs, content, dates and translations retained except the required image credit.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | License | Editorial role |
+| --- | --- | --- | --- | --- |
+| `professional-tools-family-referral-pexels-16859955.jpg` | Skills Media | https://www.pexels.com/photo/empty-conference-room-with-chairs-and-table-16859955/ | Pexels | G03: Team meeting room |
+| `professional-tools-individual-support-plan-pexels-5706225.jpg` | www.kaboompics.com (Karola G) | https://www.pexels.com/photo/weekly-planner-next-to-a-black-pen-5706225/ | Pexels | T01: Weekly planner and pen |
+| `professional-tools-aac-feature-matching-commons-communication-book.jpg` | Poule (English Wikipedia) | https://commons.wikimedia.org/wiki/File:Communication_book.jpg | CC BY-SA 3.0 | T02: Communication book with food pictures and English labels |
+| `professional-tools-structured-fba-pexels-364671.jpg` | freestocks.org | https://www.pexels.com/photo/square-white-analog-desk-c-lock-364671/ | Pexels | T03: Clock and notes for time-based observation |
+| `professional-tools-environment-access-pexels-8423439.jpg` | Pavel Danilyuk | https://www.pexels.com/photo/desks-and-chairs-in-a-classroom-8423439/ | Pexels | T04: Organized classroom environment |

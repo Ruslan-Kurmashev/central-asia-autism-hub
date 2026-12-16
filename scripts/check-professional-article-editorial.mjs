@@ -69,6 +69,11 @@ for (const locale of ['ru', 'kk', 'en']) {
       }
       // Only explicitly selected local raster covers are allowed; validate image bytes below.
       const approvedRasterCovers = {
+        'professionals-g03': 'professional-tools-family-referral-pexels-16859955.jpg',
+        'professionals-t01': 'professional-tools-individual-support-plan-pexels-5706225.jpg',
+        'professionals-t02': 'professional-tools-aac-feature-matching-commons-communication-book.jpg',
+        'professionals-t03': 'professional-tools-structured-fba-pexels-364671.jpg',
+        'professionals-t04': 'professional-tools-environment-access-pexels-8423439.jpg',
         'professionals-h01': 'professional-ethics-clinical-risks-pexels-31837694.jpg',
         'professionals-h02': 'professional-ethics-rights-autonomy-pexels-8112201.jpg',
         'professionals-h03': 'professional-ethics-privacy-digital-ai-pexels-211151.jpg',

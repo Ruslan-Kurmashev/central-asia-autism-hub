@@ -2,8 +2,8 @@
 title: Interdisciplinary collaboration and family referral pathways in autism
 summary: How doctors, teachers, psychologists, speech and language therapists, AAC professionals and families can coordinate responsibilities, information exchange, referrals, feedback and review.
 description: A detailed guide to interagency coordination, professional roles, case transfer, waiting periods and an editable pathway map.
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-family-pathway.svg
-featuredImageAlt: 'An original diagram of a coordinated family pathway: one coordinator, several independent services and a closed feedback loop.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-family-referral-pexels-16859955.jpg
+featuredImageAlt: "An empty conference room with a large table and rows of chairs."
 country: kz
 language: en
 section: professionals

@@ -2,8 +2,8 @@
 title: 'AAC бағалау: коммуникация құралын қалай таңдап, оның пайдасын өлшеуге болады?'
 summary: 'Қосымша және баламалы коммуникацияны бағалау: қажеттіліктер мен қалаулар, функционалдық сөздік, құрылғы мүмкіндіктерін сәйкестендіру, сынақ мерзімі, серіктестерді оқыту және қатысу мониторингі.'
 description: 'Логопедтерге, педагогтерге және қолдау командаларына: AAC feature matching, хабарламаларға қолжетімділік, IQ немесе сөйлеу бойынша алдын ала талаптардың болмауы, табиғи коммуникациялық функциялар және PDF/DOCX жұмыс хаттамасы.'
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-aac-selection.svg
-featuredImageAlt: 'Коммуникацияны таңдау сызбасы: ойды білдірудің қолжетімді тәсілдері, адамның бейіні және сынап қолдану мен қайта қарау циклі.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-aac-feature-matching-commons-communication-book.jpg
+featuredImageAlt: "Тағамдардың суреттері мен ағылшын тіліндегі атаулары бар ашық коммуникациялық кітап."
 country: kz
 language: kk
 section: professionals
@@ -64,6 +64,8 @@ sources:
     note: "Қазақ тіліндегі ресми мәтін. 8-12, 14-16-баптар: келісім және ерекшеліктер, құпиялылық, сақтау және трансшекаралық беру."
     accessedAt: 2026-12-14
 ---
+
+Мұқаба фотосы: [Communication book](https://commons.wikimedia.org/wiki/File:Communication_book.jpg), Poule (English Wikipedia), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Түпнұсқа файл өзгертілмеген, көрсету кезінде кадрланады.
 
 **Жұмыс бланкін жүктеу:** [Басып шығаруға арналған PDF](/central-asia-autism-hub/downloads/practice/aac-feature-matching-kk.pdf) · [Өңделетін DOCX](/central-asia-autism-hub/downloads/practice/aac-feature-matching-kk.docx). Бұл коммуникациялық қажеттіліктер мен мүмкіндіктерді салыстыруға арналған бланк, клиникалық тест емес.
 

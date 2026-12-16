@@ -2,8 +2,8 @@
 title: 'Structured observation and functional behaviour assessment (FBA): a professional process'
 summary: How to describe behaviour without labels, use ABC records, account for health and sensory environment, formulate a testable functional hypothesis and plan safe support.
 description: 'A detailed FBA and ABC guide: definitions, baseline frequency and conditions, data collection, alternative hypotheses, team review, functional communication and original observation forms.'
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-fba-observation.svg
-featuredImageAlt: 'Observation analysis diagram: context before an event, observable action and subsequent events, with alternative hypotheses and data review.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-structured-fba-pexels-364671.jpg
+featuredImageAlt: "A desk clock, notebook, pen and smartphone on a white surface."
 country: kz
 language: en
 section: professionals

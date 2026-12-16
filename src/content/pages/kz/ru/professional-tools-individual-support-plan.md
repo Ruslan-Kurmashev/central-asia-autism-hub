@@ -2,8 +2,8 @@
 title: "Индивидуальный план поддержки аутичного человека: цели, измерение результатов и пересмотр"
 summary: "Как построить индивидуальный план поддержки с участием аутичного человека и семьи: функциональные цели, исходный уровень, SMART, измерение участия, ответственность, перенос навыков и пересмотр."
 description: "Развёрнутое руководство для специалистов Казахстана по индивидуальным планам поддержки: ICF, SMART и Goal Attainment Scaling как ориентиры, мониторинг, риски, координация и бланк PDF/DOCX."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-tools-support-plan.svg"
-featuredImageAlt: "Авторская нейтральная схема индивидуального плана: значимая цель, исходная точка, согласованные действия и мониторинг с обратной связью."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-tools-individual-support-plan-pexels-5706225.jpg"
+featuredImageAlt: "Бумажный еженедельный планировщик и чёрная ручка на белом столе."
 country: kz
 language: ru
 section: professionals

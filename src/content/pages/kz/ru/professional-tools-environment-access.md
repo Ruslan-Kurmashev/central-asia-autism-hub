@@ -2,8 +2,8 @@
 title: "Адаптации среды в классе и на приёме: организация доступных и безопасных условий"
 summary: "Как выявлять барьеры и создавать доступную среду для аутичного ребёнка или взрослого: свет, шум, ожидание, язык, AAC, предсказуемость, визуальные планы и мониторинг благополучия."
 description: "Полное профессиональное руководство по сенсорным и организационным адаптациям в классе, клинике и сервисе, с таблицами, учебными примерами и скачиваемым аудитом среды PDF/DOCX."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-tools-environment-access.svg"
-featuredImageAlt: "Нейтральная схема адаптации помещения: приглушённый свет, тихая зона, понятное расписание и доступная коммуникация."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-tools-environment-access-pexels-8423439.jpg"
+featuredImageAlt: "Пустой учебный класс с белыми столами, красными стульями и большими окнами."
 country: kz
 language: ru
 section: professionals

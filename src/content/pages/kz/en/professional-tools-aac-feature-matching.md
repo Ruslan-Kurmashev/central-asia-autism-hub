@@ -2,8 +2,8 @@
 title: 'AAC assessment: selecting communication supports and measuring their benefit'
 summary: 'A full approach to augmentative and alternative communication assessment: needs and preferences, functional vocabulary, matching device features, trials, partner training and participation monitoring.'
 description: 'For speech and language therapists, educators and support teams: AAC feature matching, access to messages, no IQ or speech prerequisites, natural communication functions and a PDF/DOCX working protocol.'
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-aac-selection.svg
-featuredImageAlt: 'Diagram of communication selection: accessible ways to express messages, the individual profile and a cycle of trials and review.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-aac-feature-matching-commons-communication-book.jpg
+featuredImageAlt: "An open communication book with food pictures and English word labels."
 country: kz
 language: en
 section: professionals
@@ -64,6 +64,8 @@ sources:
     note: "Russian official text. Articles 8-12, 14-16: consent and exceptions, confidentiality, storage and cross-border transfer."
     accessedAt: 2026-12-14
 ---
+
+Cover photograph: [Communication book](https://commons.wikimedia.org/wiki/File:Communication_book.jpg), Poule (English Wikipedia), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Original file unchanged, cropped for display.
 
 **Download the working form:** [Printable PDF](/central-asia-autism-hub/downloads/practice/aac-feature-matching-en.pdf) · [Editable DOCX](/central-asia-autism-hub/downloads/practice/aac-feature-matching-en.docx). This form compares communication needs and features. It is not a clinical test.
 

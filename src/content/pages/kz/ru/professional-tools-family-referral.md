@@ -2,8 +2,8 @@
 title: "Междисциплинарное взаимодействие и маршрутизация семьи при аутизме"
 summary: "Как согласовать действия врача, педагога, психолога, логопеда, специалиста AAC и семьи: ответственность, обмен информацией, направления, обратная связь и пересмотр маршрута."
 description: "Полное руководство с межведомственным алгоритмом, картой ролей, правилами передачи случая, действиями при задержке помощи и редактируемой картой маршрута."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-tools-family-pathway.svg"
-featuredImageAlt: "Оригинальная схема согласованного пути семьи: один координатор, несколько независимых служб и возвращение информации по замкнутому циклу."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-tools-family-referral-pexels-16859955.jpg"
+featuredImageAlt: "Пустой зал для совещаний с большим столом и рядами кресел."
 country: kz
 language: ru
 section: professionals

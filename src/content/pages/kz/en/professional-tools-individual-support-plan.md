@@ -2,8 +2,8 @@
 title: 'Individual support plans for autistic people: goals, outcome measurement and review'
 summary: 'How to develop an individual support plan with the autistic person and family: functional goals, baseline, SMART, participation measures, responsibilities, generalisation and review.'
 description: A detailed guide for professionals in Kazakhstan to individual support plans, using ICF, SMART and Goal Attainment Scaling as reference frameworks, monitoring, risks, coordination and a PDF/DOCX form.
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-support-plan.svg
-featuredImageAlt: 'An original neutral diagram of an individual plan: meaningful goal, baseline, agreed actions and monitoring with feedback.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-individual-support-plan-pexels-5706225.jpg
+featuredImageAlt: "A paper weekly planner and a black pen on a white desk."
 country: kz
 language: en
 section: professionals

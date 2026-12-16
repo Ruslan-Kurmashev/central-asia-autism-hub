@@ -2,8 +2,8 @@
 title: Аутизм кезіндегі пәнаралық өзара іс-қимыл және отбасын тиісті қызметтерге бағыттау
 summary: 'Дәрігердің, педагогтің, психологтің, логопедтің, AAC маманының және отбасының әрекеттерін қалай үйлестіруге болады: жауапкершілік, ақпарат алмасу, жолдау, кері байланыс және бағытты қайта қарау.'
 description: Ведомствоаралық үйлестіру, мамандардың рөлдері, жағдайды басқа маманға беру, көмек кешіккен кездегі әрекеттер және өңделетін бағыттау картасы.
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-family-pathway.svg
-featuredImageAlt: 'Отбасының үйлестірілген жолының авторлық сызбасы: бір үйлестіруші, бірнеше тәуелсіз қызмет және кері байланыс арқылы нәтижені қайта тексеру.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-family-referral-pexels-16859955.jpg
+featuredImageAlt: "Үлкен үстелі мен бірнеше креслосы бар бос кеңес өткізу бөлмесі."
 country: kz
 language: kk
 section: professionals

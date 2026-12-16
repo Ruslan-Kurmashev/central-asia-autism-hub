@@ -2,8 +2,8 @@
 title: "Оценка AAC: как подобрать средство коммуникации и измерять его пользу"
 summary: "Полная схема оценки дополнительной и альтернативной коммуникации: потребности и предпочтения, функциональный словарь, подбор возможностей устройства, пробное использование, обучение партнёров и мониторинг участия."
 description: "Для логопедов, педагогов и команд поддержки: feature matching AAC, доступ к сообщениям, отсутствие предпосылок по IQ или речи, естественные коммуникативные функции и рабочий протокол PDF/DOCX."
-featuredImage: "/central-asia-autism-hub/images/editorial/professional-tools-aac-selection.svg"
-featuredImageAlt: "Графическая схема подбора коммуникации: доступные способы выражения, профиль человека и цикл пробного использования и пересмотра."
+featuredImage: "/central-asia-autism-hub/images/editorial/photos/professional-tools-aac-feature-matching-commons-communication-book.jpg"
+featuredImageAlt: "Открытая коммуникационная книга с изображениями продуктов и английскими подписями."
 country: kz
 language: ru
 section: professionals
@@ -62,6 +62,8 @@ sources:
     note: "Статья 12 предусматривает хранение персональных данных в базе или цифровом объекте на территории Казахстана. Трансграничная передача отдельно регулируется статьёй 16."
     accessedAt: 2026-12-14
 ---
+
+Фото обложки: [Communication book](https://commons.wikimedia.org/wiki/File:Communication_book.jpg), Poule (English Wikipedia), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Оригинальный файл без изменений, кадрирование при отображении.
 
 **Скачать рабочий протокол подбора AAC:** [PDF](/central-asia-autism-hub/downloads/practice/aac-feature-matching-ru.pdf) · [DOCX](/central-asia-autism-hub/downloads/practice/aac-feature-matching-ru.docx). Это форма сравнения потребностей и возможностей коммуникации, она **не является клиническим тестом**.
 

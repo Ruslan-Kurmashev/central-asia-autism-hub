@@ -2,8 +2,8 @@
 title: 'Аутизмі бар адамды жеке қолдау жоспары: мақсаттар, нәтижелерді өлшеу және қайта қарау'
 summary: 'Аутизмі бар адамның және отбасының қатысуымен жеке қолдау жоспарын құру: функционалдық мақсаттар, бастапқы деңгей, SMART, қатысуды өлшеу, жауапкершілік, дағдыларды басқа ортада қолдану және қайта қарау.'
 description: 'Қазақстан мамандарына арналған жеке қолдау жоспары жөніндегі нұсқаулық: ICF, SMART және Goal Attainment Scaling бағдарлары, мониторинг, тәуекелдер, үйлестіру және PDF/DOCX бланкісі.'
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-support-plan.svg
-featuredImageAlt: 'Жеке жоспардың авторлық бейтарап сызбасы: маңызды мақсат, бастапқы деңгей, келісілген әрекеттер және кері байланысы бар мониторинг.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-individual-support-plan-pexels-5706225.jpg
+featuredImageAlt: "Ақ үстел үстіндегі апталық қағаз жоспарлағыш пен қара қалам."
 country: kz
 language: kk
 section: professionals

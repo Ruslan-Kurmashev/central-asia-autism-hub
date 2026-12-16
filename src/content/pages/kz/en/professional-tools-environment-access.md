@@ -2,8 +2,8 @@
 title: 'Environmental accommodations in classrooms and appointments: creating accessible and safe conditions'
 summary: 'How to identify barriers and create accessible conditions for autistic children and adults: lighting, noise, waiting, language, AAC, predictability, visual plans and monitoring wellbeing.'
 description: A professional guide to sensory and organisational accommodations in classrooms, clinics and services, with tables, teaching examples and a downloadable PDF/DOCX environmental audit.
-featuredImage: /central-asia-autism-hub/images/editorial/professional-tools-environment-access.svg
-featuredImageAlt: 'A neutral diagram of an adapted space: softer lighting, a quiet area, an accessible schedule and communication access.'
+featuredImage: /central-asia-autism-hub/images/editorial/photos/professional-tools-environment-access-pexels-8423439.jpg
+featuredImageAlt: "An empty classroom with white desks, red chairs and large windows."
 country: kz
 language: en
 section: professionals

@@ -3,12 +3,19 @@
  * Generated public files are intentionally not committed; CI downloads and validates
  * each file before the static site is built and deployed. No remote hotlinks in HTML.
  */
+import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
 const folder = path.join(process.cwd(), 'public/images/editorial/photos');
 const photos = [
+  // Owner-approved practice-tool covers (2026-12-16).
+  ['professional-tools-family-referral-pexels-16859955.jpg', '16859955'],
+  ['professional-tools-individual-support-plan-pexels-5706225.jpg', '5706225'],
+  ['professional-tools-aac-feature-matching-commons-communication-book.jpg', null, { url: 'https://upload.wikimedia.org/wikipedia/commons/0/0b/Communication_book.jpg', sha1: 'c4427e6b2b87be5919203ce098e87f592a3142fd' }],
+  ['professional-tools-structured-fba-pexels-364671.jpg', '364671'],
+  ['professional-tools-environment-access-pexels-8423439.jpg', '8423439'],
   // Owner-approved ethics and safety covers (2026-12-16).
   ['professional-ethics-clinical-risks-pexels-31837694.jpg', '31837694'],
   ['professional-ethics-rights-autonomy-pexels-8112201.jpg', '8112201'],
@@ -204,10 +211,11 @@ function isJpeg(bytes) {
     bytes[bytes.length - 2] === 0xff && bytes[bytes.length - 1] === 0xd9;
 }
 
-async function ensurePhoto(filename, photoId) {
+async function ensurePhoto(filename, photoId, original = null) {
+  const validPhoto = bytes => isJpeg(bytes) && (!original || createHash('sha1').update(bytes).digest('hex') === original.sha1);
   const output = path.join(folder, filename);
   try {
-    if (isJpeg(await readFile(output))) {
+    if (validPhoto(await readFile(output))) {
       console.log(`Verified cached photo: ${filename}`);
       return;
     }
@@ -215,13 +223,13 @@ async function ensurePhoto(filename, photoId) {
     // A first-time build has no cached images.
   }
 
-  const url = `https://images.pexels.com/photos/${photoId}/pexels-photo-${photoId}.jpeg?fm=jpg&w=1280&q=82`;
+  const url = original?.url ?? `https://images.pexels.com/photos/${photoId}/pexels-photo-${photoId}.jpeg?fm=jpg&w=1280&q=82`;
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const response = await fetch(url, {
         signal: AbortSignal.timeout(30000),
-        headers: { accept: 'image/jpeg' },
+        headers: { accept: 'image/jpeg', ...(original ? { 'user-agent': 'AutismHub/1.0 (https://github.com/Ruslan-Kurmashev/central-asia-autism-hub)' } : {}) },
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const mediaType = response.headers.get('content-type') ?? '';
@@ -229,7 +237,7 @@ async function ensurePhoto(filename, photoId) {
         throw new Error(`Unexpected media type ${mediaType}`);
       }
       const bytes = Buffer.from(await response.arrayBuffer());
-      if (!isJpeg(bytes) || bytes.length > 6000000) {
+      if (!validPhoto(bytes) || bytes.length > 6000000) {
         throw new Error(`Invalid or oversized JPEG (${bytes.length} bytes)`);
       }
       await writeFile(output, bytes);
@@ -241,14 +249,14 @@ async function ensurePhoto(filename, photoId) {
       if (attempt < 3) await new Promise((resolve) => setTimeout(resolve, attempt * 800));
     }
   }
-  throw new Error(`Cannot acquire licensed photo ${filename} from Pexels: ${lastError?.message}`);
+  throw new Error(`Cannot acquire licensed photo ${filename} from its licensed source: ${lastError?.message}`);
 }
 
 await mkdir(folder, { recursive: true });
 const errors = [];
 for (let i = 0; i < photos.length; i += 3) {
   const results = await Promise.allSettled(
-    photos.slice(i, i + 3).map(([name, id]) => ensurePhoto(name, id)),
+    photos.slice(i, i + 3).map(([name, id, original]) => ensurePhoto(name, id, original)),
   );
   for (const result of results) {
     if (result.status === 'rejected') errors.push(result.reason?.message ?? 'Unknown download error');
