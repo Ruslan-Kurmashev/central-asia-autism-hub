@@ -1876,3 +1876,11 @@ The owner requested replacement of the wooden-toy cover and delegated selection 
 | Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
 | --- | --- | --- | --- |
 | `professional-evidence-aac-ndbi-fct-fba-pexels-7156130.jpg` | Gustavo Fring | https://www.pexels.com/photo/woman-holding-card-illustrations-7156130/ | E02: Teacher using illustrated cards during a learning activity |
+
+### 2026-12-16: E02 replacement with a distinct collaborative learning photograph
+
+The owner requested another image because the preceding photograph was already familiar. Pexels photo 8087864 and its author, free-use listing and license (https://www.pexels.com/license/) were verified on 2026-12-16. The exact original download preview was visually inspected: horizontal 16:9 composition, children arranging letter cards on a yellow table, viewed from above. The identifier and associated photo series were absent from the current editorial photo source registry and active downloader before this change. The image illustrates ordinary shared learning, not a standardized AAC, NDBI, FCT or FBA procedure, a diagnosis or endorsement. Regional provenance is not established. Normal responsive crop only. No AI-generated image. Earlier provenance is retained for history.
+
+| Local file in `public/images/editorial/photos/` | Creator | Original source | Editorial role |
+| --- | --- | --- | --- |
+| `professional-evidence-aac-ndbi-fct-fba-pexels-8087864.jpg` | Artem Podrez | https://www.pexels.com/photo/kids-holding-papers-with-alphabets-8087864/ | E02: Shared learning with letter cards |
