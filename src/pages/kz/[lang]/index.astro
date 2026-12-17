@@ -66,9 +66,8 @@ const publishedPages = (
     ((left.data.displayPublishedAt ?? left.data.originalPublishedAt ?? left.data.publishedAt)?.getTime() ?? 0),
 );
 
-// The homepage is a true chronological publication feed, not a curated set
-// with reserved section slots. Every newly published article pushes the older
-// entries down by one position, regardless of its section or collection.
+// Balance the homepage across published information sections. A large release
+// in one section must not displace the other sections from the six-card grid.
 const publishedResearch = await getCollection(
   'research',
   ({ data }) =>
@@ -77,7 +76,7 @@ const publishedResearch = await getCollection(
     data.translationStatus !== 'pending' &&
     Boolean(data.publishedAt),
 );
-const homeMaterials = [
+const homeCandidates = [
   ...publishedPages.filter((entry) => entry.data.section !== 'about'),
   ...publishedResearch,
 ]
@@ -85,13 +84,35 @@ const homeMaterials = [
     ((b.data.displayPublishedAt ?? b.data.originalPublishedAt ?? b.data.publishedAt)?.getTime() ?? 0) - ((a.data.displayPublishedAt ?? a.data.originalPublishedAt ?? a.data.publishedAt)?.getTime() ?? 0) ||
     (b.data.updatedAt?.getTime() ?? 0) - (a.data.updatedAt?.getTime() ?? 0) ||
     (a.collection + ':' + a.id).localeCompare(b.collection + ':' + b.id),
-  )
-  .slice(0, 6);
+  );
+const selectedMaterials: typeof homeCandidates = [];
+const selectedSections = new Map<Section, number>();
+const selectedCovers = new Set<string>();
+const selectedIds = new Set<string>();
+const materialKey = (entry: (typeof homeCandidates)[number]) => entry.collection + ':' + entry.id;
+const coverKey = (entry: (typeof homeCandidates)[number]) => {
+  if (entry.collection === 'research') return getResearchCardVisual(entry.data.slug)?.src ?? heroImagePath;
+  return entry.data.featuredImage ?? getEditorialVisual(entry.data.section, entry.data.topic, entry.data.title)?.src ?? heroImagePath;
+};
+while (selectedMaterials.length < 6) {
+  const available = homeCandidates.filter(entry => !selectedIds.has(materialKey(entry)));
+  if (!available.length) break;
+  const minCount = Math.min(...available.map(entry => selectedSections.get(entry.data.section) ?? 0));
+  const balanced = available.filter(entry => (selectedSections.get(entry.data.section) ?? 0) === minCount);
+  // Prefer a distinct approved cover within the least represented sections.
+  const next = balanced.find(entry => !selectedCovers.has(coverKey(entry))) ?? balanced[0];
+  selectedMaterials.push(next);
+  selectedIds.add(materialKey(next));
+  selectedCovers.add(coverKey(next));
+  selectedSections.set(next.data.section, (selectedSections.get(next.data.section) ?? 0) + 1);
+}
+// Keep dates in descending order within the balanced selection.
+const homeMaterials = homeCandidates.filter(entry => selectedIds.has(materialKey(entry)));
 const homeV2Labels = locale === 'en'
   ? {
       latestKicker: 'PLATFORM UPDATES',
       latestTitle: 'Latest on AutismHub',
-      latestLead: 'Newly published articles across our main information sections.',
+      latestLead: 'A selection of published articles and resources from different sections.',
       sourcesHeading: 'What our materials are based on',
       sourcesLead: 'Scientific knowledge, clear explanations and practical support.',
       sourceCards: [
@@ -105,7 +126,7 @@ const homeV2Labels = locale === 'en'
     ? {
         latestKicker: 'ПЛАТФОРМА ЖАҢАЛЫҚТАРЫ',
         latestTitle: 'AutismHub-тағы жаңалықтар',
-        latestLead: 'Сайттың әртүрлі бөлімдерінде жақында жарияланған мақалалар мен материалдар.',
+        latestLead: 'Сайттың әртүрлі бөлімдерінде жарияланған мақалалар мен материалдар топтамасы.',
         sourcesHeading: 'Материалдарымыз неге негізделеді',
         sourcesLead: 'Ғылыми білім, түсінікті түсіндірмелер және практикалық қолдау.',
         sourceCards: [
@@ -118,7 +139,7 @@ const homeV2Labels = locale === 'en'
     : {
         latestKicker: 'ОБНОВЛЕНИЯ ПЛАТФОРМЫ',
         latestTitle: 'Новое на AutismHub',
-        latestLead: 'Недавно опубликованные статьи и материалы из разных разделов платформы.',
+        latestLead: 'Подборка опубликованных статей и материалов из разных разделов платформы.',
         sourcesHeading: 'На чём основаны наши материалы',
         sourcesLead: 'Научные знания, понятные объяснения и практическая поддержка.',
         sourceCards: [

@@ -19,8 +19,8 @@ const expectedMainNavigation = {
   en: ['Home', 'For Parents', 'Research Explained', 'Help in Kazakhstan', 'Learning', 'For Professionals', 'About'],
 };
 
-// Verify the six home cards against all publication frontmatters, rather than
-// allocating permanent positions to selected sections.
+// Verify the balanced home selection against all publication frontmatters,
+// including the actual published dates and coverage of available sections.
 function frontValue(frontmatter, key) {
   const line = frontmatter.split(/\r?\n/).find(row => row.startsWith(key + ':'));
   return line?.slice(key.length + 1).trim().replace(/^["']|["']$/g, '') ?? '';
@@ -213,7 +213,7 @@ for (const lang of locales) {
     !html.includes('home-v2__card--principles'),
     id + ': redundant informational cards must not reappear on homepage');
   const published = await expectedRecentArticles(lang);
-  const cutoff = published[5]?.published ?? 0;
+  const availableSections = new Set(published.map(entry => entry.section));
   const rendered = [];
   for (const [index, card] of cards.entries()) {
     const link = card.match(new RegExp('href="' + base + lang + '/([^/]+)/([^/]+)/"'));
@@ -222,17 +222,25 @@ for (const lang of locales) {
     const time = card.match(/<time datetime="([^"]+)"/)?.[1];
     check(Boolean(item && time) && Date.parse(time) === item.published,
       id + ': incorrect publication date on card ' + (index + 1));
-    check(Boolean(item) && item.published >= cutoff,
-      id + ': an older article has displaced a newer article in the feed');
     if (item) rendered.push(item);
   }
   check(rendered.every((entry, index) => index === 0 ||
       rendered[index - 1].published >= entry.published),
     id + ': recent articles must be sorted by publication date');
-  for (const entry of published.filter(entry => entry.published > cutoff)) {
-    check(rendered.some(item => item.id === entry.id),
-      id + ': a strictly newer article is missing from the homepage: ' + entry.slug);
-  }
+  const represented = new Map();
+  for (const item of rendered) represented.set(item.section, (represented.get(item.section) ?? 0) + 1);
+  check(represented.size === Math.min(6, availableSections.size), id + ': homepage must represent all available information sections where space permits');
+  check(new Set(rendered.map(item => item.id)).size === rendered.length, id + ': duplicate homepage article');
+  const counts = [...availableSections].map(section => represented.get(section) ?? 0);
+  const remainingSections = [...availableSections].filter(section =>
+    published.filter(entry => entry.section === section).length > (represented.get(section) ?? 0));
+  const maxCount = Math.max(0, ...counts);
+  check(remainingSections.every(section => maxCount - (represented.get(section) ?? 0) <= 1),
+    id + ': one information section dominates despite available alternatives');
+  const covers = cards.map(card => card.match(/<img\b[^>]*\bsrc="([^"]+)"/)?.[1]).filter(Boolean);
+  check(covers.length === cards.length && new Set(covers).size === cards.length,
+    id + ': homepage cards must have distinct approved images');
+  console.log('HOMEPAGE_SELECTION ' + lang + ' ' + JSON.stringify(rendered.map(item => ({section:item.section,slug:item.slug,date:new Date(item.published).toISOString()}))));
   if (lang === 'ru') {
     const toolComparisonCard = cards.find(card => card.includes('/ados-2-adi-r-cars-2-vozmozhnosti-ogranicheniya/'));
     if (toolComparisonCard) check(toolComparisonCard.includes('professional-assessment-ados-adi-cars-pexels-6693332.jpg'),
@@ -373,5 +381,5 @@ if (errors.length) {
   console.error('Prelaunch navigation and homepage audit FAILED:\n' + errors.map(x => ' - ' + x).join('\n'));
   process.exitCode = 1;
 } else {
-  console.log('Prelaunch navigation QA passed: 3 language-specific homepages, 18 section routes, 18 chronologically ordered recent article cards, footer anchors, missing-translation routing, image labels, focus and >=4.5:1 secondary-text contrast.');
+  console.log('Prelaunch navigation QA passed: 3 language-specific homepages, 18 section routes, 18 balanced article cards ordered by publication date, footer anchors, missing-translation routing, image labels, focus and >=4.5:1 secondary-text contrast.');
 }

@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-17: Balanced homepage materials](2026-12-17-balanced-homepage-materials.md). Six cards represent different published information sections with distinct covers; older articles may be selected to maintain diversity. Preserve genuine dates.
+
 - [2026-12-17: Full-height homepage evidence ornament](2026-12-17-homepage-evidence-braid-full-height.md). Keep the approved four motifs and left panel, extend the braid almost the full panel height at its right edge without distortion.
 
 - [2026-12-17: Final homepage evidence arrangement and braid](2026-12-17-homepage-evidence-braid.md). Supersedes the earlier right-side panel arrangement: brand panel left, four sources right, new narrow alternating Kazakh-inspired braid from owner reference.
