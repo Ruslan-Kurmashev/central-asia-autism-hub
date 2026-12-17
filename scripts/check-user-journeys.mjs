@@ -408,6 +408,19 @@ try {
   for (const locale of locales) {
     for (const width of widths) {
       const marker = 'Kazakhstan documents ' + locale + ' ' + width;
+      await navigate(base + '/kz/' + locale + '/professionals/assessment/', width);
+      const assessmentIcons = await evaluate(() => {
+        const icons = [...document.querySelectorAll('svg[data-assessment-icon]')];
+        return {overflow:document.documentElement.scrollWidth-innerWidth, icons:icons.map(svg=>{
+          const r=svg.getBoundingClientRect(), card=svg.closest('a'), c=card.getBoundingClientRect(), b=svg.getBBox();
+          const title=card.querySelector('.assessment-flow__copy,.assessment-hub__library-copy').getBoundingClientRect();
+          return {id:svg.getAttribute('data-assessment-icon'),valid:r.width>=47&&Math.abs(r.width-r.height)<1&&r.left>=c.left&&r.right<=c.right+1&&r.top>=c.top&&r.bottom<=c.bottom+1&&r.right<=title.left+1&&b.x>=0&&b.y>=0&&b.x+b.width<=96&&b.y+b.height<=96};
+        })};
+      });
+      verify(assessmentIcons.overflow<=3&&assessmentIcons.icons.length===6&&new Set(assessmentIcons.icons.map(i=>i.id)).size===6&&assessmentIcons.icons.every(i=>i.valid), marker+': assessment circular icons invalid '+JSON.stringify(assessmentIcons));
+      console.log('ASSESSMENT_ICONS '+marker+' '+JSON.stringify(assessmentIcons));
+      await evaluate(()=>document.querySelector('.assessment-flow')?.scrollIntoView({block:'start',behavior:'instant'}));
+      await screenshot(locale,width,'assessment-icons');
       await navigate(base + '/kz/' + locale + '/professionals/', width);
       const directoryIcons = await evaluate(() => {
         const cards = [...document.querySelectorAll('.professional-directory__card')];

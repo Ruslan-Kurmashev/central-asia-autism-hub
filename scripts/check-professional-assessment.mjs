@@ -19,6 +19,9 @@ for(const locale of ['ru','kk','en']) {
   const expectedTitle={ru:'Оценка и диагностика',kk:'Бағалау және диагностика',en:'Assessment and diagnosis'}[locale];
   assert.ok(h.includes(expectedTitle),locale+': localized main section title');
   assert.equal((h.match(/class="assessment-flow__card"/g)||[]).length,5,locale+': exactly five full-card stage links');
+  const icons=[...h.matchAll(/<svg\b[^>]*data-assessment-icon="([^"]+)"[^>]*>[\s\S]*?<\/svg>/g)];
+  assert.deepEqual(icons.map(m=>m[1]),[...stages,'library'],locale+': six branded assessment icons in order');
+  assert.ok(icons.every(m=>m[0].includes('viewBox="0 0 96 96"')&&m[0].includes('r="47"')&&m[0].includes('aria-hidden="true"')),locale+': circular illustration geometry');
   assert.equal((h.match(/class="assessment-flow__connector"/g)||[]).length,4,locale+': four arrows between five steps');
   assert.ok(h.includes('assessment-hub__intro')&&h.includes('assessment-hub__library-cta'),locale+': flow and dedicated library CTA missing');
   assert.ok(h.includes('href="'+baseRoute+'tools/"'),locale+': standalone tools page link missing');

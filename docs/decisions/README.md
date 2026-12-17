@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-17: Assessment flow circular illustrations](2026-12-17-assessment-flow-icons.md). Match the five stage icons and file library icon to the approved homepage and professional directory illustration style.
+
 - [2026-12-17: Introductory guideline article thumbnail](2026-12-17-guideline-appraisal-thumbnail.md). Show the existing approved cover beside the numbered G01 article in the professional guidelines list, preserving the seven country flags.
 
 - [2026-12-17: Professional library circular illustrations](2026-12-17-professional-library-icons.md). Replace six directory icons and their corresponding detail-header illustrations with the approved homepage visual language.
