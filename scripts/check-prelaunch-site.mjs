@@ -272,6 +272,16 @@ for (const lang of locales) {
   check(html.includes('href="' + base + lang + '/about/contact/"'), id + ': contact link missing');
 }
 
+// The parent catalogue uses one accessible navigation heading, without a redundant title.
+for (const lang of locales) {
+  const parentHtml = await readFile(path.join(dist, 'kz', lang, 'parents', 'index.html'), 'utf8');
+  const expectedHeading = { ru: 'Навигация по разделу', kk: 'Бөлім бойынша навигация', en: 'Explore this section' }[lang];
+  const intro = parentHtml.match(/<div class="section-v2__intro">([\s\S]*?)<\/div>/)?.[1] ?? '';
+  const headings = [...intro.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)];
+  check(headings.length === 1 && headings[0]?.[1].trim() === expectedHeading && intro.includes('id="section-v2-collections-title"'), 'parents ' + lang + ': one localized navigation heading required');
+  check(!intro.includes('Материалы для родителей') && !intro.includes('Ата-аналарға арналған материалдар') && !intro.includes('Resources for parents'), 'parents ' + lang + ': redundant catalogue heading');
+}
+
 // Test actual published translation groups instead of assuming the first
 // directory entry is a Russian-only article. Both available translations
 // and genuine section fallbacks must remain correct as coverage grows.

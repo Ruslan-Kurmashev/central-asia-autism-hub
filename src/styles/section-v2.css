@@ -127,6 +127,15 @@
   font-weight: 500;
 }
 
+.parents-section-body .section-v2__intro h2.section-v2__eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--type-meta);
+  color: var(--section-blue-dark);
+  font-weight: 760;
+  letter-spacing: 0.1em;
+  line-height: var(--leading-heading);
+}
+
 .section-v2__intro > p:last-child {
   margin: 0.8rem 0 0;
   color: var(--section-muted);

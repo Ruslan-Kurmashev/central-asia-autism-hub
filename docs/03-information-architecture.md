@@ -132,6 +132,8 @@ A service map, provider catalogue, and location-based navigation are deferred un
 
 The For Parents landing page is the primary content-library entry point.
 
+As approved on 17 December 2026, the parent catalogue introduction uses its localized navigation label as the sole visible H2, without a redundant Resources for parents heading. Category groups, counts, article order and routes remain unchanged. See `docs/decisions/2026-12-17-parent-navigation-heading.md`.
+
 The current parent catalogue has five top-level topic groups on one landing page: Understanding autism, Child development, Assessment and diagnosis, Approaches to support, and Eating and feeding. Each group contains:
 
 - a short, plain-language explanation;

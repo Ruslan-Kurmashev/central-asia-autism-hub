@@ -365,12 +365,16 @@ function russianMaterialWord(count: number) {
           <div class="container">
             {section !== 'learning' && section !== 'research' && (
               <div class="section-v2__intro">
-                <p class="section-v2__eyebrow">{sectionV2Text.navigation}</p>
-                <h2 id="section-v2-collections-title">
-                  {section === 'parents'
-                    ? locale === 'ru' ? 'Материалы для родителей' : locale === 'kk' ? 'Ата-аналарға арналған материалдар' : 'Resources for parents'
-                    : displayCount > 0 ? sectionV2Text.resourcesAndTopics : sectionV2Text.topics}
-                </h2>
+                {section === 'parents' ? (
+                  <h2 id="section-v2-collections-title" class="section-v2__eyebrow">{sectionV2Text.navigation}</h2>
+                ) : (
+                  <>
+                    <p class="section-v2__eyebrow">{sectionV2Text.navigation}</p>
+                    <h2 id="section-v2-collections-title">
+                      {displayCount > 0 ? sectionV2Text.resourcesAndTopics : sectionV2Text.topics}
+                    </h2>
+                  </>
+                )}
                 {displayCount === 0 && (
                   <p>
                     {sectionV2Text.noMaterials}
