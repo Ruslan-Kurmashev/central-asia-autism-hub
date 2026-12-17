@@ -239,6 +239,8 @@ The three language versions must preserve the same information hierarchy and saf
 
 ## 8. Images, icons, and media
 
+The professional library's six area cards and corresponding detail headers use the original 96 x 96 vector illustration set with soft circular backgrounds, consistent deep-blue strokes, light interior fills and restrained warm accents. Keep the existing semantic subjects and card layout. See `docs/decisions/2026-12-17-professional-library-icons.md`.
+
 Images must have a clear informational or human purpose. Decorative imagery must remain limited.
 
 The website must:

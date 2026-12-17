@@ -409,6 +409,23 @@ try {
     for (const width of widths) {
       const marker = 'Kazakhstan documents ' + locale + ' ' + width;
       await navigate(base + '/kz/' + locale + '/professionals/', width);
+      const directoryIcons = await evaluate(() => {
+        const cards = [...document.querySelectorAll('.professional-directory__card')];
+        return cards.map(card => {
+          const svg = card.querySelector('svg[data-professional-icon]');
+          if (!svg) return { id: '', valid: false };
+          const r = svg.getBoundingClientRect(), c = card.getBoundingClientRect(), b = svg.getBBox();
+          return { id: svg.getAttribute('data-professional-icon'),
+            valid: r.width >= 64 && Math.abs(r.width-r.height) < 1 &&
+              r.left >= c.left && r.right <= c.right+1 && r.top >= c.top && r.bottom <= c.bottom+1 &&
+              b.x >= 0 && b.y >= 0 && b.x+b.width <= 96 && b.y+b.height <= 96 };
+        });
+      });
+      verify(directoryIcons.length === 6 && new Set(directoryIcons.map(icon => icon.id)).size === 6 && directoryIcons.every(icon => icon.valid),
+        marker + ': professional circular illustrations invalid ' + JSON.stringify(directoryIcons));
+      console.log('PROFESSIONAL_ICONS ' + marker + ' ' + JSON.stringify(directoryIcons));
+      await evaluate(() => document.querySelector('.professional-directory__grid')?.scrollIntoView({block:'start',behavior:'instant'}));
+      await screenshot(locale,width,'professional-icons');
       const entered = await evaluate(() => {
         const link = document.querySelector('a[href="#professional-guidelines"]');
         link?.click();

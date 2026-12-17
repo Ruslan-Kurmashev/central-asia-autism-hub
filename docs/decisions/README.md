@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-17: Professional library circular illustrations](2026-12-17-professional-library-icons.md). Replace six directory icons and their corresponding detail-header illustrations with the approved homepage visual language.
+
 - [2026-12-17: Balanced homepage materials](2026-12-17-balanced-homepage-materials.md). Six cards represent different published information sections with distinct covers; older articles may be selected to maintain diversity. Preserve genuine dates.
 
 - [2026-12-17: Full-height homepage evidence ornament](2026-12-17-homepage-evidence-braid-full-height.md). Keep the approved four motifs and left panel, extend the braid almost the full panel height at its right edge without distortion.

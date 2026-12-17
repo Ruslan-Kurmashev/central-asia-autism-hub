@@ -376,6 +376,11 @@ for (const [locale, copy] of Object.entries(expected)) {
   }
   assert.ok(!html.includes('PRO-G01') && !html.includes('PRO-E03'), locale + ': internal editorial IDs leaked');
   assert.equal((html.match(/class="professional-directory__card"/g) ?? []).length, 6, locale + ': expected six area cards');
+  for (const icon of ['guidelines','families','assessment','evidence','ethics','tools']) {
+    const matching = [...html.matchAll(/<svg\b[^>]*data-professional-icon="([^"]+)"[^>]*>[\s\S]*?<\/svg>/g)].filter(match => match[1] === icon);
+    assert.equal(matching.length, 2, locale + ': circular icon required on card and detail header: ' + icon);
+    assert.ok(matching.every(([markup]) => markup.includes('viewBox="0 0 96 96"') && markup.includes('r="47"') && markup.includes('aria-hidden="true"')), locale + ': invalid branded circular illustration: ' + icon);
+  }
   assert.equal((html.match(/class="professional-directory__detail"/g) ?? []).length, 6, locale + ': expected six detail panels');
   assert.equal((html.match(/class="professional-directory__item"/g) ?? []).length, 30, locale + ': expected 30 direct planned resources; international country folders are counted separately');
   // The RU directory has all 30 direct planned practitioner entries published.
