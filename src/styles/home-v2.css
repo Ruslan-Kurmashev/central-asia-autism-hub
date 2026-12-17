@@ -458,8 +458,8 @@
 }
 .home-v2__source-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.17fr) minmax(0, .83fr);
-  grid-template-areas: 'sources intro';
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr);
+  grid-template-areas: 'intro sources';
   gap: clamp(1.75rem, 3.5vw, 3.5rem);
   align-items: stretch;
 }
@@ -469,7 +469,7 @@
   background: linear-gradient(145deg, #e7f2f7, #d7e9ef);
   padding: clamp(1.4rem, 2.4vw, 2.1rem);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(3rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 1fr) clamp(2.75rem, 4vw, 3.75rem);
   align-items: center;
   gap: .75rem;
   min-width: 0;
@@ -516,9 +516,9 @@
   display: block;
   width: 100%;
   height: auto;
-  max-height: 20rem;
+  max-height: 23rem;
   align-self: center;
-  opacity: .48;
+  opacity: .55;
   color: #38798a;
   pointer-events: none;
 }
