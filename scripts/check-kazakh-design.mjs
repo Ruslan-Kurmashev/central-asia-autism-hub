@@ -30,7 +30,7 @@ assert.ok(!home.includes('home-v2__topicbar'), 'Secondary navigation removed on 
 const parents = await inspectPage('kz/kk/parents', 'section-v2', [
   'Баланың дамуы',
   'section-v2__accordion',
-  'Ата-аналарға арналған материалдар',
+  'Бөлім бойынша навигация',
   'section-v2__article-list',
 ]);
 const article = await inspectPage(

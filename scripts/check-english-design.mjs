@@ -32,7 +32,7 @@ assert.ok(!enHome.includes('home-v2__topicbar') && !ruHome.includes('home-v2__to
 const enParents = await inspectPage('kz/en/parents', 'section-v2', [
   'Child development',
   'section-v2__accordion',
-  'Resources for parents',
+  'Explore this section',
 ]);
 const enArticle = await inspectPage(
   'kz/en/parents/child-development-milestones',
