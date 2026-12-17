@@ -169,6 +169,25 @@ try {
         verify(toggled.open&&toggled.visible,marker+': mobile navigation did not open');
       }
       await screenshot(locale,width);
+      const evidence = await evaluate(()=>{
+        const section=document.querySelector('.home-v2__sources');
+        const panel=section?.querySelector('.home-v2__source-intro');
+        const copy=panel?.querySelector('.home-v2__source-intro-copy');
+        const ornament=panel?.querySelector('.home-v2__source-ornament');
+        const list=section?.querySelector('.home-v2__source-grid');
+        if(!panel||!copy||!ornament||!list)return {present:false};
+        const p=panel.getBoundingClientRect(), c=copy.getBoundingClientRect(), o=ornament.getBoundingClientRect(), l=list.getBoundingClientRect();
+        const inside=o.left>=p.left&&o.right<=p.right+1&&o.top>=p.top&&o.bottom<=p.bottom+1;
+        const noOverlap=c.right<=o.left+1&&copy.scrollWidth<=copy.clientWidth+1;
+        const stacked=matchMedia('(max-width: 53.125rem)').matches;
+        const order=stacked?p.bottom<=l.top+1:l.right<=p.left+1;
+        panel.scrollIntoView({block:'start',behavior:'instant'});
+        return {present:true,inside,noOverlap,order,stacked,three:ornament.querySelectorAll(':scope > use').length===3,visible:o.width>0&&o.height>0};
+      });
+      verify(evidence.present&&evidence.inside&&evidence.noOverlap&&evidence.order&&evidence.three&&evidence.visible,
+        marker+': evidence panel or ornament layout invalid '+JSON.stringify(evidence));
+      console.log('USER_JOURNEY_EVIDENCE '+marker+' '+JSON.stringify(evidence));
+      await screenshot(locale,width,'evidence');
       {
         const eventTest=await evaluate(()=>{
           const board=document.querySelector('[data-events-board]');

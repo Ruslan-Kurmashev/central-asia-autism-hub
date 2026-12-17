@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-17: Homepage evidence ornament and layout correction](2026-12-17-homepage-evidence-ornament.md). Move the branded panel right on desktop; keep the introduction first on mobile and replace the clipped ornament with three connected, fully contained Kazakh-inspired motifs.
+
 - [2026-12-17: Parent catalogue navigation heading](2026-12-17-parent-navigation-heading.md). Remove the redundant Resources for parents heading, preserving one accessible localized navigation heading and the catalogue.
 
 - [2026-12-16: Branded homepage evidence block](2026-12-16-homepage-evidence-design.md). Replace the four equal cards with the approved asymmetric layout, original logo, restrained ornament and custom circular illustrations in RU, KK and EN.

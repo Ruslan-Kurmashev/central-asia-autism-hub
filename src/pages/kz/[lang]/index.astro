@@ -305,18 +305,31 @@ const dateFormatter = new Intl.DateTimeFormat(DATE_LOCALES[locale], {
             <div class="container">
               <div class="home-v2__source-layout">
                 <div class="home-v2__source-intro">
-                  <div class="home-v2__source-brand">
-                    <img src={`${import.meta.env.BASE_URL}brand/autism-hub-kazakhstan-mark.svg`} alt="" width="80" height="80" decoding="async" />
-                    <span>Autism Hub<br />Kazakhstan</span>
+                  <div class="home-v2__source-intro-copy">
+                    <div class="home-v2__source-brand">
+                      <img src={`${import.meta.env.BASE_URL}brand/autism-hub-kazakhstan-mark.svg`} alt="" width="80" height="80" decoding="async" />
+                      <span>Autism Hub<br />Kazakhstan</span>
+                    </div>
+                    <h2 id="home-v2-sources-title">{homeV2Labels.sourcesHeading}</h2>
+                    <p>{homeV2Labels.sourcesLead}</p>
                   </div>
-                  <h2 id="home-v2-sources-title">{homeV2Labels.sourcesHeading}</h2>
-                  <p>{homeV2Labels.sourcesLead}</p>
-                  <svg class="home-v2__source-ornament" viewBox="0 0 240 200" fill="none" aria-hidden="true" focusable="false">
+                  <svg class="home-v2__source-ornament" viewBox="0 0 96 300" fill="none" aria-hidden="true" focusable="false">
                     <defs>
-                      <g id="home-evidence-horn"><path d="M0 0 C0 -22 38 -34 54 -13 C66 4 54 22 39 22 C25 22 20 10 26 3 C31 -3 42 0 41 8 M0 0 C0 22 38 34 54 13" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-                      <g id="home-evidence-motif"><use href="#home-evidence-horn"/><use href="#home-evidence-horn" transform="scale(-1 1)"/><use href="#home-evidence-horn" transform="rotate(90)"/><use href="#home-evidence-horn" transform="rotate(270)"/><path d="M0 -10 L10 0 L0 10 L-10 0Z" fill="currentColor"/></g>
+                      <g id="home-evidence-koshkar-half">
+                        <path d="M48 4 C48 18 42 25 31 25 C17 25 9 35 9 47 C9 60 19 68 30 68 C41 68 45 60 45 52 C45 43 39 38 32 38 C24 38 20 44 20 50 C20 55 24 58 29 57 C33 56 34 52 32 49" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M48 96 C48 82 42 75 31 75 C19 75 14 69 14 64" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M48 12 C48 23 43 31 36 33 M48 88 C48 78 43 73 37 71" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                      </g>
+                      <g id="home-evidence-koshkar-unit">
+                        <use href="#home-evidence-koshkar-half"/>
+                        <use href="#home-evidence-koshkar-half" transform="translate(96 0) scale(-1 1)"/>
+                        <path d="M48 42 L54 50 L48 58 L42 50Z" fill="#b68e40"/>
+                        <path d="M48 0 V4 M48 96 V100" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                      </g>
                     </defs>
-                    <use href="#home-evidence-motif" transform="translate(132 100)"/><use href="#home-evidence-motif" transform="translate(10 100)"/><use href="#home-evidence-motif" transform="translate(132 222)"/>
+                    <use href="#home-evidence-koshkar-unit" transform="translate(0 3) scale(1 .98)"/>
+                    <use href="#home-evidence-koshkar-unit" transform="translate(0 101) scale(1 .98)"/>
+                    <use href="#home-evidence-koshkar-unit" transform="translate(0 199) scale(1 .98)"/>
                   </svg>
                 </div>
                 <ul class="home-v2__source-grid" aria-label={homeV2Labels.sourcesHeading}>
