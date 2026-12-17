@@ -169,6 +169,14 @@ try {
         verify(toggled.open&&toggled.visible,marker+': mobile navigation did not open');
       }
       await screenshot(locale,width);
+      if(width<=1280){
+        const bounds=await evaluate(()=>{
+          const nav=document.querySelector('.nav-disclosure > .primary-nav');
+          const r=nav.getBoundingClientRect();
+          return {left:r.left,right:r.right,width:r.width,viewport:innerWidth};
+        });
+        verify(bounds.left>=0&&bounds.right<=bounds.viewport+1&&bounds.width>0,marker+': open homepage menu outside viewport');
+      }
       {
         const eventTest=await evaluate(()=>{
           const board=document.querySelector('[data-events-board]');
@@ -483,6 +491,36 @@ try {
         if (disclosure) disclosure.open = false;
         return true;
       });
+    }
+  }
+
+  // Targeted responsive regression: real menu bounds on homepage and parent landing.
+  for(const locale of locales){
+    for(const width of [320,375,390,430,768,1440]){
+      for(const suffix of ['', 'parents/']){
+        await navigate(base+'/kz/'+locale+'/'+suffix,width);
+        const state=await evaluate(()=>{
+          const panel=document.querySelector('.nav-disclosure');
+          const trigger=panel.querySelector('summary');
+          if(innerWidth<=1280)trigger.click();
+          const nav=panel.querySelector('.primary-nav');
+          const r=nav.getBoundingClientRect();
+          const items=[...nav.querySelectorAll(':scope > ul > li')];
+          const visible=items.every(item=>{const b=item.getBoundingClientRect();return b.width>0&&b.left>=r.left-1&&b.right<=r.right+1;});
+          const ornament=document.querySelector('.home-v2__source-ornament--mobile');
+          let ornamentFits=true;
+          if(ornament&&innerWidth<=850){
+            const a=ornament.getBoundingClientRect(),b=ornament.parentElement.getBoundingClientRect();
+            ornamentFits=a.width>0&&a.height>0&&a.left>=b.left&&a.right<=b.right&&a.top>=b.top&&a.bottom<=b.bottom&&ornament.querySelectorAll('use').length===3;
+          }
+          const open=panel.open;
+          if(innerWidth<=1280)trigger.click();
+          return {left:r.left,right:r.right,width:r.width,viewport:innerWidth,visible,open,closed:innerWidth>1280||!panel.open,ornamentFits};
+        });
+        const marker=locale+' / '+width+' / '+suffix;
+        verify(state.open&&state.closed&&state.visible&&state.width>0&&state.left>=-1&&state.right<=state.viewport+1,marker+': responsive menu bounds or toggle failed');
+        verify(state.ornamentFits,marker+': mobile ornament clipped');
+      }
     }
   }
 
