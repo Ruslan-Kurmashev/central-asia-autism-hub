@@ -73,6 +73,7 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 - [Decap CMS accurately documented](2026-10-26-decap-cms.md)
 - [Removed research navigation categories](2026-10-26-research-navigation.md)
+- [Structured course catalogue and first cleanup](2026-12-17-structured-course-catalogue.md)
 - [Free-to-learn course catalogue](2026-10-26-free-learning.md)
 - [Visual system and release verification](2026-10-26-visual-release-qa.md)
 - [Protected instructional character references](2026-10-26-instructional-character-guard.md)

@@ -16,7 +16,7 @@ conflictOfInterest: "No financial relationship or paid placement is claimed for 
 publishedAt: 2026-10-11
 updatedAt: 2026-10-11
 reviewDueAt: 2027-01-11
-draft: false
+draft: true
 provider: "Фонды «Выход» и «Обнажённые сердца» при участии «Аутизм-Регионы»"
 learningKind: materials
 topicArea: support

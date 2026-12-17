@@ -255,7 +255,7 @@ The standard label is:
 
 A separate editorially verified event announcement is not automatically a course catalogue listing. Its cost must still be transparent and its inclusion follows the announcements policy.
 
-The initial directory lists educational courses, lectures, webinars, workshops, seminars, and parent or professional education. It does not function as a marketplace for individual child therapy.
+The external course catalogue is restricted to structured, free-to-learn programmes with at least three distinct substantive lessons or modules. A single lecture, webinar, masterclass, marathon, or a collection of handouts without a self-directed learning sequence is not eligible. Verify the programme and its free access; introductions, quizzes, and repeated versions of a single video do not count as separate lessons. This rule does not alter the separate event announcement policy. The catalogue does not function as a marketplace for individual child therapy. See `docs/decisions/2026-12-17-structured-course-catalogue.md`.
 
 ### 9.1. Claim verification record
 

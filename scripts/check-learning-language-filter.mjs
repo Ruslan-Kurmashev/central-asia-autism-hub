@@ -92,7 +92,7 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     assert.ok(matches[0].includes('data-language="' + teachingLanguage + '"'),
       'Incorrect actual teaching language on ' + lang + ': ' + url);
   }
-  // Four Kazakhstan learning resources added on 17 December 2026.
+  // Three retained Kazakhstan learning resources added on 17 December 2026.
   for (const [url, languages, audience, topic] of [
   [
     "https://unde-sfa.kz/kk/videos",
@@ -111,12 +111,6 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     "kk",
     "professionals",
     "inclusion"
-  ],
-  [
-    "https://www.unicef.org/kazakhstan/kk/%D0%BE%D0%B9%D1%8B%D0%BD%D0%BD%D1%8B%D2%A3-%D0%B1%D0%B0%D0%BB%D0%B0-%D0%BC%D0%B8%D1%8B%D0%BD-%D2%9B%D0%B0%D0%BB%D0%B0%D0%B9-%D0%B4%D0%B0%D0%BC%D1%8B%D1%82%D0%B0%D1%82%D1%8B%D0%BD%D0%B4%D1%8B%D2%93%D1%8B-%D0%B6%D0%B0%D0%B9%D0%BB%D1%8B-%D0%B0%D1%82%D0%B0-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0%D1%80%D2%93%D0%B0-%D0%B0%D1%80%D0%BD%D0%B0%D0%BB%D2%93%D0%B0%D0%BD-%D1%88%D0%B0%D2%93%D1%8B%D0%BD-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%BA%D0%BB%D0%B0%D1%81%D1%81",
-    "kk",
-    "parents",
-    "development"
   ]
 ]) {
     const matched = newCards.filter(card => card.includes(url));
@@ -124,8 +118,13 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     assert.ok(matched[0].includes('data-language="' + languages + '"'), 'Incorrect teaching languages on ' + lang + ': ' + url);
     assert.ok(matched[0].includes('data-audience="' + audience + '"') && matched[0].includes('data-topic="' + topic + '"'), 'Incorrect Kazakhstan resource filters on ' + lang + ': ' + url);
   }
-  assert.equal(newCards.length, 59,
-    'Exactly 59 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
+  assert.equal(newCards.length, 55,
+    'Exactly 55 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
+  // Owner-approved removal of single-session resources and facilitator materials.
+  for (const slug of ["autism-diversity-lecture-one","positive-autistic-identity-parent-webinar","unicef-kazakhstan-play-brain-development","nine-steps-parent-training-materials"]) {
+    assert.ok(!newCards.some(card => card.includes('id="course-' + slug + '"')),
+      'Excluded resource must not appear in ' + lang + ': ' + slug);
+  }
   // UBC announced mandatory fees from 19 November 2026. Preserve an explicit exclusion check.
   assert.ok(!html.includes('autism-and-neurodiversity-in-primary-care/') &&
     !html.includes('course-ubc-neurodiversity-primary-care'),

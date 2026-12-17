@@ -16,7 +16,7 @@ conflictOfInterest: "No financial relationship or paid placement is claimed for 
 publishedAt: 2026-12-17
 updatedAt: 2026-12-17
 reviewDueAt: 2027-03-17
-draft: false
+draft: true
 provider: "UNICEF Kazakhstan"
 learningKind: materials
 topicArea: development
