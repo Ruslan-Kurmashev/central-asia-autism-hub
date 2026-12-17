@@ -709,6 +709,9 @@ for (const [locale, copy] of Object.entries(expected)) {
   assert.ok(multidisciplinaryLabel && referralField('slug'), locale + ': missing referral title or slug');
   const referralHref = '/central-asia-autism-hub/kz/' + locale + '/professionals/' + referralField('slug') + '/';
   assert.ok(guidelinesPanel && toolsPanel, locale + ': resource panels missing');
+  const appraisalThumbs = [...guidelinesPanel.matchAll(/<img\b[^>]*class="professional-directory__appraisal-thumbnail"[^>]*>/g)];
+  assert.equal(appraisalThumbs.length, 1, locale + ': introductory article thumbnail missing or duplicated');
+  assert.ok(appraisalThumbs[0][0].includes('src="/central-asia-autism-hub/images/editorial/photos/professional-guideline-appraisal-documents.jpg"') && appraisalThumbs[0][0].includes('alt=""'), locale + ': introductory article must use its existing approved cover as a decorative thumbnail');
   assert.ok(!guidelinesPanel.includes(multidisciplinaryLabel), locale + ': coordination roadmap must not appear under standards');
   const countryFlags = [...guidelinesPanel.matchAll(/<img\b[^>]*class="professional-directory__country-flag"[^>]*>/g)].map(match => match[0]);
   const flagCodes = ['kz', 'gb', 'us', 'au', 'ca', 'fr', 'nz'];

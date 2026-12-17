@@ -263,6 +263,9 @@ const forGroup = (group: Group) => {
               <li class="professional-directory__item">
               {record ? (
                 <a class="professional-directory__item-link" href={articlePath(locale, 'professionals', record.data.slug)}>
+                  {resource.id === 'g01' && record.data.featuredImage && (
+                    <img class="professional-directory__appraisal-thumbnail" src={record.data.featuredImage} alt="" width="112" height="70" decoding="async" />
+                  )}
                   <span class="professional-directory__item-title">{record.data.title}</span>
                   <span class="professional-directory__item-arrow" aria-hidden="true">→</span>
                 </a>

@@ -432,6 +432,18 @@ try {
         return Boolean(link);
       });
       verify(entered, marker + ': guidelines entry missing');
+      const appraisalThumbnail = await evaluate(async () => {
+        const row = document.querySelector('#professional-guidelines .professional-directory__list > li.professional-directory__item');
+        const image = row?.querySelector('img.professional-directory__appraisal-thumbnail');
+        const title = row?.querySelector('.professional-directory__item-title');
+        if (!image || !title) return false;
+        await image.decode().catch(() => {});
+        const a = image.getBoundingClientRect(), b = row.getBoundingClientRect(), t = title.getBoundingClientRect();
+        return image.naturalWidth > 0 && image.getAttribute('src')?.endsWith('/professional-guideline-appraisal-documents.jpg') &&
+          a.width > 0 && a.height > 0 && a.left >= b.left && a.right <= b.right+1 && a.top >= b.top && a.bottom <= b.bottom+1 &&
+          (a.right <= t.left+1 || a.bottom <= t.top+1) && document.documentElement.scrollWidth <= innerWidth+3;
+      });
+      verify(appraisalThumbnail, marker + ': introductory thumbnail missing, broken or overlapping text');
       const state = await evaluate(() => {
         const disclosure = document.querySelector('details.professional-directory__kz-disclosure');
         const summary = disclosure?.querySelector(':scope > summary');

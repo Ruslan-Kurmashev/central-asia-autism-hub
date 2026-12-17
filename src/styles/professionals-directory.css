@@ -316,6 +316,29 @@
   color: var(--color-ink);
   text-decoration: none;
 }
+.professional-directory__item-link:has(> .professional-directory__appraisal-thumbnail) {
+  display: grid;
+  grid-template-columns: clamp(4rem, 9vw, 7rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.5rem, 1.5vw, 1rem);
+}
+.professional-directory__appraisal-thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-radius: .5rem;
+}
+@media (max-width: 38rem) {
+  .professional-directory__item-link:has(> .professional-directory__appraisal-thumbnail) {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .professional-directory__appraisal-thumbnail {
+    grid-column: 1 / -1;
+    width: min(100%, 8rem);
+  }
+}
 .professional-directory__item-link:hover {
   color: var(--color-primary-dark);
 }
