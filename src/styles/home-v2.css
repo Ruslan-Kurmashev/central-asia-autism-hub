@@ -520,6 +520,7 @@
   color: #326f80;
   pointer-events: none;
 }
+.home-v2__source-ornament--mobile { display: none; }
 .home-v2__source-grid {
   list-style: none;
   padding: 0;
@@ -578,7 +579,18 @@
   .home-v2__source-brand img { width: 4rem; height: 4rem; }
   .home-v2__source-card { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; min-height: 5.5rem; }
   .home-v2__source-grid { gap: 1.2rem; }
-  .home-v2__source-ornament { width: 11.25rem; height: 10rem; bottom: -2.5rem; right: -1.875rem; }
+  .home-v2__source-ornament { display: none; }
+  .home-v2__source-ornament--mobile {
+    display: block;
+    width: clamp(2.5rem, 11vw, 4.5rem);
+    height: auto;
+    max-height: calc(100% - 2rem);
+    top: 50%;
+    bottom: auto;
+    right: 0.75rem;
+    transform: translateY(-50%);
+  }
+  .home-v2__source-intro { padding-right: clamp(4rem, 17vw, 6rem); }
 }
 
 /* Footer */

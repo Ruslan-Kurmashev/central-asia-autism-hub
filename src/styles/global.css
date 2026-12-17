@@ -1629,6 +1629,24 @@ details.nav-disclosure:not([open]) > .primary-nav {
   height: 3.25rem;
 }
 
+/* Anchor the collapsible navigation to the full header, not its narrow trigger. */
+@media (max-width: 80rem) {
+  .site-header .nav-disclosure { position: static; }
+  .site-header .nav-disclosure .primary-nav {
+    top: 100%;
+    left: 0.875rem;
+    right: 0.875rem;
+    width: auto;
+    max-width: none;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    max-height: calc(100vh - 10rem);
+    max-height: calc(100dvh - 10rem);
+  }
+  .site-header .primary-nav a,
+  .site-header .primary-nav__dropdown > summary { overflow-wrap: anywhere; }
+}
+
 @media print {
   .site-footer__visits {
     display: none !important;
