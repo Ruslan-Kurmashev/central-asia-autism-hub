@@ -313,24 +313,26 @@ const dateFormatter = new Intl.DateTimeFormat(DATE_LOCALES[locale], {
                     <h2 id="home-v2-sources-title">{homeV2Labels.sourcesHeading}</h2>
                     <p>{homeV2Labels.sourcesLead}</p>
                   </div>
-                  <svg class="home-v2__source-ornament" viewBox="0 0 64 400" fill="none" aria-hidden="true" focusable="false">
-                    <defs>
-                      <g id="home-evidence-braid-half" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M32 9C24 0 9 2 7 15C5 23 10 30 17 30C23 30 27 25 25 20C23 14 15 15 15 21"/>
-                        <path d="M12 28C16 39 15 49 8 56C19 52 24 36 32 17C31 33 22 51 12 65C3 78 7 91 18 94C28 97 32 89 32 82C32 75 28 70 22 71C16 72 16 79 21 81"/>
-                        <path d="M32 54C28 62 25 65 20 64C24 69 29 69 32 76" stroke-width="2.6"/>
-                      </g>
-                      <g id="home-evidence-braid-unit">
-                        <use href="#home-evidence-braid-half"/>
-                        <use href="#home-evidence-braid-half" transform="translate(64 0) scale(-1 1)"/>
-                        <path d="M32 46V66M32 94V98" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-                      </g>
-                    </defs>
-                    <use href="#home-evidence-braid-unit" transform="translate(0 3)"/>
-                    <use href="#home-evidence-braid-unit" transform="translate(0 199) scale(1 -1)"/>
-                    <use href="#home-evidence-braid-unit" transform="translate(0 201)"/>
-                    <use href="#home-evidence-braid-unit" transform="translate(0 397) scale(1 -1)"/>
-                  </svg>
+                  <span class="home-v2__source-ornament-rail" aria-hidden="true">
+                    <svg class="home-v2__source-ornament" viewBox="0 0 64 400" preserveAspectRatio="xMaxYMid meet" fill="none" aria-hidden="true" focusable="false">
+                      <defs>
+                        <g id="home-evidence-braid-half" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M32 9C24 0 9 2 7 15C5 23 10 30 17 30C23 30 27 25 25 20C23 14 15 15 15 21"/>
+                          <path d="M12 28C16 39 15 49 8 56C19 52 24 36 32 17C31 33 22 51 12 65C3 78 7 91 18 94C28 97 32 89 32 82C32 75 28 70 22 71C16 72 16 79 21 81"/>
+                          <path d="M32 54C28 62 25 65 20 64C24 69 29 69 32 76" stroke-width="2.6"/>
+                        </g>
+                        <g id="home-evidence-braid-unit">
+                          <use href="#home-evidence-braid-half"/>
+                          <use href="#home-evidence-braid-half" transform="translate(64 0) scale(-1 1)"/>
+                          <path d="M32 46V66M32 94V98" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        </g>
+                      </defs>
+                      <use href="#home-evidence-braid-unit" transform="translate(0 3)"/>
+                      <use href="#home-evidence-braid-unit" transform="translate(0 199) scale(1 -1)"/>
+                      <use href="#home-evidence-braid-unit" transform="translate(0 201)"/>
+                      <use href="#home-evidence-braid-unit" transform="translate(0 397) scale(1 -1)"/>
+                    </svg>
+                  </span>
                 </div>
                 <ul class="home-v2__source-grid" aria-label={homeV2Labels.sourcesHeading}>
                   {homeV2Labels.sourceCards.map((card, index) => (

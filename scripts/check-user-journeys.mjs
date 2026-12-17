@@ -183,10 +183,17 @@ try {
         const order=stacked?p.bottom<=l.top+1:p.right<=l.left+1;
         const box=ornament.getBBox(), vb=ornament.viewBox.baseVal;
         const artworkContained=box.x>=vb.x&&box.y>=vb.y&&box.x+box.width<=vb.x+vb.width&&box.y+box.height<=vb.y+vb.height;
+        const matrix=ornament.getScreenCTM();
+        const artTop=new DOMPoint(box.x,box.y).matrixTransform(matrix);
+        const artBottom=new DOMPoint(box.x+box.width,box.y+box.height).matrixTransform(matrix);
+        const heightCoverage=(artBottom.y-artTop.y)/p.height;
+        const rightGap=p.right-artBottom.x;
+        const fullHeight=heightCoverage>=.85&&artTop.y>=p.top&&artBottom.y<=p.bottom+1;
+        const atRight=rightGap>=0&&rightGap<=24;
         panel.scrollIntoView({block:'start',behavior:'instant'});
-        return {present:true,inside,noOverlap,order,stacked,four:ornament.querySelectorAll(':scope > use').length===4,artworkContained,visible:o.width>0&&o.height>0};
+        return {present:true,inside,noOverlap,order,stacked,four:ornament.querySelectorAll(':scope > use').length===4,artworkContained,fullHeight,atRight,heightCoverage,rightGap,visible:o.width>0&&o.height>0};
       });
-      verify(evidence.present&&evidence.inside&&evidence.noOverlap&&evidence.order&&evidence.four&&evidence.artworkContained&&evidence.visible,
+      verify(evidence.present&&evidence.inside&&evidence.noOverlap&&evidence.order&&evidence.four&&evidence.artworkContained&&evidence.fullHeight&&evidence.atRight&&evidence.visible,
         marker+': evidence panel or ornament layout invalid '+JSON.stringify(evidence));
       console.log('USER_JOURNEY_EVIDENCE '+marker+' '+JSON.stringify(evidence));
       await screenshot(locale,width,'evidence');
