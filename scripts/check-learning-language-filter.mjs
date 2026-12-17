@@ -92,8 +92,40 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     assert.ok(matches[0].includes('data-language="' + teachingLanguage + '"'),
       'Incorrect actual teaching language on ' + lang + ': ' + url);
   }
-  assert.equal(newCards.length, 55,
-    'Exactly 55 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
+  // Four Kazakhstan learning resources added on 17 December 2026.
+  for (const [url, languages, audience, topic] of [
+  [
+    "https://unde-sfa.kz/kk/videos",
+    "ru kk",
+    "parents",
+    "development"
+  ],
+  [
+    "https://www.youtube.com/playlist?list=PLRo3PSP-H1eoFae1BQzI5BIQ62fTRInBv",
+    "kk",
+    "professionals",
+    "inclusion"
+  ],
+  [
+    "https://mooc-caiu.kz/course/%D0%B8%D0%BD%D0%BA%D0%BB%D1%8E%D0%B7%D0%B8%D0%B2-%D0%B1%D1%96%D0%BB%D1%96%D0%BC-%D0%B1%D0%B5%D1%80%D1%83/",
+    "kk",
+    "professionals",
+    "inclusion"
+  ],
+  [
+    "https://www.unicef.org/kazakhstan/kk/%D0%BE%D0%B9%D1%8B%D0%BD%D0%BD%D1%8B%D2%A3-%D0%B1%D0%B0%D0%BB%D0%B0-%D0%BC%D0%B8%D1%8B%D0%BD-%D2%9B%D0%B0%D0%BB%D0%B0%D0%B9-%D0%B4%D0%B0%D0%BC%D1%8B%D1%82%D0%B0%D1%82%D1%8B%D0%BD%D0%B4%D1%8B%D2%93%D1%8B-%D0%B6%D0%B0%D0%B9%D0%BB%D1%8B-%D0%B0%D1%82%D0%B0-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0%D1%80%D2%93%D0%B0-%D0%B0%D1%80%D0%BD%D0%B0%D0%BB%D2%93%D0%B0%D0%BD-%D1%88%D0%B0%D2%93%D1%8B%D0%BD-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%BA%D0%BB%D0%B0%D1%81%D1%81",
+    "kk",
+    "parents",
+    "development"
+  ]
+]) {
+    const matched = newCards.filter(card => card.includes(url));
+    assert.equal(matched.length, 1, 'Kazakhstan resource must appear exactly once on ' + lang + ': ' + url);
+    assert.ok(matched[0].includes('data-language="' + languages + '"'), 'Incorrect teaching languages on ' + lang + ': ' + url);
+    assert.ok(matched[0].includes('data-audience="' + audience + '"') && matched[0].includes('data-topic="' + topic + '"'), 'Incorrect Kazakhstan resource filters on ' + lang + ': ' + url);
+  }
+  assert.equal(newCards.length, 59,
+    'Exactly 59 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
   // UBC announced mandatory fees from 19 November 2026. Preserve an explicit exclusion check.
   assert.ok(!html.includes('autism-and-neurodiversity-in-primary-care/') &&
     !html.includes('course-ubc-neurodiversity-primary-care'),
