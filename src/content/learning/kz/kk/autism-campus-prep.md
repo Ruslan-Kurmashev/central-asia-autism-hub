@@ -33,8 +33,8 @@ costLabel: "Тегін"
 externalUrl: "https://aidecanada.ca/resources/learn/community-inclusion/autism-campus-prep"
 lastVerifiedAt: 2026-12-18
 projectOwned: false
-registrationStatus: "AIDE Canada сайтындағы курс бетін ашып, оқуды бастау сілтемесіне өтіңіз. Курс ағылшын тілінде. Тіркелу талаптары мен Қазақстаннан қол жеткізу мүмкіндігі тәуелсіз түрде расталмаған."
-completionOutcome: "Өз қарқынымен оқуға арналған тоғыз модуль. Сертификаттың немесе академиялық кредиттің берілуі расталмаған."
+registrationStatus: "AIDE Canada сайтындағы курс бетін ашып, оқуды бастау сілтемесіне өтіңіз. Курс ағылшын тілінде."
+completionOutcome: "Өз қарқынымен оқуға арналған тоғыз модуль. Ұйымдастырушы курсты аяқтау сертификаты немесе академиялық кредит берілетінін көрсетпейді."
 resourceDisclaimerType: external
 sources:
   - title: "Autism Campus Prep course description and access link"

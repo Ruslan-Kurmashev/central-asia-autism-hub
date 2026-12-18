@@ -45,9 +45,10 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
   ]) {
     assert.ok(html.includes(link), 'Missing localized learning course on ' + lang + ': ' + link);
   }
-  // Nine remaining approved free-to-learn providers must appear as nine separate
+  // Ten approved free-to-learn providers must appear as ten separate
   // cards on each UI language. The filter language is the teaching language.
   const newlyApproved = [
+    ["https://aidecanada.ca/resources/learn/community-inclusion/autism-campus-prep", "en"],
     [
         "https://pedagog-course.autism.help/",
         "ru"
@@ -118,8 +119,8 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     assert.ok(matched[0].includes('data-language="' + languages + '"'), 'Incorrect teaching languages on ' + lang + ': ' + url);
     assert.ok(matched[0].includes('data-audience="' + audience + '"') && matched[0].includes('data-topic="' + topic + '"'), 'Incorrect Kazakhstan resource filters on ' + lang + ': ' + url);
   }
-  assert.equal(newCards.length, 55,
-    'Exactly 55 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
+  assert.equal(newCards.length, 56,
+    'Exactly 56 unique course cards expected on ' + lang + ', after grouping bilingual Orleu versions');
   // Owner-approved removal of single-session resources and facilitator materials.
   for (const slug of ["autism-diversity-lecture-one","positive-autistic-identity-parent-webinar","unicef-kazakhstan-play-brain-development","nine-steps-parent-training-materials"]) {
     assert.ok(!newCards.some(card => card.includes('id="course-' + slug + '"')),
@@ -197,6 +198,7 @@ for (const [lang, languageLabel] of Object.entries(labels)) {
     const priceLabel = { ru: 'Стоимость', kk: 'Құны', en: 'Price' }[lang];
   assert.equal(cardBlocks.length, itemCount, `Incomplete course cards on ${lang}`);
   for (const card of cardBlocks) {
+    assert.ok(!card.includes('course-catalogue__checked'), `Internal verification date must not be shown on ${lang}`);
     assert.ok(card.includes(priceLabel) && card.includes('course-catalogue__meta'), `Course cost hidden on ${lang}`);
     assert.ok(card.includes('course-catalogue__outcome'), `Course credential outcome hidden on ${lang}`);
     assert.ok(card.includes('course-catalogue__access'), `Course access instructions hidden on ${lang}`);

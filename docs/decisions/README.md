@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-18: Course catalogue verification display](2026-12-18-course-catalogue-review-display.md). Preserve source and verification metadata for editorial use without showing verification dates on public course cards.
+
 - [2026-12-17: Assessment flow circular illustrations](2026-12-17-assessment-flow-icons.md). Match the five stage icons and file library icon to the approved homepage and professional directory illustration style.
 
 - [2026-12-17: Introductory guideline article thumbnail](2026-12-17-guideline-appraisal-thumbnail.md). Show the existing approved cover beside the numbered G01 article in the professional guidelines list, preserving the seven country flags.

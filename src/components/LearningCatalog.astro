@@ -19,7 +19,7 @@ const copy = {
     topics: { autism: 'Основы аутизма', development: 'Развитие ребёнка', inclusion: 'Инклюзивное образование', support: 'Подходы к поддержке' },
     types: { course: 'Курс', module: 'Учебный модуль', lecture: 'Лекция', materials: 'Учебные материалы', webinar: 'Вебинар' },
     price: 'Стоимость', provider: 'Разработчик', duration: 'Продолжительность',
-    openByKind: { course: 'Перейти к курсу', module: 'Открыть учебный модуль', lecture: 'Перейти к лекции', materials: 'Открыть материалы', webinar: 'Перейти к вебинару' }, verified: 'Проверено', details: 'Как начать обучение', outcome: 'Что выдаётся после прохождения',
+    openByKind: { course: 'Перейти к курсу', module: 'Открыть учебный модуль', lecture: 'Перейти к лекции', materials: 'Открыть материалы', webinar: 'Перейти к вебинару' }, details: 'Как начать обучение', outcome: 'Что выдаётся после прохождения',
     openLanguage: 'Открыть',
     count: 'Найдено', resultWord: 'учебных материалов', noResults: 'По выбранным условиям учебные материалы не найдены.',
     empty: 'Курсы пока готовятся к публикации.',
@@ -35,7 +35,7 @@ const copy = {
     topics: { autism: 'Аутизм негіздері', development: 'Баланың дамуы', inclusion: 'Инклюзивті білім беру', support: 'Қолдау тәсілдері' },
     types: { course: 'Курс', module: 'Оқу модулі', lecture: 'Дәріс', materials: 'Оқу материалдары', webinar: 'Вебинар' },
     price: 'Құны', provider: 'Дайындаған ұйым', duration: 'Ұзақтығы',
-    openByKind: { course: 'Курсқа өту', module: 'Оқу модуліне өту', lecture: 'Дәріске өту', materials: 'Оқу материалдарын ашу', webinar: 'Вебинарға өту' }, verified: 'Тексерілді', details: 'Оқуды қалай бастауға болады', outcome: 'Оқуды аяқтаған соң не беріледі',
+    openByKind: { course: 'Курсқа өту', module: 'Оқу модуліне өту', lecture: 'Дәріске өту', materials: 'Оқу материалдарын ашу', webinar: 'Вебинарға өту' }, details: 'Оқуды қалай бастауға болады', outcome: 'Оқуды аяқтаған соң не беріледі',
     openLanguage: 'Ашу',
     count: 'Табылды', resultWord: 'оқу материалы', noResults: 'Таңдалған шарттарға сәйкес оқу материалы табылмады.',
     empty: 'Курстар жариялауға дайындалып жатыр.',
@@ -51,7 +51,7 @@ const copy = {
     topics: { autism: 'Autism essentials', development: 'Child development', inclusion: 'Inclusive education', support: 'Support approaches' },
     types: { course: 'Course', module: 'Learning module', lecture: 'Lecture', materials: 'Learning materials', webinar: 'Webinar' },
     price: 'Price', provider: 'Developed by', duration: 'Duration',
-    openByKind: { course: 'Go to course', module: 'Open learning module', lecture: 'Go to lecture', materials: 'Open learning materials', webinar: 'Go to webinar' }, verified: 'Checked', details: 'How to start', outcome: 'What you receive upon completion',
+    openByKind: { course: 'Go to course', module: 'Open learning module', lecture: 'Go to lecture', materials: 'Open learning materials', webinar: 'Go to webinar' }, details: 'How to start', outcome: 'What you receive upon completion',
     openLanguage: 'Open',
     count: 'Found', resultWord: 'learning resources', noResults: 'No learning resources match the selected filters.',
     empty: 'Courses are being prepared for publication.',
@@ -64,7 +64,6 @@ const languages = {
   kk: {ru:'Орысша', kk:'Қазақша', en:'Ағылшынша'},
   en: {ru:'Russian', kk:'Kazakh', en:'English'},
 } as const;
-const dateFormat = new Intl.DateTimeFormat(locale === 'ru' ? 'ru-KZ' : locale === 'kk' ? 'kk-KZ' : 'en-GB', { day:'numeric', month:'short', year:'numeric' });
 // These two Orleu programmes have separate RU and KK course pages but the
 // same curriculum. Keep both source records and links, grouping only the cards.
 
@@ -173,11 +172,6 @@ const availableTopics = [...new Set(items.map((entry) => entry.data.topicArea).f
                 )}
                 {entry.data.completionOutcome && (
                   <p class="course-catalogue__outcome"><strong>{t.outcome}:</strong> {entry.data.completionOutcome}</p>
-                )}
-                {entry.data.lastVerifiedAt && (
-                  <small class="course-catalogue__checked">
-                    {t.verified}: <time datetime={entry.data.lastVerifiedAt.toISOString()}>{dateFormat.format(entry.data.lastVerifiedAt)}</time>
-                  </small>
                 )}
               </div>
               <div class="course-catalogue__action">
