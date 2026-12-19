@@ -34,6 +34,12 @@ const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css',
 const server = createServer(async (req,res) => {
   try {
     const url = new URL(req.url, 'http://localhost');
+    // Test-only endpoint: report presence, never log or return the referrer value.
+    if (url.pathname === base + '/__qa-referrer') {
+      res.writeHead(200, { 'Content-Type':'application/json', 'Cache-Control':'no-store' });
+      res.end(JSON.stringify({ hasReferrer: Boolean(req.headers.referer) }));
+      return;
+    }
     let requestPath = decodeURIComponent(url.pathname);
     if (!requestPath.startsWith(base + '/')) { res.writeHead(404); res.end(); return; }
     requestPath = requestPath.slice(base.length);
@@ -155,6 +161,19 @@ try {
         brokenImages:[...document.images].filter(img=>img.complete&&img.naturalWidth===0).map(x=>x.src).slice(0,5),
       }));
       verify(v.lang===locale,marker+': wrong HTML lang');
+      const referrer = await evaluate(async () => {
+        const policy = document.querySelector('head meta[name="referrer"]')?.content;
+        const endpoint = '/central-asia-autism-hub/__qa-referrer';
+        const implicit = await fetch(endpoint, {cache:'no-store'});
+        const explicit = await fetch(endpoint, {cache:'no-store', referrerPolicy:'same-origin'});
+        return {
+          policy,
+          implicit: implicit.ok && (await implicit.json()).hasReferrer === false,
+          control: explicit.ok && (await explicit.json()).hasReferrer === true,
+        };
+      });
+      verify(referrer.policy==='no-referrer'&&referrer.implicit&&referrer.control,
+        marker+': default referrer policy not enforced '+JSON.stringify(referrer));
       verify(v.h1===1&&v.main,marker+': missing or repeated main heading');
       verify(v.overflow<=3,marker+': horizontal overflow by '+v.overflow+'px');
       verify(v.navbar&&v.languages.length===3,marker+': navigation / language switch unavailable');
@@ -269,6 +288,8 @@ try {
       verify(course.external,marker+': course has no safe external registration link');
       // The global search uses an asynchronously fetched local JSON index.
       await navigate(base+'/kz/'+locale+'/search/',width);
+      verify(await evaluate(()=>document.querySelector('head meta[name="referrer"]')?.content==='no-referrer'),
+        marker+': search referrer policy missing');
       const privateSearch=await evaluate(()=>{
         const input=document.querySelector('[data-search-query]');
         if(!input)return null;
@@ -309,6 +330,8 @@ try {
       verify(legacySearch.queryAbsent&&legacySearch.input.length>0,marker+': legacy search link not scrubbed');
       // Public guide: content, headings and functioning table-of-contents anchors.
       await navigate(articleRoutes[locale],width);
+      verify(await evaluate(()=>document.querySelector('head meta[name="referrer"]')?.content==='no-referrer'),
+        marker+': article referrer policy missing');
       const article=await evaluate(()=>{
         const body=document.querySelector('.article-v2__body');
         const toc=document.querySelector('.article-v2__sidebar a[href^="#"]');
