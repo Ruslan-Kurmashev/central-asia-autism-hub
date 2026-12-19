@@ -44,6 +44,7 @@ const isNotFoundPage = /\/404(?:\/|\.html)$/.test(Astro.url.pathname);
 <html lang={LANGUAGE_META[pageLocale].htmlLang}>
   <head>
     <meta charset="UTF-8" />
+    <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
