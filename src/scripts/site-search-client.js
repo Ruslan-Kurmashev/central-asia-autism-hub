@@ -1,4 +1,4 @@
-// Static, browser-only search. Queries are never sent to an external search service.
+// Static, browser-only search. Keep typed queries in memory, not in the URL.
 const labels = {
   ru: { loading: 'Загрузка каталога…', failure: 'Не удалось загрузить поиск. Обновите страницу.', empty: 'По запросу ничего не найдено. Попробуйте другое слово или раздел.', found: 'Найдено: ', count: ' материалов', onlyRussian: 'Только на русском', course: 'Курс', article: 'Материал', shown: 'Показано: ' },
   kk: { loading: 'Каталог жүктелуде…', failure: 'Іздеуді жүктеу мүмкін болмады. Бетті жаңартыңыз.', empty: 'Ештеңе табылмады. Басқа сөзді немесе бөлімді таңдаңыз.', found: 'Табылды: ', count: ' материал', onlyRussian: 'Тек орыс тілінде', course: 'Курс', article: 'Материал', shown: 'Көрсетілді: ' },
@@ -22,8 +22,17 @@ for (const root of document.querySelectorAll('[data-site-search]')) {
   const status = root.querySelector('[data-search-status]');
   const results = root.querySelector('[data-search-results]');
   const more = root.querySelector('[data-search-more]');
-  const initialQuery = new URLSearchParams(window.location.search).get('q') || '';
-  queryInput.value = initialQuery.slice(0, 120);
+  const replaceSearchParams = (params) => {
+    const next = window.location.pathname + (params.size ? '?' + params : '') + window.location.hash;
+    if (next !== window.location.pathname + window.location.search + window.location.hash) {
+      window.history.replaceState(null, '', next);
+    }
+  };
+  // Accept existing deep links once, then remove the query before fetching the index.
+  const initialParams = new URLSearchParams(window.location.search);
+  queryInput.value = (initialParams.get('q') || '').slice(0, 120);
+  initialParams.delete('q');
+  replaceSearchParams(initialParams);
   let items = [];
   let matches = [];
   let shown = 0;
@@ -69,9 +78,9 @@ for (const root of document.querySelectorAll('[data-site-search]')) {
     more.hidden = true;
     shown = 0;
     const params = new URLSearchParams(window.location.search);
-    if (q) params.set('q', q); else params.delete('q');
+    params.delete('q');
     if (selected !== 'all') params.set('section', selected); else params.delete('section');
-    window.history.replaceState(null, '', window.location.pathname + (params.size ? '?' + params : '') + window.location.hash);
+    replaceSearchParams(params);
     if (!q) { status.textContent = root.dataset.initial || (locale === 'ru' ? 'Введите запрос.' : locale === 'kk' ? 'Іздеу сөзін енгізіңіз.' : 'Enter a search term.'); return; }
     if (loadError) { status.textContent = tr.failure; return; }
     if (!items.length) { status.textContent = tr.loading; return; }

@@ -268,7 +268,19 @@ try {
       verify(course.none===0&&course.empty,marker+': course empty state incorrect');
       verify(course.external,marker+': course has no safe external registration link');
       // The global search uses an asynchronously fetched local JSON index.
-      await navigate(base+'/kz/'+locale+'/search/?q='+encodeURIComponent(locale==='en'?'autism':'аутизм'),width);
+      await navigate(base+'/kz/'+locale+'/search/',width);
+      const privateSearch=await evaluate(()=>{
+        const input=document.querySelector('[data-search-query]');
+        if(!input)return null;
+        input.value='autismhub-privacy-regression-marker';
+        input.dispatchEvent(new Event('input',{bubbles:true}));
+        const privateUrl=!new URLSearchParams(location.search).has('q')&&!location.href.includes(input.value);
+        const noNativeQuery=!input.hasAttribute('name');
+        input.value=document.documentElement.lang.startsWith('en')?'autism':'аутизм';
+        input.dispatchEvent(new Event('input',{bubbles:true}));
+        return {privateUrl,noNativeQuery,queryAbsent:!new URLSearchParams(location.search).has('q')};
+      });
+      verify(privateSearch?.privateUrl&&privateSearch.noNativeQuery&&privateSearch.queryAbsent,marker+': search query exposed in URL or native form submission');
       let searched=false,latest='';
       for(let attempt=0;attempt<90;attempt++){
         const state=await evaluate(()=>({
@@ -281,6 +293,20 @@ try {
         await delay(90);
       }
       verify(searched,marker+': global search produced no results ('+latest.slice(0,240)+')');
+      const filterPrivacy=await evaluate(()=>{
+        const select=document.querySelector('[data-search-section]');
+        if(!select)return false;
+        select.value='parents';select.dispatchEvent(new Event('change',{bubbles:true}));
+        const params=new URLSearchParams(location.search);
+        return params.get('section')==='parents'&&!params.has('q');
+      });
+      verify(filterPrivacy,marker+': search filter URL lost or contains private query');
+      await navigate(base+'/kz/'+locale+'/search/?q='+encodeURIComponent(locale==='en'?'autism':'аутизм'),width);
+      const legacySearch=await evaluate(()=>({
+        input:document.querySelector('[data-search-query]')?.value||'',
+        queryAbsent:!new URLSearchParams(location.search).has('q'),
+      }));
+      verify(legacySearch.queryAbsent&&legacySearch.input.length>0,marker+': legacy search link not scrubbed');
       // Public guide: content, headings and functioning table-of-contents anchors.
       await navigate(articleRoutes[locale],width);
       const article=await evaluate(()=>{

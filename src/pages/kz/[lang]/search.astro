@@ -100,7 +100,7 @@ const endpoint = import.meta.env.BASE_URL + 'search-index.json';
       <form role="search" class="site-search__form" data-search-form>
         <label for="global-site-query">{copy.label}</label>
         <div class="site-search__input-row">
-          <input id="global-site-query" type="search" name="q" data-search-query
+          <input id="global-site-query" type="search" data-search-query
             autocomplete="off" maxlength="120" placeholder={copy.placeholder} />
           <button type="submit">{copy.action}</button>
         </div>
