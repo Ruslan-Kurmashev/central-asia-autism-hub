@@ -33,6 +33,7 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 - [2026-12-16: Branded homepage evidence block](2026-12-16-homepage-evidence-design.md). Replace the four equal cards with the approved asymmetric layout, original logo, restrained ornament and custom circular illustrations in RU, KK and EN.
 
+- [2026-12-19: Custom-domain preview preparation](2026-12-19-custom-domain-preview.md). Isolated non-indexable artifact for autismkz.com, no DNS or production cutover.
 - [2026-12-11: Language-first public URLs on the Kazakhstan custom domain](2026-12-11-custom-domain-language-routes.md). Remove `/kz/` only during the approved future migration, preserve all locale and content relationships, and keep the live GitHub Pages routes until cutover.
 
 - [2026-12-10: Professional library header](2026-12-10-professional-library-header.md). Remove the overall Published count from the top-level professional directory in all locales. Keep area and catalogue counts and genuine publication statuses.
