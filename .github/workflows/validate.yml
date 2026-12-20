@@ -72,13 +72,13 @@ jobs:
 
       # Private migration artifact only. Existing validation and deployment stay intact.
       - name: Prepare and verify custom-domain preview
-        if: github.head_ref == 'migration/autismkz-preview'
+        if: startsWith(github.head_ref, 'migration/autismkz-')
         run: |
           python scripts/test-prepare-custom-domain.py
           python scripts/prepare-custom-domain.py
 
       - name: Browser QA of custom-domain preview
-        if: github.head_ref == 'migration/autismkz-preview'
+        if: startsWith(github.head_ref, 'migration/autismkz-')
         env:
           QA_CUSTOM_DOMAIN: '1'
           QA_BASE_SHA: ${{ github.event.pull_request.base.sha }}
@@ -87,7 +87,7 @@ jobs:
           node scripts/check-user-journeys.mjs
 
       - name: Upload validated non-indexable preview artifact
-        if: github.head_ref == 'migration/autismkz-preview'
+        if: startsWith(github.head_ref, 'migration/autismkz-')
         uses: actions/upload-artifact@v4
         with:
           name: autismkz-preview
