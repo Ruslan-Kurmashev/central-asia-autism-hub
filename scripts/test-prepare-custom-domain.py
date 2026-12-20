@@ -37,6 +37,11 @@ class MigrationTests(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertEqual(prepare.rewrite(value), value)
 
+    def test_cms_relative_preview_paths(self):
+        old = '    preview_path: "kz/kk/{{fields.section}}/{{fields.slug}}/"\nfolder: "src/content/pages/kz/kk"\n'
+        new = '    preview_path: "kk/{{fields.section}}/{{fields.slug}}/"\nfolder: "src/content/pages/kz/kk"\n'
+        self.assertEqual(prepare.rewrite_cms_config(old), new)
+
     def test_output_path(self):
         self.assertEqual(prepare.target(Path('kz/ru/parents/index.html')), Path('ru/parents/index.html'))
         self.assertEqual(prepare.target(Path('downloads/kz/ru/a.pdf')), Path('downloads/kz/ru/a.pdf'))
