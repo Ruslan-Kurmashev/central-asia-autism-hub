@@ -9,9 +9,11 @@ import { spawn, spawnSync } from 'node:child_process';
 import path from 'node:path';
 import os from 'node:os';
 
-const base = '/central-asia-autism-hub';
-const dist = path.resolve('dist');
-const outDir = path.resolve('docs/audit-results/site-browser-snapshots');
+const customDomain = process.env.QA_CUSTOM_DOMAIN === '1';
+const base = customDomain ? '' : '/central-asia-autism-hub';
+const country = customDomain ? '/' : '/kz/';
+const dist = path.resolve(customDomain ? 'dist-custom-domain' : 'dist');
+const outDir = path.resolve(customDomain ? 'docs/audit-results/custom-domain-browser-snapshots' : 'docs/audit-results/site-browser-snapshots');
 const locales = ['ru', 'kk', 'en'];
 const widths = [360, 768, 1440];
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -149,7 +151,7 @@ try {
     for(const width of widths){
       const marker=locale+' / '+width;
       console.log('USER_JOURNEY '+marker);
-      await navigate(base+'/kz/'+locale+'/',width);
+      await navigate(base+country+locale+'/',width);
       let v=await evaluate(()=>({
         lang:document.documentElement.lang,
         h1:document.querySelectorAll('main h1').length,
@@ -163,7 +165,8 @@ try {
       verify(v.lang===locale,marker+': wrong HTML lang');
       const referrer = await evaluate(async () => {
         const policy = document.querySelector('head meta[name="referrer"]')?.content;
-        const endpoint = '/central-asia-autism-hub/__qa-referrer';
+        const endpoint = location.pathname.startsWith('/central-asia-autism-hub/')
+          ? '/central-asia-autism-hub/__qa-referrer' : '/__qa-referrer';
         const implicit = await fetch(endpoint, {cache:'no-store'});
         const explicit = await fetch(endpoint, {cache:'no-store', referrerPolicy:'same-origin'});
         return {
@@ -261,7 +264,7 @@ try {
         console.log('USER_JOURNEY_EVENT_ARCHIVE '+marker+' '+JSON.stringify(eventTest));
       }
       // Static catalogue and in-browser filtering across all three languages.
-      await navigate(base+'/kz/'+locale+'/learning/',width);
+      await navigate(base+country+locale+'/learning/',width);
       const course=await evaluate(()=>{
         const root=document.querySelector('.course-catalogue');
         const items=[...document.querySelectorAll('[data-course-item]')];
@@ -287,7 +290,7 @@ try {
       verify(course.none===0&&course.empty,marker+': course empty state incorrect');
       verify(course.external,marker+': course has no safe external registration link');
       // The global search uses an asynchronously fetched local JSON index.
-      await navigate(base+'/kz/'+locale+'/search/',width);
+      await navigate(base+country+locale+'/search/',width);
       verify(await evaluate(()=>document.querySelector('head meta[name="referrer"]')?.content==='no-referrer'),
         marker+': search referrer policy missing');
       const privateSearch=await evaluate(()=>{
@@ -322,7 +325,7 @@ try {
         return params.get('section')==='parents'&&!params.has('q');
       });
       verify(filterPrivacy,marker+': search filter URL lost or contains private query');
-      await navigate(base+'/kz/'+locale+'/search/?q='+encodeURIComponent(locale==='en'?'autism':'аутизм'),width);
+      await navigate(base+country+locale+'/search/?q='+encodeURIComponent(locale==='en'?'autism':'аутизм'),width);
       const legacySearch=await evaluate(()=>({
         input:document.querySelector('[data-search-query]')?.value||'',
         queryAbsent:!new URLSearchParams(location.search).has('q'),
@@ -384,8 +387,8 @@ try {
   // Retired support URLs must remain reachable as static, base-path-aware redirects.
   const mergedSupportRedirects = [["kommunikatsiya-i-aac","aac"],["aided-language-modelling","aac"],["antecedent-based-interventions","povedenie-i-obuchenie"],["play-based-interventions","razvitie-vzaimodeystvie-i-igra"],["joint-attention","razvitie-vzaimodeystvie-i-igra"],["sensory-based-strategies","sensornye-osobennosti-i-adaptatsiya-sredy"],["sensory-diet","sensornye-osobennosti-i-adaptatsiya-sredy"],["samostoyatelnost-i-povsednevnye-navyki","obuchenie-povsednevnym-navykam"],["task-analysis","obuchenie-povsednevnym-navykam"],["adapted-cbt-autistic-people","cognitive-behavioral-therapy"]];
   for (const [oldSlug, newSlug] of mergedSupportRedirects) {
-    const source = path.join(dist, 'kz', 'ru', 'parents', oldSlug, 'index.html');
-    const destination = path.join(dist, 'kz', 'ru', 'parents', newSlug, 'index.html');
+    const source = path.join(dist, ...(customDomain ? [] : ['kz']), 'ru', 'parents', oldSlug, 'index.html');
+    const destination = path.join(dist, ...(customDomain ? [] : ['kz']), 'ru', 'parents', newSlug, 'index.html');
     const html = await readFile(source, 'utf8').catch(() => '');
     verify(/http-equiv=["']refresh["']/i.test(html) && html.includes(newSlug),
       'Merged support redirect missing or wrong: ' + oldSlug + ' -> ' + newSlug);
@@ -397,7 +400,7 @@ try {
   // Keep article URLs intact and show only actual locale-specific publications.
   for (const locale of locales) {
     for (const width of widths) {
-      await navigate(base + '/kz/' + locale + '/parents/', width);
+      await navigate(base + country + locale + '/parents/', width);
       const state = await evaluate(() => {
         const groups = [...document.querySelectorAll('.section-v2__accordion > details.section-v2__group')];
         const assessment = document.querySelector('details#assessment');
@@ -457,7 +460,7 @@ try {
   for (const locale of locales) {
     for (const width of widths) {
       const marker = 'Kazakhstan documents ' + locale + ' ' + width;
-      await navigate(base + '/kz/' + locale + '/professionals/assessment/', width);
+      await navigate(base + country + locale + '/professionals/assessment/', width);
       const assessmentIcons = await evaluate(() => {
         const icons = [...document.querySelectorAll('svg[data-assessment-icon]')];
         return {overflow:document.documentElement.scrollWidth-innerWidth, icons:icons.map(svg=>{
@@ -470,7 +473,7 @@ try {
       console.log('ASSESSMENT_ICONS '+marker+' '+JSON.stringify(assessmentIcons));
       await evaluate(()=>document.querySelector('.assessment-flow')?.scrollIntoView({block:'start',behavior:'instant'}));
       await screenshot(locale,width,'assessment-icons');
-      await navigate(base + '/kz/' + locale + '/professionals/', width);
+      await navigate(base + country + locale + '/professionals/', width);
       const directoryIcons = await evaluate(() => {
         const cards = [...document.querySelectorAll('.professional-directory__card')];
         return cards.map(card => {
@@ -539,7 +542,7 @@ try {
         };
       });
       const expected = ['education-support', 'healthcare-diagnosis', 'psychological-practice', 'social-support', 'rights-and-data']
-        .map(id => base + '/kz/' + locale + '/professionals/kazakhstan-documents/' + id + '/');
+        .map(id => base + country + locale + '/professionals/kazakhstan-documents/' + id + '/');
       verify(state.initiallyClosed && state.opened && state.closedAgain && state.unchanged,
         marker + ': disclosure does not toggle in place');
       verify(state.visible && JSON.stringify(state.links) === JSON.stringify(expected),
@@ -575,7 +578,7 @@ try {
       // Follow the real category return link and verify the same inline list reopens.
       await navigate(expected[0], width);
       const backHref = await evaluate(() => document.querySelector('a.kz-documents__back')?.getAttribute('href'));
-      const returnHref = base + '/kz/' + locale + '/professionals/?documents=kazakhstan#professional-guidelines';
+      const returnHref = base + country + locale + '/professionals/?documents=kazakhstan#professional-guidelines';
       verify(backHref === returnHref, marker + ': category return link must bypass the card overview');
       await navigate(returnHref, width);
       const returned = await evaluate(() => {
@@ -609,7 +612,7 @@ try {
   for (const locale of locales) {
     for (const width of widths) {
       const marker = 'About overview ' + locale + ' ' + width;
-      await navigate(base + '/kz/' + locale + '/about/', width);
+      await navigate(base + country + locale + '/about/', width);
       const state = await evaluate(() => {
         const root = document.querySelector('.about-overview');
         const metrics = [...(root?.querySelectorAll('[data-about-metric]') || [])].map(item => ({id:item.dataset.aboutMetric, value:Number(item.querySelector('.about-overview__metric-value')?.textContent)}));
@@ -624,7 +627,7 @@ try {
       });
       verify(state.h1 === 1 && state.workflow === 4 && state.offers === 5, marker + ': structure missing');
       verify(state.metrics.length === 4 && state.metrics.every(item => Number.isInteger(item.value) && item.value >= 0), marker + ': missing metric');
-      verify(state.links.join('|') === ['team','experts','contact'].map(page => base + '/kz/' + locale + '/about/' + page + '/').join('|'), marker + ': About navigation changed');
+      verify(state.links.join('|') === ['team','experts','contact'].map(page => base + country + locale + '/about/' + page + '/').join('|'), marker + ': About navigation changed');
       verify(state.overflow <= 3, marker + ': horizontal overflow');
       await screenshot(locale, width, 'about-overview');
       console.log('USER_JOURNEY_ABOUT ' + locale + ' ' + width + ' ' + JSON.stringify(state));
@@ -633,7 +636,7 @@ try {
 
   // Parent support taxonomy must open on click and expose every published RU resource exactly once.
   for (const width of widths) {
-    await navigate(base + '/kz/ru/parents/', width);
+    await navigate(base + country + 'ru/parents/', width);
     const state = await evaluate(() => {
       const support = document.querySelector('details#support');
       support?.querySelector(':scope > summary')?.click();
@@ -692,7 +695,7 @@ try {
 
   // A translated support group must never silently display resources in the wrong language.
   for (const locale of ['kk', 'en']) {
-    await navigate(base + '/kz/' + locale + '/parents/', 360);
+    await navigate(base + country + locale + '/parents/', 360);
     const localizedSupport = await evaluate(() => {
       const support = document.querySelector('details#support');
       support?.querySelector(':scope > summary')?.click();
@@ -701,7 +704,7 @@ try {
       return {
         groupCount: groups.length,
         links: hrefs.length,
-        allLocal: hrefs.every(href => href?.includes('/kz/' + document.documentElement.lang + '/parents/')),
+        allLocal: hrefs.every(href => href?.startsWith(location.pathname)),
         emptyStates: groups.filter(group => group.querySelector('.section-v2__empty')).length,
         allRowsWithImages: groups.every(group =>
           [...group.querySelectorAll(':scope > .section-v2__article-list > a.section-v2__article-row[href]')]
@@ -720,7 +723,7 @@ try {
   const changedPages = JSON.parse(await readFile(changedFile, 'utf8')).routes;
   for (const [index, route] of changedPages.entries()) {
     for (const width of widths) {
-      await navigate(route.pathname, width);
+      await navigate(customDomain ? route.pathname.replace(/^\/central-asia-autism-hub\/kz\//, '/') : route.pathname, width);
       const state = await evaluate(() => {
         const main = document.querySelector('main');
         const imgs = [...main?.querySelectorAll('img') || []];
@@ -752,7 +755,7 @@ try {
 
   // A Markdown task checklist must have checkbox squares without extra bullet markers.
   for (const width of widths) {
-    const route = base + '/kz/ru/parents/pervye-30-dney-posle-diagnoza-autizma-v-kazakhstane/';
+    const route = base + country + 'ru/parents/pervye-30-dney-posle-diagnoza-autizma-v-kazakhstane/';
     await navigate(route, width);
     const state = await evaluate(() => {
       const heading = [...document.querySelectorAll('.article-v2__body h2')]
@@ -789,7 +792,7 @@ try {
 
   // Regression: multi-column parent play tables must never split Russian words.
   for (const width of [360, 768, 900, 1440]) {
-    const route = base + '/kz/ru/parents/kak-razvivaetsya-igra-rebenka-i-uchastie-roditeley/';
+    const route = base + country + 'ru/parents/kak-razvivaetsya-igra-rebenka-i-uchastie-roditeley/';
     await navigate(route, width);
     const state = await evaluate(() => {
       const wrappers = [...document.querySelectorAll('.article-comparison-table-scroll')];
@@ -840,7 +843,7 @@ try {
 
   // Verify actual browser rendering, not just Markdown source or AST nodes.
   for (const width of [360, 1440]) {
-    await navigate(base+'/kz/ru/parents/kak-autichnye-deti-obshchayutsya/',width);
+    await navigate(base+country+'ru/parents/kak-autichnye-deti-obshchayutsya/',width);
     const emphasis=await evaluate(()=>{
       const body=document.querySelector('.article-v2__body');
       const paragraph=[...(body?.querySelectorAll('p')||[])].find(
@@ -865,7 +868,7 @@ try {
   // Verify the exact parent article that previously showed a 24-item TOC,
   // small table columns and a placeholder instead of a stock photograph.
   for (const width of [360, 768, 1440]) {
-    await navigate(base+'/kz/ru/parents/pochemu-rebenok-vedet-sebya-po-raznomu-doma-i-v-sadike/', width);
+    await navigate(base+country+'ru/parents/pochemu-rebenok-vedet-sebya-po-raznomu-doma-i-v-sadike/', width);
     const layout = await evaluate(() => {
       const toc=document.querySelector('.article-v2__sidebar nav');
       const rows=[...document.querySelectorAll('.context-comparison-table-scroll table')];
@@ -919,7 +922,7 @@ try {
   // both reversed items and risk branches, and results-only print content.
   for(const locale of locales){
     for(const width of widths){
-      await navigate(base+'/kz/'+locale+'/tools/mchat-r/',width);
+      await navigate(base+country+locale+'/tools/mchat-r/',width);
       const marker='MCHAT '+locale+'/'+width;
       const staticCheck=await evaluate(()=>({
         heading:document.querySelectorAll('main h1').length,
