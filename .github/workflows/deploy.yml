@@ -113,3 +113,96 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  cloudflare-preview:
+    name: Deploy non-indexable Cloudflare preview
+    needs: build
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_PREVIEW_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    environment:
+      name: cloudflare-preview
+      url: https://autismkz-preview-319.ruslankurmasev0.workers.dev/
+    steps:
+      - name: Check out the validated revision
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Download the same validated Pages build
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/autismhub-pages
+      - name: Extract the static Pages build
+        run: |
+          mkdir dist
+          tar -xf "$RUNNER_TEMP/autismhub-pages/artifact.tar" -C dist
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Prepare and verify the non-indexable artifact
+        run: |
+          python -m pip install --disable-pip-version-check "pypdf>=5,<7"
+          python scripts/test-prepare-custom-domain.py
+          python scripts/prepare-custom-domain.py
+          grep -Fq 'X-Robots-Tag: noindex, nofollow' dist-custom-domain/_headers
+          grep -Fxq 'Disallow: /' dist-custom-domain/robots.txt
+      - name: Browser QA of the transformed build
+        env:
+          QA_CUSTOM_DOMAIN: '1'
+          QA_BASE_SHA: ${{ github.event.before }}
+        run: |
+          node scripts/find-changed-pages.mjs
+          node scripts/check-user-journeys.mjs
+      - name: Retain the validated preview for inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: autismkz-preview
+          path: dist-custom-domain/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Install the tested deployment CLI without credentials
+        run: |
+          npm install --prefix "$RUNNER_TEMP/autismhub-wrangler" --no-audit --no-fund wrangler@4.176.0
+          "$RUNNER_TEMP/autismhub-wrangler/node_modules/.bin/wrangler" --version
+      - name: Update the existing preview Worker only
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PREVIEW_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          "$RUNNER_TEMP/autismhub-wrangler/node_modules/.bin/wrangler" deploy --config wrangler.preview.json
+      - name: Verify the hosted preview
+        run: |
+          set -euo pipefail
+          origin="https://autismkz-preview-319.ruslankurmasev0.workers.dev"
+          headers="$RUNNER_TEMP/autismhub-preview-headers"
+          check() {
+            local route="$1" expected="$2" location="${3:-}" content_type="${4:-}"
+            local status
+            status="$(curl --silent --show-error --retry 3 --max-time 30 -D "$headers" -o /dev/null -w '%{http_code}' "$origin$route")"
+            test "$status" = "$expected"
+            grep -Eiq '^x-robots-tag:[[:space:]]*noindex, nofollow' "$headers"
+            if [ -n "$location" ]; then
+              tr -d '\r' < "$headers" | grep -Fxi "location: $location"
+            fi
+            if [ -n "$content_type" ]; then
+              grep -Fiq "content-type: $content_type" "$headers"
+            fi
+            echo "PASS: $route ($status)"
+          }
+          for locale in / /ru/ /kk/ /en/; do check "$locale" 200 "" text/html; done
+          check /kz/ru/parents/ 301 /ru/parents/
+          check /central-asia-autism-hub/kz/ru/parents/ 301 /ru/parents/
+          check /downloads/contexts/home-preschool-observations-en.pdf 200 "" application/pdf
+          check /migration-test-not-found-319/ 404 "" text/html
