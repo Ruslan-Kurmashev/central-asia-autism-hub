@@ -37,6 +37,11 @@ def rewrite(text):
     return ABS_COUNTRY.sub(ORIGIN + '/', text)
 
 
+def rewrite_cms_config(text):
+    # Decap preview paths are relative to site_url, not absolute site paths.
+    return re.sub(r'(^\s*preview_path:\s*["\x27])kz/(?=(?:ru|kk|en)/)', r'\1', rewrite(text), flags=re.MULTILINE)
+
+
 def migrate_document(data, suffix, links):
     """Change link targets only in copies of downloadable documents and archives."""
     if suffix == '.pdf':
@@ -237,7 +242,9 @@ def prepare(source, output):
             new = tmp / destination
             new.parent.mkdir(parents=True, exist_ok=True)
             if file.suffix.lower() in TEXT:
-                new.write_text(rewrite(file.read_text(encoding='utf-8')), encoding='utf-8')
+                text = file.read_text(encoding='utf-8')
+                updated = rewrite_cms_config(text) if relative == Path('admin/config.yml') else rewrite(text)
+                new.write_text(updated, encoding='utf-8')
             elif relative.parts[0] == 'downloads' and file.suffix.lower() in ('.pdf', '.docx', '.xlsx', '.zip'):
                 old_bytes = file.read_bytes()
                 new_bytes = migrate_document(old_bytes, file.suffix.lower(), document_links)
