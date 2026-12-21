@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-21: Cloudflare hosting and aggregate-statistics disclosure](2026-12-21-cloudflare-hosting-privacy.md). Document primary Cloudflare hosting, legacy GitHub Pages and existing aggregate statistics in RU/KK/EN without adding tracking scripts.
+
 - [2026-12-20: Production release and legacy compatibility preparation](2026-12-20-production-release-compatibility.md). Separate production Worker, staged explicit activation, and route-specific GitHub Pages HTML redirects only after verified production.
 
 - [2026-12-20: Cloudflare preview automation](2026-12-20-cloudflare-preview-automation.md). Opt-in main-only updates of the existing non-indexable preview from the validated Pages artifact. Production cutover remains separate.

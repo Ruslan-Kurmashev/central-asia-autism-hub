@@ -3,9 +3,10 @@
 **Project:** Central Asia Autism Hub  
 **Country implementation:** Autism Hub Kazakhstan  
 **Document:** 05 - Privacy and Data Policy
-**Status:** Approved for the first website version  
-**Version:** 1.0  
-**Decision date:** 29 July 2026
+**Status:** Approved, updated to reflect custom-domain hosting  
+**Version:** 1.1  
+**Decision date:** 29 July 2026  
+**Last updated:** 21 December 2026
 
 ## 1. Purpose
 
@@ -58,7 +59,7 @@ The first website version will not contain:
 
 The website has no backend database for visitor records.
 
-The M-CHAT-R first-stage exception (2026-10-28) processes a selected age in completed months and 20 answer choices transiently on the visitor's device. No names, dates of birth, user accounts, uploads, URLs carrying answer data, server-side calculations, background storage, localStorage, or analytics events containing questionnaire responses are authorised. The report is assembled only on the device and printed or saved using the browser's system print dialog. This policy does not claim that GitHub Pages itself retains zero technical access logs. The public privacy statement must describe this processing before the clinical tool goes live.
+The M-CHAT-R first-stage exception (2026-10-28) processes a selected age in completed months and 20 answer choices transiently on the visitor's device. No names, dates of birth, user accounts, uploads, URLs carrying answer data, server-side calculations, background storage, localStorage, or analytics events containing questionnaire responses are authorised. The report is assembled only on the device and printed or saved using the browser's system print dialog. This policy does not claim that Cloudflare or GitHub Pages retains zero technical access logs. The public privacy statement must describe this processing before the clinical tool goes live.
 
 ## 4. Permitted aggregate analytics
 
@@ -114,7 +115,7 @@ Aggregate reports must be preferred over visitor-level logs.
 
 If analytics is enabled for the MVP, it must be a privacy-focused service that:
 
-- is suitable for a static GitHub Pages website;
+- is suitable for a static website;
 - does not require visitor accounts;
 - does not use advertising trackers;
 - does not support cross-site behavioural profiling;
@@ -144,6 +145,12 @@ Privacy controls:
 - If the third-party endpoint is unavailable or blocked, the badge may not display. It must not prevent other page content from rendering.
 
 The public privacy notices in Russian, Kazakh and English disclose the badge and limitations. Cloudflare Web Analytics is deferred until a later explicit project decision.
+
+### 6.2. Hosting statistics and search visibility (21 December 2026)
+
+The project uses the existing Cloudflare zone dashboard for aggregate operational statistics on autismkz.com: HTTP requests, transferred data, cache performance, response errors and approximate country-level distribution. These statistics include automated requests and asset loads and must not be presented as counts of unique people. Use aggregate reports only, subject to section 5. No new analytics script, advertising tag or visitor profiling is approved.
+
+Google Search Console is used to monitor indexing and aggregate Google search visibility, including impressions and clicks. It is not a website visitor-tracking script or Google Analytics. Do not retain or use search text containing personal or medical details, or attempt to associate search performance with individuals.
 
 ## 7. Cookies and device storage
 
@@ -192,14 +199,14 @@ An external service may process data when a visitor chooses to open it. This pro
 
 ## 10. Hosting-related technical data
 
-The website is planned for GitHub Pages. GitHub states that when a GitHub Pages site is visited, the visitor's IP address is logged and stored by GitHub for security purposes.
+The primary public website, https://autismkz.com/, is served by Cloudflare Workers Static Assets. Cloudflare may process IP addresses, routing information and other technical request data when serving and securing the website, as described in its privacy policy. The legacy GitHub Pages addresses continue to serve compatibility redirects and certain files. GitHub states that it logs and stores IP addresses for security when a GitHub Pages site is accessed.
 
 This hosting-level processing:
 
-- is performed by GitHub under its own privacy documentation;
-- is distinct from the project's optional aggregate analytics;
+- is performed by Cloudflare and, for legacy GitHub Pages requests, GitHub under their respective privacy documentation;
+- is distinct from the project's use of aggregate reports;
 - must be disclosed on the public privacy page;
-- must not be described as data collected by Autism Hub Kazakhstan for medical, marketing, or profiling purposes.
+- must not be described as collection of medical case data by Autism Hub Kazakhstan or used for individual profiling or advertising.
 
 The public policy must not make the inaccurate claim that no technical processing occurs anywhere when the hosting provider documents such processing.
 
@@ -219,7 +226,7 @@ The page must explain:
 - which aggregate analytics may be measured;
 - why the analytics is used;
 - which analytics practices are prohibited;
-- the role of GitHub Pages as the hosting provider;
+- the roles of Cloudflare as primary host and GitHub Pages as legacy host;
 - the status of external links;
 - the warning against sending personal or medical information by email;
 - the date of the latest policy update.
@@ -260,7 +267,11 @@ No such feature is approved merely by being listed as a possible future developm
 
 ## 13. Reference documentation
 
-Implementation decisions in this policy are based on the following provider documentation as available on the decision date:
+Implementation decisions in this policy are based on the following provider documentation, including the hosting and aggregate-statistics update of 21 December 2026:
+
+- Cloudflare Privacy Policy: <https://www.cloudflare.com/privacypolicy/>
+- Cloudflare Zone Analytics: <https://developers.cloudflare.com/analytics/account-and-zone-analytics/zone-analytics/>
+- Google Search Console Help, performance reports: <https://support.google.com/webmasters/answer/10268906>
 
 - GitHub Docs, *What is GitHub Pages?*, including the section on data collection:  
   <https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages>
@@ -280,6 +291,6 @@ The approved MVP privacy model is:
 1. No collection of names, contact details, diagnoses, medical records, child information, or other personal case data through the website.
 2. No accounts, forms, uploads, individual advice, advertising trackers, or visitor profiling.
 3. Limited aggregate analytics may be used solely to improve the information resource.
-4. Cloudflare Web Analytics is the preferred initial analytics candidate, subject to implementation-time verification.
-5. GitHub Pages hosting-level processing and external-service boundaries must be disclosed transparently.
+4. Existing Cloudflare aggregate zone statistics and Google Search Console indexing and aggregate search-performance reports may be used. Cloudflare Web Analytics remains deferred, subject to separate explicit approval and verification.
+5. Cloudflare and legacy GitHub Pages hosting-level processing and external-service boundaries must be disclosed transparently.
 6. Any future feature involving personal, medical, or user-submitted data requires a separate decision and privacy review before implementation.
