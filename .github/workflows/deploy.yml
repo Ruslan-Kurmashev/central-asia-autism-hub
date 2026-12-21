@@ -154,6 +154,7 @@ jobs:
           python -m pip install --disable-pip-version-check "pypdf>=5,<7"
           python scripts/test-prepare-custom-domain.py
           python scripts/prepare-custom-domain.py
+          python scripts/check-seo.py --root dist-custom-domain --base https://autismkz.com/
           grep -Fq 'X-Robots-Tag: noindex, nofollow' dist-custom-domain/_headers
           grep -Fxq 'Disallow: /' dist-custom-domain/robots.txt
       - name: Browser QA of the transformed build
