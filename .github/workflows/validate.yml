@@ -86,6 +86,14 @@ jobs:
           node scripts/find-changed-pages.mjs
           node scripts/check-user-journeys.mjs
 
+      - name: Validate production and legacy artifacts without deploying
+        if: startsWith(github.head_ref, 'migration/autismkz-')
+        run: |
+          python scripts/test-prepare-domain-release.py
+          python scripts/prepare-domain-release.py production --output dist-production
+          python scripts/prepare-domain-release.py production --output dist-production-indexable --indexable
+          python scripts/prepare-domain-release.py legacy --output dist-legacy
+
       - name: Upload validated non-indexable preview artifact
         if: startsWith(github.head_ref, 'migration/autismkz-')
         uses: actions/upload-artifact@v4

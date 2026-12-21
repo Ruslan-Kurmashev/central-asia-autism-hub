@@ -105,6 +105,7 @@ jobs:
 
   deploy:
     needs: build
+    if: vars.CLOUDFLARE_LEGACY_REDIRECTS_ENABLED != 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -206,3 +207,144 @@ jobs:
           check /central-asia-autism-hub/kz/ru/parents/ 301 /ru/parents/
           check /downloads/contexts/home-preschool-observations-en.pdf 200 "" application/pdf
           check /migration-test-not-found-319/ 404 "" text/html
+
+  cloudflare-production:
+    name: Deploy autismkz.com
+    needs: cloudflare-preview
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_PRODUCTION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    environment:
+      name: cloudflare-production
+      url: https://autismkz.com/
+    steps:
+      - name: Check out the validated revision
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Download the validated preview
+        uses: actions/download-artifact@v4
+        with:
+          name: autismkz-preview
+          path: dist-custom-domain
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Prepare production artifact
+        env:
+          INDEXING: ${{ vars.CLOUDFLARE_PRODUCTION_INDEXING }}
+        run: |
+          python scripts/test-prepare-domain-release.py
+          if [ "$INDEXING" = true ]; then
+            python scripts/prepare-domain-release.py production --output dist-production --indexable
+          else
+            python scripts/prepare-domain-release.py production --output dist-production
+          fi
+      - name: Install the tested deployment CLI without credentials
+        run: npm install --prefix "$RUNNER_TEMP/autismhub-wrangler" --no-audit --no-fund wrangler@4.176.0
+      - name: Deploy only the production domain
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PRODUCTION_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          "$RUNNER_TEMP/autismhub-wrangler/node_modules/.bin/wrangler" deploy --config wrangler.production.json
+      - name: Verify the production host
+        env:
+          INDEXING: ${{ vars.CLOUDFLARE_PRODUCTION_INDEXING }}
+        run: |
+          set -euo pipefail
+          origin="https://autismkz.com"
+          headers="$RUNNER_TEMP/autismhub-production-headers"
+          check() {
+            local route="$1" expected="$2" location="${3:-}" content_type="${4:-}"
+            local status
+            status="$(curl --silent --show-error --retry 5 --retry-all-errors --retry-delay 5 --max-time 25 -D "$headers" -o /dev/null -w '%{http_code}' "$origin$route")"
+            test "$status" = "$expected"
+            if [ "$INDEXING" = true ]; then
+              if grep -Eiq '^x-robots-tag:.*noindex' "$headers"; then
+                echo "Unexpected public noindex header: $route" >&2
+                return 1
+              fi
+            else
+              grep -Eiq '^x-robots-tag:.*noindex' "$headers"
+            fi
+            if [ -n "$location" ]; then
+              tr -d '\r' < "$headers" | grep -Fxi "location: $location"
+            fi
+            if [ -n "$content_type" ]; then
+              grep -Fiq "content-type: $content_type" "$headers"
+            fi
+            echo "PASS: $route ($status)"
+          }
+          for locale in / /ru/ /kk/ /en/; do check "$locale" 200 "" text/html; done
+          check /kz/ru/parents/ 301 /ru/parents/
+          check /central-asia-autism-hub/kz/ru/parents/ 301 /ru/parents/
+          check /downloads/contexts/home-preschool-observations-en.pdf 200 "" application/pdf
+          check /migration-test-not-found-319/ 404 "" text/html
+          curl -fsS -D "$headers" -o /dev/null "$origin/admin/"
+          grep -Eiq '^x-robots-tag:.*noindex' "$headers"
+          curl -fsS "$origin/robots.txt" > "$RUNNER_TEMP/autismhub-production-robots"
+          if [ "$INDEXING" = true ]; then
+            grep -Fxq 'Allow: /' "$RUNNER_TEMP/autismhub-production-robots"
+          else
+            grep -Fxq 'Disallow: /' "$RUNNER_TEMP/autismhub-production-robots"
+          fi
+
+  prepare-legacy-pages:
+    name: Prepare GitHub Pages migration redirects
+    needs: [build, cloudflare-production]
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_LEGACY_REDIRECTS_ENABLED == 'true' && vars.CLOUDFLARE_PRODUCTION_INDEXING == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/autismhub-pages
+      - name: Extract the original Pages build
+        run: |
+          mkdir dist
+          tar -xf "$RUNNER_TEMP/autismhub-pages/artifact.tar" -C dist
+      - uses: actions/download-artifact@v4
+        with:
+          name: autismkz-preview
+          path: dist-custom-domain
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Create route-specific legacy HTML redirects
+        run: |
+          python scripts/test-prepare-domain-release.py
+          python scripts/prepare-domain-release.py legacy --output dist-legacy
+      - name: Upload the redirect artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          name: github-pages-legacy
+          path: dist-legacy
+
+  deploy-legacy:
+    name: Publish GitHub Pages compatibility artifact
+    needs: prepare-legacy-pages
+    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_LEGACY_REDIRECTS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy route-specific redirects to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-legacy

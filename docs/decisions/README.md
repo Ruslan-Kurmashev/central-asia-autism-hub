@@ -13,6 +13,8 @@ This directory records explicit, owner-approved changes to product policy or tec
 
 ## Current records
 
+- [2026-12-20: Production release and legacy compatibility preparation](2026-12-20-production-release-compatibility.md). Separate production Worker, staged explicit activation, and route-specific GitHub Pages HTML redirects only after verified production.
+
 - [2026-12-20: Cloudflare preview automation](2026-12-20-cloudflare-preview-automation.md). Opt-in main-only updates of the existing non-indexable preview from the validated Pages artifact. Production cutover remains separate.
 
 - [2026-12-18: Course catalogue verification display](2026-12-18-course-catalogue-review-display.md). Preserve source and verification metadata for editorial use without showing verification dates on public course cards.
