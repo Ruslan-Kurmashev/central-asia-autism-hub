@@ -76,6 +76,7 @@ jobs:
         run: |
           python scripts/test-prepare-custom-domain.py
           python scripts/prepare-custom-domain.py
+          python scripts/check-seo.py --root dist-custom-domain --base https://autismkz.com/
 
       - name: Browser QA of custom-domain preview
         if: startsWith(github.head_ref, 'migration/autismkz-')

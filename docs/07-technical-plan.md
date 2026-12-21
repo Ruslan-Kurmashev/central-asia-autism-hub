@@ -477,7 +477,7 @@ Every public page must support:
 - the correct document-language attribute;
 - Open Graph metadata where appropriate;
 - publication and update dates where relevant;
-- translated alternate links using `hreflang`;
+- reciprocal translated alternate links using `hreflang` only for actually published equivalents, with `x-default` reserved for the homepage group;
 - a stable human-readable URL.
 
 Country-language alternates should use appropriate language-region values such as:
@@ -492,7 +492,7 @@ The root language-choice page may serve as the `x-default` alternate.
 
 The site must provide:
 
-- a generated sitemap index (`sitemap-index.xml`) and numbered sitemap files;
+- a generated sitemap index (`sitemap-index.xml`) and numbered sitemap files, cleaned against the canonical and indexable rendered HTML and checked for complete coverage; retain excluded aliases as reachable compatibility routes;
 - `robots.txt`;
 - an accessible 404 page;
 - consistent canonical URLs that include the GitHub Pages base path until a custom domain is introduced.

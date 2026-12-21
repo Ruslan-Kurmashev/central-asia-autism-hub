@@ -38,6 +38,8 @@ const origin = Astro.site ?? Astro.url.origin;
 const canonicalPath = Astro.url.pathname === sitePath() ? localePath('ru') : Astro.url.pathname;
 const canonicalUrl = new URL(canonicalPath, origin);
 const isNotFoundPage = /\/404(?:\/|\.html)$/.test(Astro.url.pathname);
+const isHomepage = Astro.url.pathname === sitePath() ||
+  SUPPORTED_LOCALES.some((language) => Astro.url.pathname === localePath(language));
 ---
 
 <!doctype html>
@@ -54,9 +56,11 @@ const isNotFoundPage = /\/404(?:\/|\.html)$/.test(Astro.url.pathname);
       <meta name="robots" content={isNotFoundPage ? 'noindex, follow' : 'noindex, nofollow'} />
     )}
     {!isNotFoundPage && <link rel="canonical" href={canonicalUrl} />}
-    <link rel="alternate" hreflang="x-default" href={new URL(sitePath(), origin)} />
+    {!isNotFoundPage && isHomepage && (
+      <link rel="alternate" hreflang="x-default" href={new URL(sitePath(), origin)} />
+    )}
     {
-      locale &&
+      !isNotFoundPage && locale &&
         SUPPORTED_LOCALES.filter(
           (language) => !alternatePaths || Boolean(alternatePaths[language]),
         ).map((language) => (
