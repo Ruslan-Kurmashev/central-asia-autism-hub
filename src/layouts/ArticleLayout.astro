@@ -8,6 +8,7 @@ import { UI } from '../i18n/ui';
 import { articlePath, localePath, sectionPath, kazakhstanDocumentsPath } from '../lib/urls';
 import { selectArticleSections } from '../lib/article-outline.mjs';
 import { SITE, type Locale } from '../site.config';
+import type { StructuredArticle } from '../lib/structured-data';
 import '../styles/article-v2.css';
 import BaseLayout from './BaseLayout.astro';
 
@@ -107,6 +108,33 @@ const researchLabel: Record<Locale, string> = {
   en: 'Research explained',
 };
 
+const breadcrumb: StructuredArticle['breadcrumbs'] = [
+  { name: UI[locale].homeLabel, path: localePath(locale) },
+  { name: sectionCopy.title, path: sectionPath(locale, data.section) },
+];
+if (kazakhstanGroup && kazakhstanHubPath && kazakhstanGroupPath) {
+  breadcrumb.push(
+    { name: kazakhstanHubTitle, path: kazakhstanHubPath },
+    { name: kazakhstanGroup.title[locale], path: kazakhstanGroupPath },
+  );
+}
+if (internationalGuidelineCountry && internationalCountryPath) {
+  breadcrumb.push(
+    { name: internationalGuidelineLabel, path: sectionPath(locale, 'professionals') + '#professional-guidelines' },
+    { name: internationalGuidelineCountry.title[locale], path: internationalCountryPath },
+  );
+}
+const structuredArticle: StructuredArticle = {
+  headline: data.title,
+  author: data.author,
+  // Do not attribute a translation's original publication date to the translation itself.
+  // Emit the date only when the visible first publication and actual page date agree.
+  datePublished: data.publishedAt?.toISOString().slice(0, 10) === displayDate.toISOString().slice(0, 10)
+    ? data.publishedAt?.toISOString().slice(0, 10) : undefined,
+  imagePath: data.featuredImage,
+  breadcrumbs: breadcrumb,
+};
+
 ---
 
 <BaseLayout
@@ -116,6 +144,7 @@ const researchLabel: Record<Locale, string> = {
   currentSection={data.section}
   alternatePath={data.section}
   alternatePaths={alternatePaths}
+  structuredArticle={structuredArticle}
   bodyClass={useArticleV2 ? (data.section === 'parents' ? (data.translationKey === 'parents-autism-neurodiversity-language' ? 'article-v2 parents-article-body neurodiversity-article-body' : isHomePreschoolContext ? 'article-v2 parents-article-body context-home-preschool-article-body' : 'article-v2 parents-article-body') : data.section === 'research' ? 'article-v2 research-article-body' : data.section === 'help-kazakhstan' ? 'article-v2 kz-help-article-body' : kazakhstanGroup ? 'article-v2 professionals-article-body kz-professionals-document-body' : data.section === 'professionals' ? 'article-v2 professionals-article-body' : 'article-v2') : undefined}
 >
   {

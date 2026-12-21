@@ -499,6 +499,8 @@ The site must provide:
 
 Structured data must be limited to types that accurately describe the published page. The project must not use medical, organisational, course, or review markup to imply clinical status, accreditation, official authority, or independent review that does not exist.
 
+**Owner decision, 21 December 2026:** Use a central JSON-LD WebSite/WebPage graph and Article/BreadcrumbList for the shared article layout. Use Person only for verified visible authors. Emit dates only when actual and displayed publication dates agree. Validate the rendered output before and after the domain transformation. Social cards remain deferred. See [the decision record](decisions/2026-12-21-structured-data.md).
+
 ## 20. Privacy and analytics implementation
 
 The code must not include:
