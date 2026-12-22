@@ -3,6 +3,7 @@ import SiteFooter from '../components/SiteFooter.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import { UI } from '../i18n/ui';
 import { localePath, sitePath } from '../lib/urls';
+import { buildStructuredData, type StructuredArticle } from '../lib/structured-data';
 import {
   LANGUAGE_META,
   SITE,
@@ -21,6 +22,7 @@ interface Props {
   alternatePath?: string;
   alternatePaths?: Partial<Record<Locale, string>>;
   bodyClass?: string;
+  structuredArticle?: StructuredArticle;
 }
 
 const {
@@ -31,6 +33,7 @@ const {
   alternatePath = '',
   alternatePaths,
   bodyClass,
+  structuredArticle,
 } = Astro.props;
 
 const pageLocale = locale ?? 'en';
@@ -40,6 +43,14 @@ const canonicalUrl = new URL(canonicalPath, origin);
 const isNotFoundPage = /\/404(?:\/|\.html)$/.test(Astro.url.pathname);
 const isHomepage = Astro.url.pathname === sitePath() ||
   SUPPORTED_LOCALES.some((language) => Astro.url.pathname === localePath(language));
+const rootUrl = new URL(sitePath(), origin);
+const structuredData = SITE.isLive && !isNotFoundPage
+  ? buildStructuredData({
+      title, description, locale: pageLocale, canonicalUrl, rootUrl,
+      websiteHome: isHomepage && canonicalPath === localePath('ru'),
+      article: structuredArticle,
+    })
+  : undefined;
 ---
 
 <!doctype html>
@@ -78,6 +89,9 @@ const isHomepage = Astro.url.pathname === sitePath() ||
         ))
     }
     <title>{title}</title>
+    {structuredData && (
+      <script is:inline type="application/ld+json" set:html={structuredData}></script>
+    )}
   </head>
   <body class={bodyClass}>
     <a class="skip-link" href="#main-content">{UI[pageLocale].skipLink}</a>

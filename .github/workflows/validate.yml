@@ -72,7 +72,7 @@ jobs:
 
       # Private migration artifact only. Existing validation and deployment stay intact.
       - name: Prepare and verify custom-domain preview
-        if: startsWith(github.head_ref, 'migration/autismkz-')
+        if: startsWith(github.head_ref, 'migration/autismkz-') || startsWith(github.head_ref, 'seo/')
         run: |
           python scripts/test-prepare-custom-domain.py
           python scripts/prepare-custom-domain.py
