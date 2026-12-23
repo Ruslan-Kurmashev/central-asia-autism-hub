@@ -72,4 +72,45 @@ export const EXPERT_PUBLIC_PROFILES: ExpertPublicProfile[] = [
     participationConfirmed: true,
     consentToPublish: true,
   },
+  {
+    id: 'yulia-kulagina',
+    name: { ru: 'Юлия Кулагина', kk: 'Юлия Кулагина', en: 'Yulia Kulagina' },
+    professionalTitle: {
+      ru: 'Нутрициолог, консультант по питанию',
+      kk: 'Нутрициолог, тамақтану жөніндегі кеңесші',
+      en: 'Nutrition consultant',
+    },
+    specialisation: {
+      ru: 'Анализ популяционных данных о питании, физической активности и метаболическом здоровье. Разработка образовательных материалов с вниманием к качеству научных источников.',
+      kk: 'Тамақтану, дене белсенділігі және зат алмасу денсаулығы туралы популяциялық деректерді талдау. Ғылыми дереккөздердің сапасына мән беріп, білім беру материалдарын әзірлеу.',
+      en: 'Analysis of population data on nutrition, physical activity and metabolic health. Development of educational resources with attention to the quality of research sources.',
+    },
+    biography: {
+      ru: 'С 2022 года Юлия консультирует взрослых и подростков по вопросам повседневного питания и пищевых привычек. Объясняет научные данные о питании понятным языком.',
+      kk: '2022 жылдан бері Юлия ересектер мен жасөспірімдерге күнделікті тамақтану және тамақтану әдеттері бойынша кеңес береді. Тамақтану туралы ғылыми деректерді түсінікті тілмен түсіндіреді.',
+      en: 'Since 2022, Yulia has advised adults and adolescents on everyday nutrition and eating habits. She explains nutrition research in accessible language.',
+    },
+    qualifications: {
+      ru: 'Экономическое образование (СГАУ), обучение в Международном институте интегративной нутрициологии (МИИН).',
+      kk: 'Экономикалық білім (СГАУ), Халықаралық интегративті нутрициология институтында (МИИН) оқыған.',
+      en: 'Education in economics (SGAU) and training at the International Institute of Integrative Nutrition (MIIN).',
+    },
+    contribution: { ru: '', kk: '', en: '' },
+    roles: [],
+    // The owner supplied and approved the portrait, confirmed the subject's consent to the profile and contacts.
+    // The SVG wraps the original WebP bytes without redrawing or altering the photo.
+    photo: '/central-asia-autism-hub/images/team/yulia-kulagina.svg',
+    photoAlt: {
+      ru: 'Портрет Юлии Кулагиной',
+      kk: 'Юлия Кулагинаның портреті',
+      en: 'Portrait of Yulia Kulagina',
+    },
+    professionalLinks: [
+      { label: 'Instagram', url: 'https://www.instagram.com/dobav_ka_/' },
+      { label: 'Telegram', url: 'https://t.me/dobav_ka_' },
+      { label: 'Email', url: 'mailto:kulaginayulia88@gmail.com' },
+    ],
+    participationConfirmed: true,
+    consentToPublish: true,
+  },
 ];
