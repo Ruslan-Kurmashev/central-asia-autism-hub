@@ -23,16 +23,16 @@ const translations: Record<Locale, Copy> = {
   ru: {
     home: 'Главная', about: 'О проекте', eyebrow: 'О ПРОЕКТЕ / ЭКСПЕРТИЗА',
     title: 'Наши эксперты',
-    lead: 'Открыто показываем, кто участвует в подготовке материалов Autism Hub Kazakhstan, в какой области работает специалист и какой конкретно вклад он внёс.',
+    lead: 'Знакомим со специалистами, согласившимися участвовать в Autism Hub Kazakhstan. Для выполненной работы указываем конкретный вклад в материалы.',
     promiseTitle: 'Экспертиза, которую можно проверить',
     promise: 'Профессиональная квалификация, прозрачная роль и связь с конкретными публикациями важнее формального списка известных имён.',
     verification: 'Профили размещаются после подтверждения участия и согласия человека на публикацию.',
     rosterTitle: 'Каталог специалистов',
-    rosterLead: 'При наличии подтверждённых участников здесь будут отображаться их интерактивные карточки. На компьютере подробности раскрываются при наведении, на телефоне - по нажатию.',
+    rosterLead: 'На компьютере подробности раскрываются при наведении или нажатии, на телефоне - по нажатию.',
     emptyTitle: 'Формируем экспертный каталог',
     emptyBody: 'Мы согласовываем участие специалистов и содержание их публичных профилей. До подтверждения не размещаем имена, должности и отметки о рецензировании. Ниже объясняем возможные формы участия.',
     viewLabel: 'Подробнее об эксперте',
-    qualificationsLabel: 'Подтверждённая квалификация',
+    qualificationsLabel: 'Образование и подготовка',
     experienceLabel: 'Специализация',
     activityLabel: 'Участие в AutismHub',
     materialLabel: 'Материалы с участием специалиста',
@@ -74,16 +74,16 @@ const translations: Record<Locale, Copy> = {
   kk: {
     home: 'Басты бет', about: 'Жоба туралы', eyebrow: 'ЖОБА ТУРАЛЫ / САРАПТАМА',
     title: 'Біздің сарапшылар',
-    lead: 'Autism Hub Kazakhstan материалдарын әзірлеуге кім қатысатынын, маманның кәсіби саласын және нақты үлесін ашық көрсетеміз.',
+    lead: 'Autism Hub Kazakhstan жобасына қатысуға келіскен мамандарды таныстырамыз. Атқарылған жұмыс болса, оның нақты үлесін көрсетеміз.',
     promiseTitle: 'Тексеруге болатын сараптама',
     promise: 'Белгілі есімдердің тізімінен гөрі кәсіби біліктілік, нақты рөл және жарияланымдарға қосқан үлестің айқын болуы маңызды.',
     verification: 'Профильдер маманның қатысуы расталып, жариялауға келісім алынғаннан кейін орналастырылады.',
     rosterTitle: 'Мамандар каталогы',
-    rosterLead: 'Қатысуы расталған мамандардың интерактивті карточкалары осы жерде пайда болады. Компьютерде мәліметтер курсорды апарғанда, телефонда басқанда ашылады.',
+    rosterLead: 'Компьютерде мәліметтер курсорды апарғанда немесе басқанда, телефонда басқанда ашылады.',
     emptyTitle: 'Сарапшылар каталогын қалыптастырып жатырмыз',
     emptyBody: 'Біз мамандардың қатысуын және олардың жария профильдерінің мазмұнын келісіп жатырмыз. Расталмаған есімдер, лауазымдар немесе рецензия туралы белгілер жарияланбайды. Төменде қатысу жолдары түсіндіріледі.',
     viewLabel: 'Маман туралы толығырақ',
-    qualificationsLabel: 'Расталған біліктілік',
+    qualificationsLabel: 'Білімі мен кәсіби даярлығы',
     experienceLabel: 'Мамандану саласы',
     activityLabel: 'AutismHub жобасына қосқан үлесі',
     materialLabel: 'Маман қатысқан материалдар',
@@ -125,16 +125,16 @@ const translations: Record<Locale, Copy> = {
   en: {
     home: 'Home', about: 'About', eyebrow: 'ABOUT / EXPERTISE',
     title: 'Our experts',
-    lead: 'We show who contributes to Autism Hub Kazakhstan resources, their professional expertise and exactly what role they have played.',
+    lead: 'Meet specialists who have agreed to contribute to Autism Hub Kazakhstan. Completed work is identified by its specific scope.',
     promiseTitle: 'Expertise you can verify',
     promise: 'Verifiable qualifications, defined responsibilities and links to specific publications matter more than a list of prominent names.',
     verification: 'Profiles are published only after participation is confirmed and the individual consents to a public profile.',
     rosterTitle: 'Expert directory',
-    rosterLead: 'Interactive cards for confirmed contributors will appear here. On desktop, details open on hover; on touchscreens, tap to expand.',
+    rosterLead: 'On desktop, details open on hover or click; on touchscreens, tap to expand.',
     emptyTitle: 'Building our expert directory',
     emptyBody: 'We are agreeing participation and public profiles with specialists. We do not publish unconfirmed names, titles or review claims. Below you can learn about the different contribution roles.',
     viewLabel: 'More about this expert',
-    qualificationsLabel: 'Verified qualifications',
+    qualificationsLabel: 'Education and training',
     experienceLabel: 'Specialisation',
     activityLabel: 'Contribution to AutismHub',
     materialLabel: 'Resources contributed to',
@@ -228,7 +228,7 @@ const publishedExperts = EXPERT_PUBLIC_PROFILES.filter((profile) =>
                 <span class="experts-directory__profile-head">
                   <strong>{profile.name[locale]}</strong>
                   <span>{profile.professionalTitle[locale]}</span>
-                  <span class="experts-directory__role-list">{profile.roles.map((role) => c.roles[role].title).join(' · ')}</span>
+                  {profile.roles.length > 0 && <span class="experts-directory__role-list">{profile.roles.map((role) => c.roles[role].title).join(' · ')}</span>}
                   <span class="experts-directory__more">{c.viewLabel}<span aria-hidden="true">⌄</span></span>
                 </span>
               </summary>
@@ -238,8 +238,12 @@ const publishedExperts = EXPERT_PUBLIC_PROFILES.filter((profile) =>
                 <p>{profile.qualifications[locale]}</p>
                 <h3>{c.experienceLabel}</h3>
                 <p>{profile.specialisation[locale]}</p>
-                <h3>{c.activityLabel}</h3>
-                <p>{profile.contribution[locale]}</p>
+                {profile.contribution[locale] && (
+                  <>
+                    <h3>{c.activityLabel}</h3>
+                    <p>{profile.contribution[locale]}</p>
+                  </>
+                )}
                 {profile.materials && profile.materials.length > 0 && (
                   <div class="experts-directory__material-list">
                     <h3>{c.materialLabel}</h3>
