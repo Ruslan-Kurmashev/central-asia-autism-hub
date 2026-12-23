@@ -1911,3 +1911,9 @@ The owner approved all five exact photographs for G03 and T01-T04 in RU, KK and 
 ### 2026-12-19: research topic directory pictograms
 
 The owner approved four original navigation illustrations and requested immediate publication in RU, KK and EN. The vectors in `src/components/ResearchTopicDirectory.astro` use the established 96 x 96 professional directory icon family: study article and magnifier, brain and DNA, research process and chart, and Central Asian regional outline with symbolic connected research points. The regional geometry is adapted from [Natural Earth 1:110m admin-0 countries](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson), a [public-domain dataset](https://github.com/nvkelso/natural-earth-vector/blob/master/README.md), accessed 2026-12-19. The map is generalized and its dots are illustrative, not actual research locations or a data visualization. All four icons are decorative because the existing adjacent headings and descriptions convey the meaning. No article images, content, counts, routes, translations or dates are changed.
+
+## Owner-provided expert portrait (23 December 2026)
+
+| Published asset | Provenance and permission | Use |
+| --- | --- | --- |
+| `public/images/team/tetiana-dunaievska.svg` | Exact owner-supplied `IMG_4761.webp` portrait of Tetiana Dunaievska (1253 x 1253 px, source SHA-256 `5d4aa9e65064d5774b31e4d6a926343247fc21c07f8f6d6cd956c39ed4ae0fb2`). The owner confirmed the subject's permission to publish the portrait and public profile. The SVG embeds the unaltered WebP bytes to allow a text-only GitHub content upload. No image generation or retouching. | Expert directory portraits in RU, KK and EN. Alt text identifies the subject. No completed AutismHub contribution or review is implied. |
