@@ -113,4 +113,47 @@ export const EXPERT_PUBLIC_PROFILES: ExpertPublicProfile[] = [
     participationConfirmed: true,
     consentToPublish: true,
   },
+  {
+    id: 'natalia-bogdanova',
+    name: { ru: 'Наталья Богданова', kk: 'Наталья Богданова', en: 'Natalia Bogdanova' },
+    professionalTitle: {
+      ru: 'Педагог-психолог, специалист по сенсорной интеграции и детской нейропсихологии',
+      kk: 'Педагог-психолог, сенсорлық интеграция және балалар нейропсихологиясы маманы',
+      en: 'Educational psychologist and specialist in sensory integration and child neuropsychology',
+    },
+    specialisation: {
+      ru: 'Сенсорная обработка у детей, в том числе при РАС, сенсомоторное развитие, саморегуляция и функциональная оценка сенсорных особенностей. Консультирование родителей, обучение и супервизия специалистов.',
+      kk: 'Балалардың, соның ішінде аутизмі бар балалардың сенсорлық ақпаратты өңдеуі, сенсомоторлық дамуы, өзін-өзі реттеуі және сенсорлық ерекшеліктерін функционалдық бағалау. Ата-аналарға кеңес беру, мамандарды оқыту және супервизия.',
+      en: 'Sensory processing in children, including autistic children, sensorimotor development, self-regulation and functional assessment of sensory differences. Parent consultation, professional education and supervision.',
+    },
+    biography: {
+      ru: 'Наталья Богданова более 18 лет работает в области детского развития. Она президент Международного совета по практике сенсорной интеграции (SIP Council, США), основатель и первый президент Армянского института сенсорной интеграции (AISI), главный редактор AISI Journal of Sensory Integration and Child Development. Автор пособий и публикаций о сенсорной интеграции и инструменте наблюдательного сенсорного скрининга SENSAR®.',
+      kk: 'Наталья Богданова балалардың дамуы саласында 18 жылдан астам уақыт жұмыс істейді. Ол Сенсорлық интеграция практикасы жөніндегі халықаралық кеңестің (SIP Council, АҚШ) президенті, Армения сенсорлық интеграция институтының (AISI) негізін қалаушы және тұңғыш президенті, AISI Journal of Sensory Integration and Child Development журналының бас редакторы. Сенсорлық интеграция мен SENSAR® бақылауға негізделген сенсорлық скрининг құралы туралы оқу құралдары мен жарияланымдардың авторы.',
+      en: 'Natalia Bogdanova has worked in child development for more than 18 years. She is President of the International Council for Sensory Integration Practice (SIP Council, USA), founder and first president of the Armenian Institute of Sensory Integration (AISI), and Editor-in-Chief of the AISI Journal of Sensory Integration and Child Development. She has authored educational resources and publications on sensory integration and the observational sensory screening tool SENSAR®.',
+    },
+    qualifications: {
+      ru: 'Высшее психолого-педагогическое образование в Мордовском государственном университете имени Н. П. Огарёва. Профессиональная переподготовка по направлению «Детская нейропсихология».',
+      kk: 'Н. П. Огарёв атындағы Мордовия мемлекеттік университетінде жоғары психологиялық-педагогикалық білім алған. «Балалар нейропсихологиясы» бағыты бойынша кәсіби қайта даярлаудан өткен.',
+      en: 'Higher education in psychology and education at N. P. Ogarev Mordovia State University. Professional retraining in child neuropsychology.',
+    },
+    contribution: { ru: '', kk: '', en: '' },
+    roles: [],
+    // The owner supplied and approved the portrait, confirming the subject's consent to this public profile.
+    // The SVG wraps the original JPEG bytes without redrawing or altering the photo.
+    photo: '/central-asia-autism-hub/images/team/natalia-bogdanova.svg',
+    photoAlt: {
+      ru: 'Портрет Натальи Богдановой',
+      kk: 'Наталья Богданованың портреті',
+      en: 'Portrait of Natalia Bogdanova',
+    },
+    professionalLinks: [
+      { label: 'SIP Council', url: 'https://sipcouncil.org/' },
+      { label: 'AISI-JSI Editorial Team', url: 'https://journal.isi.am/index.php/jsi/editorial-team' },
+      { label: 'SENSAR® Sensory Screening Tool', url: 'https://doi.org/10.65656/aisi-jsi.v1i1.03' },
+      { label: 'Professional Standards in Sensory Integration Practice', url: 'https://doi.org/10.65656/aisi-jsi.v1i1.06' },
+      { label: 'Toward International Standards in Sensory Integration Practice', url: 'https://doi.org/10.68388/aisi-jsi.v1i2-3.03' },
+    ],
+    participationConfirmed: true,
+    consentToPublish: true,
+  },
 ];
