@@ -83,12 +83,12 @@ for (const locale of locales) {
   inspect((expertHtml.match(/<h1\b/g) || []).length === 1, 'expert directory must have one H1');
   inspect(expertHtml.includes('experts-directory__hero') &&
     expertHtml.includes('experts-directory__section--join'), 'expert directory layout and collaboration call missing');
-  inspect((expertHtml.match(/data-expert-disclosure/g) || []).length >= 3, 'three interactive role disclosures missing');
+  inspect((expertHtml.match(/data-expert-disclosure/g) || []).length >= 3, 'three interactive expert profiles missing');
   inspect(expertHtml.includes('about/contact/'), 'expert collaboration must link to contact');
-  inspect(expertHtml.includes('about/policies/#editorial'), 'expert editorial policy link missing');
   inspect(!expertHtml.includes('Руслан Курмашев') && !expertHtml.includes('Елена Савина') &&
     !expertHtml.includes('Магрипа'), 'unconfirmed expert names shown in directory');
-  inspect((expertHtml.match(/<h2\b/g) || []).length >= 4, 'expert sections lack semantic headings');
+  inspect(expertHtml.includes('id="experts-roster-title"') && expertHtml.includes('id="experts-join-title"'), 'expert catalogue and collaboration headings missing');
+  inspect(!expertHtml.includes('experts-directory__section--roles') && !expertHtml.includes('experts-directory__trust'), 'removed expert blocks resurfaced');
 
   const contactHtml = await readFile(path.join('dist', 'kz', locale, 'about', 'contact', 'index.html'), 'utf8');
   inspect((contactHtml.match(/<h1\b/g) || []).length === 1, 'contact page must have one H1');
