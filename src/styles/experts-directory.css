@@ -50,10 +50,6 @@
 .experts-directory__transparency { max-width: 60rem; margin-top: 1.6rem; color: var(--ex-muted); font-size: var(--type-small); line-height: 1.6; }
 .experts-directory__policy-link { display: inline-flex; align-items: center; gap: .5rem; margin-top: .85rem; color: var(--ex-accent); font-weight: 670; font-size: var(--type-small); }
 .experts-directory__profile-summary { display: block; }
-.experts-directory__profile[open] { grid-column: span 2; }
-.experts-directory__profile[open] .experts-directory__profile-summary { display: grid; grid-template-columns: minmax(12rem, .75fr) minmax(0, 1fr); align-items: center; }
-.experts-directory__profile[open] .experts-directory__portrait,
-.experts-directory__profile[open] .experts-directory__portrait-fallback { height: 100%; max-height: 19rem; }
 .experts-directory__portrait { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; }
 .experts-directory__portrait-fallback { display: grid; place-items: center; width: 100%; aspect-ratio: 4/3; background: #e4f1fa; font-size: var(--type-display); font-weight: 550; }
 .experts-directory__profile-head { display: grid; gap: .5rem; padding: 1.4rem; }
@@ -83,12 +79,33 @@
 @media (max-width: 42rem) {
   .experts-directory .container { width: min(calc(100% - 1.25rem), 70rem); }
   .experts-directory__grid { grid-template-columns: 1fr; }
-  .experts-directory__profile[open] { grid-column: auto; }
-  .experts-directory__profile[open] .experts-directory__profile-summary { display: block; }
-  .experts-directory__profile[open] .experts-directory__portrait,
-  .experts-directory__profile[open] .experts-directory__portrait-fallback { height: auto; max-height: none; }
   .experts-directory__role summary { min-height: 0; }
   .experts-directory__empty { padding: 1.2rem; }
+}
+/* Keep the hover target in the same grid cell while its panel opens.
+   Touch/small screens retain the native, in-flow disclosure. */
+@media (min-width: 42.001rem) and (hover: hover) and (pointer: fine) {
+  .experts-directory__profile { position: relative; }
+  .experts-directory__profile[open] { overflow: visible; z-index: 3; }
+  .experts-directory__profile .experts-directory__portrait,
+  .experts-directory__profile .experts-directory__portrait-fallback { border-radius: .8rem .8rem 0 0; }
+  .experts-directory__profile[open] > .experts-directory__details {
+    position: absolute;
+    top: 100%;
+    left: -1px;
+    width: calc(200% + 1rem + 4px);
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #7eaccd;
+    border-radius: 0 0 .85rem .85rem;
+    box-shadow: 0 12px 28px rgb(19 57 90 / 15%);
+  }
+}
+@media (min-width: 60.001rem) and (hover: hover) and (pointer: fine) {
+  .experts-directory__profile:nth-child(3n)[open] > .experts-directory__details { left: auto; right: -1px; }
+}
+@media (min-width: 42.001rem) and (max-width: 60rem) and (hover: hover) and (pointer: fine) {
+  .experts-directory__profile:nth-child(2n)[open] > .experts-directory__details { left: auto; right: -1px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .experts-directory__more > span { transition: none; }
