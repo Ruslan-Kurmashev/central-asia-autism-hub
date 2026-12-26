@@ -8,53 +8,38 @@ const { locale } = Astro.props as { locale: Locale };
 
 type Role = ExpertContribution;
 type Copy = {
-  home: string; about: string; eyebrow: string; title: string; lead: string;
-  promiseTitle: string; promise: string; verification: string;
+  home: string; about: string; eyebrow: string; title: string;
   rosterTitle: string; rosterLead: string; emptyTitle: string; emptyBody: string;
   viewLabel: string; qualificationsLabel: string; experienceLabel: string; activityLabel: string;
   materialLabel: string; professionalLinkLabel: string;
-  rolesTitle: string; rolesLead: string; expandLabel: string;
-  roles: Record<Role, { title: string; short: string; details: string; limit: string }>;
+  roles: Record<Role, { title: string }>;
   joinEyebrow: string; joinTitle: string; joinLead: string;
   joinSteps: string[]; joinAction: string; notice: string;
-  policyLink: string; back: string; transparency: string;
+  back: string;
 };
 const translations: Record<Locale, Copy> = {
   ru: {
     home: 'Главная', about: 'О проекте', eyebrow: 'О ПРОЕКТЕ / ЭКСПЕРТИЗА',
     title: 'Наши эксперты',
-    lead: 'Знакомим со специалистами, согласившимися участвовать в Autism Hub Kazakhstan. Для выполненной работы указываем конкретный вклад в материалы.',
-    promiseTitle: 'Экспертиза, которую можно проверить',
-    promise: 'Профессиональная квалификация, прозрачная роль и связь с конкретными публикациями важнее формального списка известных имён.',
-    verification: 'Профили размещаются после подтверждения участия и согласия человека на публикацию.',
     rosterTitle: 'Каталог специалистов',
     rosterLead: 'На компьютере подробности раскрываются при наведении или нажатии, на телефоне - по нажатию.',
     emptyTitle: 'Формируем экспертный каталог',
-    emptyBody: 'Мы согласовываем участие специалистов и содержание их публичных профилей. До подтверждения не размещаем имена, должности и отметки о рецензировании. Ниже объясняем возможные формы участия.',
+    emptyBody: 'Мы согласовываем участие специалистов и содержание их публичных профилей. До подтверждения не размещаем имена, должности и отметки о рецензировании.',
     viewLabel: 'Подробнее об эксперте',
     qualificationsLabel: 'Образование и подготовка',
     experienceLabel: 'Специализация',
     activityLabel: 'Участие в AutismHub',
     materialLabel: 'Материалы с участием специалиста',
     professionalLinkLabel: 'Профессиональные профили и публикации',
-    rolesTitle: 'Что означают роли специалистов',
-    rolesLead: 'Участие в проекте не означает автоматическую проверку всех публикаций. После выполненной работы мы указываем конкретную роль специалиста. Наведите курсор или нажмите на карточку.',
-    expandLabel: 'Раскрыть описание',
     roles: {
       author: {
-        title: 'Автор материала', short: 'Готовит содержательную часть публикации.',
-        details: 'Создаёт текст или существенно участвует в его подготовке, отборе и интерпретации источников.',
-        limit: 'Авторство не означает независимого рецензирования.',
+        title: 'Автор материала',
       },
       consultant: {
-        title: 'Эксперт-консультант', short: 'Даёт рекомендации по определённой теме.',
-        details: 'Помогает уточнить профессиональные термины, контекст, практическую применимость или отдельные утверждения в рамках своей компетенции.',
-        limit: 'Консультация не равна независимой проверке всей статьи.',
+        title: 'Эксперт-консультант',
       },
       reviewer: {
-        title: 'Независимый рецензент', short: 'Проверяет конкретный материал в установленном объёме.',
-        details: 'Проводит отдельную документированную оценку утверждений, источников или профильных рекомендаций. Объём и дата проверки указываются при наличии такой оценки.',
-        limit: 'Статус присваивается только после фактической независимой проверки конкретного материала.',
+        title: 'Независимый рецензент',
       },
     },
     joinEyebrow: 'ПРИГЛАШЕНИЕ К СОТРУДНИЧЕСТВУ',
@@ -67,45 +52,30 @@ const translations: Record<Locale, Copy> = {
     ],
     joinAction: 'Предложить сотрудничество',
     notice: 'Сейчас связь доступна через публичный GitHub. Не публикуйте паспортные данные, документы, телефоны, сведения о пациентах или другую конфиденциальную информацию. Размещение в каталоге не происходит автоматически.',
-    policyLink: 'Как мы проверяем и публикуем информацию',
     back: 'Вернуться к проекту',
-    transparency: 'Публичный список не означает одобрение сайта организациями, где работают специалисты, и не заменяет профессиональную консультацию.',
   },
   kk: {
     home: 'Басты бет', about: 'Жоба туралы', eyebrow: 'ЖОБА ТУРАЛЫ / САРАПТАМА',
     title: 'Біздің сарапшылар',
-    lead: 'Autism Hub Kazakhstan жобасына қатысуға келіскен мамандарды таныстырамыз. Атқарылған жұмыс болса, оның нақты үлесін көрсетеміз.',
-    promiseTitle: 'Тексеруге болатын сараптама',
-    promise: 'Белгілі есімдердің тізімінен гөрі кәсіби біліктілік, нақты рөл және жарияланымдарға қосқан үлестің айқын болуы маңызды.',
-    verification: 'Профильдер маманның қатысуы расталып, жариялауға келісім алынғаннан кейін орналастырылады.',
     rosterTitle: 'Мамандар каталогы',
     rosterLead: 'Компьютерде мәліметтер курсорды апарғанда немесе басқанда, телефонда басқанда ашылады.',
     emptyTitle: 'Сарапшылар каталогын қалыптастырып жатырмыз',
-    emptyBody: 'Біз мамандардың қатысуын және олардың жария профильдерінің мазмұнын келісіп жатырмыз. Расталмаған есімдер, лауазымдар немесе рецензия туралы белгілер жарияланбайды. Төменде қатысу жолдары түсіндіріледі.',
+    emptyBody: 'Біз мамандардың қатысуын және олардың жария профильдерінің мазмұнын келісіп жатырмыз. Расталмаған есімдер, лауазымдар немесе рецензия туралы белгілер жарияланбайды.',
     viewLabel: 'Маман туралы толығырақ',
     qualificationsLabel: 'Білімі мен кәсіби даярлығы',
     experienceLabel: 'Мамандану саласы',
     activityLabel: 'AutismHub жобасына қосқан үлесі',
     materialLabel: 'Маман қатысқан материалдар',
     professionalLinkLabel: 'Кәсіби профильдер мен жарияланымдар',
-    rolesTitle: 'Мамандардың рөлдері нені білдіреді',
-    rolesLead: 'Жобаға қатысу барлық материалдар тексерілді дегенді білдірмейді. Атқарылған жұмыстан кейін маманның нақты рөлін көрсетеміз. Карточканы басыңыз немесе курсорды апарыңыз.',
-    expandLabel: 'Толық сипаттаманы ашу',
     roles: {
       author: {
-        title: 'Материал авторы', short: 'Жарияланымның мазмұнын әзірлейді.',
-        details: 'Мәтінді дайындайды немесе дереккөздерді іріктеу мен түсіндіруге елеулі үлес қосады.',
-        limit: 'Авторлық тәуелсіз рецензия жүргізілгенін білдірмейді.',
+        title: 'Материал авторы',
       },
       consultant: {
-        title: 'Сарапшы-кеңесші', short: 'Белгілі бір тақырып бойынша кеңес береді.',
-        details: 'Өз құзыреті шеңберінде терминдерді, контексті, практикалық қолдануды немесе жекелеген тұжырымдарды нақтылауға көмектеседі.',
-        limit: 'Кеңес беру бүкіл мақаланы тәуелсіз тексерумен тең емес.',
+        title: 'Сарапшы-кеңесші',
       },
       reviewer: {
-        title: 'Тәуелсіз рецензент', short: 'Нақты материалға бөлек баға береді.',
-        details: 'Белгіленген көлемде тұжырымдарды, дереккөздерді немесе кәсіби ұсынымдарды құжатталған түрде бағалайды. Мұндай тексерудің көлемі мен күні көрсетіледі.',
-        limit: 'Бұл мәртебе нақты материал тәуелсіз тексерілген жағдайда ғана беріледі.',
+        title: 'Тәуелсіз рецензент',
       },
     },
     joinEyebrow: 'ЫНТЫМАҚТАСТЫҚҚА ШАҚЫРУ',
@@ -118,45 +88,30 @@ const translations: Record<Locale, Copy> = {
     ],
     joinAction: 'Ынтымақтастық ұсыну',
     notice: 'Қазір байланыс GitHub-тағы ашық арна арқылы жүзеге асады. Жеке құжаттарды, телефон нөмірлерін, пациенттердің деректерін немесе өзге құпия ақпаратты жарияламаңыз. Каталогқа енгізу автоматты түрде жүргізілмейді.',
-    policyLink: 'Ақпаратты қалай тексеріп, жариялаймыз',
     back: 'Жоба туралы бетке оралу',
-    transparency: 'Мамандар тізімі олардың жұмыс беруші ұйымдары сайтты ресми түрде қолдайды дегенді білдірмейді және кәсіби кеңесті алмастырмайды.',
   },
   en: {
     home: 'Home', about: 'About', eyebrow: 'ABOUT / EXPERTISE',
     title: 'Our experts',
-    lead: 'Meet specialists who have agreed to contribute to Autism Hub Kazakhstan. Completed work is identified by its specific scope.',
-    promiseTitle: 'Expertise you can verify',
-    promise: 'Verifiable qualifications, defined responsibilities and links to specific publications matter more than a list of prominent names.',
-    verification: 'Profiles are published only after participation is confirmed and the individual consents to a public profile.',
     rosterTitle: 'Expert directory',
     rosterLead: 'On desktop, details open on hover or click; on touchscreens, tap to expand.',
     emptyTitle: 'Building our expert directory',
-    emptyBody: 'We are agreeing participation and public profiles with specialists. We do not publish unconfirmed names, titles or review claims. Below you can learn about the different contribution roles.',
+    emptyBody: 'We are agreeing participation and public profiles with specialists. We do not publish unconfirmed names, titles or review claims.',
     viewLabel: 'More about this expert',
     qualificationsLabel: 'Education and training',
     experienceLabel: 'Specialisation',
     activityLabel: 'Contribution to AutismHub',
     materialLabel: 'Resources contributed to',
     professionalLinkLabel: 'Professional profiles and publications',
-    rolesTitle: 'Understanding expert roles',
-    rolesLead: 'Being involved with the project does not mean reviewing every article. We identify a specialist’s specific role after they have contributed. Hover or select a card to see details.',
-    expandLabel: 'Expand description',
     roles: {
       author: {
-        title: 'Content author', short: 'Develops the substance of a publication.',
-        details: 'Writes or makes a substantial contribution to a resource, including selecting and interpreting its sources.',
-        limit: 'Authorship does not imply independent peer review.',
+        title: 'Content author',
       },
       consultant: {
-        title: 'Subject-matter consultant', short: 'Advises on a defined topic.',
-        details: 'Helps clarify terminology, context, practical relevance or specific claims within their professional expertise.',
-        limit: 'Consultation is not equivalent to independently reviewing the full article.',
+        title: 'Subject-matter consultant',
       },
       reviewer: {
-        title: 'Independent reviewer', short: 'Reviews a specific resource within a defined scope.',
-        details: 'Provides a separately documented assessment of claims, sources or professional guidance. The scope and date are recorded when such a review occurs.',
-        limit: 'This role is shown only after an actual independent review of a particular resource.',
+        title: 'Independent reviewer',
       },
     },
     joinEyebrow: 'INVITATION TO COLLABORATE',
@@ -169,14 +124,11 @@ const translations: Record<Locale, Copy> = {
     ],
     joinAction: 'Explore collaboration',
     notice: 'The current contact option uses public GitHub issues. Do not post identity documents, phone numbers, patient information or any other confidential data. Directory inclusion is not automatic.',
-    policyLink: 'How we review and publish information',
     back: 'Back to About',
-    transparency: 'A listing does not imply endorsement by the organisations that employ contributors and does not replace professional consultation.',
   },
 };
 const c = translations[locale];
 
-const roleKeys: Role[] = ['author', 'consultant', 'reviewer'];
 const publishedExperts = EXPERT_PUBLIC_PROFILES.filter((profile) =>
   profile.participationConfirmed && profile.consentToPublish,
 );
@@ -191,26 +143,14 @@ const publishedExperts = EXPERT_PUBLIC_PROFILES.filter((profile) =>
         <span aria-hidden="true">/</span>
         <span aria-current="page">{c.title}</span>
       </nav>
-      <div class="experts-directory__hero-layout">
-        <div>
-          <p class="experts-directory__eyebrow">{c.eyebrow}</p>
-          <h1>{c.title}</h1>
-          <p class="experts-directory__lead">{c.lead}</p>
-        </div>
-        <aside class="experts-directory__trust">
-          <span class="experts-directory__trust-mark" aria-hidden="true">✓</span>
-          <h2>{c.promiseTitle}</h2>
-          <p>{c.promise}</p>
-          <p class="experts-directory__trust-note">{c.verification}</p>
-        </aside>
-      </div>
+      <p class="experts-directory__eyebrow">{c.eyebrow}</p>
+      <h1>{c.title}</h1>
     </div>
   </header>
 
   <section class="experts-directory__section" aria-labelledby="experts-roster-title">
     <div class="container">
       <div class="experts-directory__intro">
-        <p class="experts-directory__eyebrow">01</p>
         <h2 id="experts-roster-title">{c.rosterTitle}</h2>
         <p>{c.rosterLead}</p>
       </div>
@@ -273,36 +213,6 @@ const publishedExperts = EXPERT_PUBLIC_PROFILES.filter((profile) =>
           </div>
         </div>
       )}
-    </div>
-  </section>
-
-  <section class="experts-directory__section experts-directory__section--roles" aria-labelledby="experts-roles-title">
-    <div class="container">
-      <div class="experts-directory__intro">
-        <p class="experts-directory__eyebrow">02</p>
-        <h2 id="experts-roles-title">{c.rolesTitle}</h2>
-        <p>{c.rolesLead}</p>
-      </div>
-      <div class="experts-directory__grid experts-directory__role-grid">
-        {roleKeys.map((role, i) => (
-          <details class="experts-directory__role experts-directory__expandable" data-expert-disclosure>
-            <summary>
-              <span class="experts-directory__role-icon" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-              <span class="experts-directory__role-text">
-                <strong>{c.roles[role].title}</strong>
-                <span>{c.roles[role].short}</span>
-                <span class="experts-directory__more">{c.expandLabel}<span aria-hidden="true">⌄</span></span>
-              </span>
-            </summary>
-            <div class="experts-directory__details">
-              <p>{c.roles[role].details}</p>
-              <p class="experts-directory__limit">{c.roles[role].limit}</p>
-            </div>
-          </details>
-        ))}
-      </div>
-      <p class="experts-directory__transparency">{c.transparency}</p>
-      <a class="experts-directory__policy-link" href={localePath(locale, 'about/policies') + '#editorial'}>{c.policyLink} <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 
