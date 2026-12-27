@@ -1,9 +1,6 @@
 ---
-import { getCollection } from 'astro:content';
-import { localePath, sectionPath, kazakhstanDocumentsPath } from '../lib/urls';
-import { kazakhstanDocumentGroups } from '../data/kazakhstan-professional-documents';
-import { publishedGuidelineKeys } from '../data/international-professional-guidelines';
-import { SUPPORTED_LOCALES, type Locale } from '../site.config';
+import { localePath, sectionPath } from '../lib/urls';
+import { type Locale } from '../site.config';
 import '../styles/about-overview.css';
 
 interface Item { title: string; description: string }
@@ -18,7 +15,7 @@ interface AboutCopy {
   editorialTitle: string; editorialLead: string; editorialSteps: Item[]; editorialLimit: string; correctionLabel: string;
   visionTitle: string; visionLead: string; visionDetail: string; brands: Item[];
   togetherTitle: string; togetherLead: string; togetherDetail: string; collaborations: Item[];
-  teamLabel: string; expertsLabel: string; contactLabel: string;
+  teamLabel: string; expertsLabel: string; contactLabel: string; peopleTitle: string; peopleLead: string; teamDescription: string; expertsDescription: string;
   policiesTitle: string; editorial: string; privacy: string; accessibility: string; medical: string; boundary: string;
 }
 
@@ -27,7 +24,7 @@ const translations: Record<Locale, AboutCopy> = {
   ru: {
     breadcrumb: 'Главная', eyebrow: 'О проекте',
     tagline: 'От научных знаний к практической поддержке',
-    intro: 'Autism Hub Kazakhstan - независимая информационно-образовательная платформа для аутичных людей, семей и специалистов. Мы объединяем научные знания об аутизме, практические материалы, профессиональные рекомендации и информацию о системе поддержки в Казахстане.',
+    intro: 'Мы помогаем семьям, аутичным людям и специалистам находить понятные материалы об аутизме и ориентироваться в возможностях поддержки в Казахстане. На сайте есть практические статьи, обзоры исследований и документов.',
     missionTitle: 'Наша миссия',
     mission: 'Повышать доступность научно обоснованных знаний об аутизме и помогать семьям и специалистам ориентироваться в возможностях образования, развития и поддержки.',
     parentsLink: 'Изучить материалы', professionalsLink: 'Специалистам', collaborateLink: 'Сотрудничество',
@@ -78,6 +75,7 @@ const translations: Record<Locale, AboutCopy> = {
       { title: 'Образовательное', description: 'Курсы, вебинары, материалы для семей и специалистов.' },
       { title: 'Организационное', description: 'Развитие доступности, переводов, цифровых инструментов и устойчивой инфраструктуры.' },
     ],
+    peopleTitle: 'Кто работает над проектом', peopleLead: 'Познакомьтесь с командой и приглашёнными специалистами. Роль эксперта в конкретном материале указываем после выполненной работы.', teamDescription: 'Люди, которые развивают платформу и готовят материалы.', expertsDescription: 'Специалисты, согласившиеся участвовать в проекте.',
     teamLabel: 'Наша команда', expertsLabel: 'Наши эксперты', contactLabel: 'Контакты для связи',
     policiesTitle: 'Документы и прозрачность', editorial: 'Редакционная политика', privacy: 'Приватность и данные', accessibility: 'Доступность', medical: 'Медицинские ограничения',
     boundary: 'Autism Hub Kazakhstan - независимый информационно-образовательный ресурс, а не государственный портал или медицинская организация. Мы не проводим диагностику, не назначаем лечение и не заменяем консультацию квалифицированного специалиста.',
@@ -85,7 +83,7 @@ const translations: Record<Locale, AboutCopy> = {
   kk: {
     breadcrumb: 'Басты бет', eyebrow: 'Жоба туралы',
     tagline: 'Ғылыми білімнен күнделікті қолдауға',
-    intro: 'Autism Hub Kazakhstan - аутист адамдарға, отбасыларға және мамандарға арналған тәуелсіз ақпараттық-білім беру платформасы. Біз аутизм туралы ғылыми білімді, практикалық материалдарды, кәсіби ұсынымдарды және Қазақстандағы қолдау жүйесі туралы ақпаратты біріктіреміз.',
+    intro: 'Біз отбасыларға, аутист адамдарға және мамандарға аутизм туралы түсінікті материалдарды табуға және Қазақстандағы қолдау мүмкіндіктерін бағдарлауға көмектесеміз. Сайтта практикалық мақалалар, зерттеулер мен құжаттарға шолулар бар.',
     missionTitle: 'Біздің миссиямыз', mission: 'Аутизм туралы ғылыми негізделген білімді қолжетімді ету және отбасылар мен мамандарға білім беру, даму және қолдау мүмкіндіктерін түсінуге көмектесу.',
     parentsLink: 'Материалдарды қарау', professionalsLink: 'Мамандарға', collaborateLink: 'Ынтымақтастық',
     statsTitle: 'Платформаның қазіргі жағдайы', statsNote: 'Бұл таңдалған тілде жарияланған ресурстардың саны. Ол пайдаланушылар санын немесе көмектің тиімділігін білдірмейді. Аудармалар кезең-кезеңімен қосылады.', statsRu: 'Орыс тілінде:',
@@ -135,6 +133,7 @@ const translations: Record<Locale, AboutCopy> = {
       { title: 'Білім беру', description: 'Курстар, вебинарлар, отбасылар мен мамандарға арналған материалдар.' },
       { title: 'Ұйымдастырушылық', description: 'Қолжетімділікті, аудармаларды, цифрлық құралдарды және тұрақты инфрақұрылымды дамыту.' },
     ],
+    peopleTitle: 'Жобамен кім жұмыс істейді', peopleLead: 'Командамен және шақырылған мамандармен танысыңыз. Нақты материалға маманның үлесін жұмыс аяқталғаннан кейін көрсетеміз.', teamDescription: 'Платформаны дамытып, материалдарды дайындайтын адамдар.', expertsDescription: 'Жобаға қатысуға келіскен мамандар.',
     teamLabel: 'Біздің команда', expertsLabel: 'Біздің сарапшылар', contactLabel: 'Байланыс',
     policiesTitle: 'Құжаттар және ашықтық', editorial: 'Редакциялық саясат', privacy: 'Құпиялық және деректер', accessibility: 'Қолжетімділік', medical: 'Медициналық шектеулер',
     boundary: 'Autism Hub Kazakhstan - мемлекеттік портал немесе медициналық ұйым емес, тәуелсіз ақпараттық-білім беру ресурсы. Біз диагноз қоймаймыз, ем тағайындамаймыз және білікті маман кеңесін алмастырмаймыз.',
@@ -142,7 +141,7 @@ const translations: Record<Locale, AboutCopy> = {
   en: {
     breadcrumb: 'Home', eyebrow: 'About the project',
     tagline: 'From scientific knowledge to practical support',
-    intro: 'Autism Hub Kazakhstan is an independent information and education platform for autistic people, families and professionals. We bring together autism research, practical resources, professional guidance and information about support systems in Kazakhstan.',
+    intro: 'We help families, autistic people and professionals find clear information about autism and navigate support options in Kazakhstan. The site brings together practical articles and reviews of research and policy documents.',
     missionTitle: 'Our mission', mission: 'To improve access to scientifically grounded knowledge about autism and help families and professionals understand opportunities for education, development and support.',
     parentsLink: 'Explore resources', professionalsLink: 'For professionals', collaborateLink: 'Collaborate with us',
     statsTitle: 'The platform today', statsNote: 'These figures count published resources in the selected language, not users or outcomes. Translations are added progressively.', statsRu: 'In Russian:',
@@ -192,6 +191,7 @@ const translations: Record<Locale, AboutCopy> = {
       { title: 'Education', description: 'Courses, webinars and resources for families and professionals.' },
       { title: 'Organisational', description: 'Accessibility, translations, digital tools and sustainable infrastructure.' },
     ],
+    peopleTitle: 'People behind the project', peopleLead: 'Meet the team and participating specialists. We identify each expert’s role in a resource after the work is done.', teamDescription: 'The people developing the platform and preparing its resources.', expertsDescription: 'Specialists who have agreed to participate.',
     teamLabel: 'Our team', expertsLabel: 'Our experts', contactLabel: 'Contact us',
     policiesTitle: 'Policies and transparency', editorial: 'Editorial policy', privacy: 'Privacy and data', accessibility: 'Accessibility', medical: 'Medical boundaries',
     boundary: 'Autism Hub Kazakhstan is an independent information and education resource, not a government portal or healthcare provider. It does not diagnose autism, prescribe treatment or replace consultation with a qualified professional.',
@@ -201,15 +201,6 @@ const c = translations[locale];
 const who = locale === 'ru' ? 'https://www.who.int/ru/news-room/fact-sheets/detail/autism-spectrum-disorders' : 'https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders';
 const unicef = locale === 'ru' ? 'https://www.unicef.org/kazakhstan/Отчеты/оценка-потребностей-ребенка-в-ассистивных-технологиях-и-экосистемы-в-казахстане' : 'https://www.unicef.org/kazakhstan/en/reports/assistive-technologies-childs-needs-assessment-and-ecosystem-kazakhstan';
 const policies = localePath(locale, 'about/policies');
-const published = await getCollection('pages', ({ data }) => data.section === 'professionals' && !data.draft && data.translationStatus !== 'pending' && Boolean(data.publishedAt) && Boolean(data.updatedAt));
-const kzKeys = new Set(kazakhstanDocumentGroups.flatMap(group => group.documents.map(document => document.translationKey)));
-const countReviews = (lang: Locale, keys: Set<string>) => new Set(published.filter(({ data }) => data.language === lang && keys.has(data.translationKey)).map(({ data }) => data.translationKey)).size;
-const stats = [
-  { id: 'kz', value: countReviews(locale, kzKeys), ru: countReviews('ru', kzKeys), label: c.statsKz, href: kazakhstanDocumentsPath(locale) },
-  { id: 'international', value: countReviews(locale, publishedGuidelineKeys), ru: countReviews('ru', publishedGuidelineKeys), label: c.statsInternational, href: sectionPath(locale, 'professionals') + '#professional-guidelines' },
-  { id: 'areas', value: c.offers.length, label: c.statsAreas },
-  { id: 'languages', value: SUPPORTED_LOCALES.length, label: c.statsLanguages },
-];
 ---
 <article class="about-overview">
   <header class="about-overview__hero">
@@ -217,47 +208,22 @@ const stats = [
       <nav class="about-overview__breadcrumb" aria-label={c.eyebrow}>
         <a href={localePath(locale)}>{c.breadcrumb}</a><span aria-hidden="true"> / </span><span aria-current="page">{c.eyebrow}</span>
       </nav>
-      <div class="about-overview__hero-grid">
-        <div>
-          <p class="about-overview__eyebrow">{c.eyebrow}</p>
-          <h1>Autism Hub Kazakhstan</h1>
-          <p class="about-overview__tagline">{c.tagline}</p>
-          <p class="about-overview__intro">{c.intro}</p>
-          <div class="about-overview__actions">
-            <a class="about-overview__button about-overview__button--primary" href={sectionPath(locale, 'parents')}>{c.parentsLink} <span aria-hidden="true">→</span></a>
-            <a class="about-overview__button about-overview__button--outline" href={localePath(locale, 'about/contact')}>{c.collaborateLink} <span aria-hidden="true">→</span></a>
-          </div>
+      <div class="about-overview__hero-content">
+        <h1>Autism Hub Kazakhstan</h1>
+        <p class="about-overview__tagline">{c.tagline}</p>
+        <p class="about-overview__intro">{c.intro}</p>
+        <div class="about-overview__actions">
+          <a class="about-overview__button about-overview__button--primary" href={sectionPath(locale, 'parents')}>{c.parentsLink} <span aria-hidden="true">→</span></a>
+          <a class="about-overview__button about-overview__button--outline" href={sectionPath(locale, 'professionals')}>{c.professionalsLink} <span aria-hidden="true">→</span></a>
         </div>
-        <aside class="about-overview__mission" aria-label={c.missionTitle}>
-          <h2>{c.missionTitle}</h2><p>{c.mission}</p>
-          <a class="about-overview__text-link" href={sectionPath(locale, 'professionals')}>{c.professionalsLink} <span aria-hidden="true">→</span></a>
-        </aside>
       </div>
-      <section class="about-overview__metrics" aria-labelledby="about-metrics">
-        <h2 id="about-metrics">{c.statsTitle}</h2>
-        <dl class="about-overview__metrics-grid">
-          {stats.map(stat => (
-            <div class="about-overview__metric" data-about-metric={stat.id}>
-              <dt>{stat.href ? <a href={stat.href}>{stat.label}</a> : stat.label}</dt>
-              <dd class="about-overview__metric-value">{stat.value}</dd>
-              {locale !== 'ru' && stat.ru !== undefined && stat.ru > stat.value && <dd class="about-overview__metric-note">{c.statsRu} {stat.ru}</dd>}
-            </div>
-          ))}
-        </dl>
-        <p class="about-overview__metric-caption">{c.statsNote}</p>
-      </section>
     </div>
   </header>
   <section class="about-overview__section about-overview__section--why" aria-labelledby="about-why">
     <div class="container about-overview__split">
       <div class="about-overview__section-label"><h2 id="about-why">{c.whyTitle}</h2></div>
       <div class="about-overview__prose">
-        <p>{c.whyIntro}</p><p>{c.whyDetail}</p><p class="about-overview__emphasis">{c.whyConclusion}</p>
-        <div class="about-overview__sources">
-          <strong>{c.sourceLabel}</strong>
-          <a href={who} rel="external">{c.whoLabel} <span aria-hidden="true">↗</span></a>
-          <a href={unicef} rel="external">{c.unicefLabel} <span aria-hidden="true">↗</span></a><p>{c.whoNote}</p>
-        </div>
+        <p>{c.whyIntro}</p><p class="about-overview__emphasis">{c.whyConclusion}</p>
       </div>
     </div>
   </section>
@@ -265,30 +231,30 @@ const stats = [
     <div class="container">
       <h2 id="about-offers">{c.offerTitle}</h2><p class="about-overview__section-lead">{c.offerLead}</p>
       <div class="about-overview__offer-grid">
-        {c.offers.map((offer, index) => (
+        {c.offers.map((offer) => (
           <a class="about-overview__offer" href={localePath(locale, offer.section)}>
-            <span class="about-overview__offer-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <h3>{offer.title}</h3><p>{offer.description}</p><span class="about-overview__arrow" aria-hidden="true">↗</span>
           </a>
         ))}
       </div>
-      <div class="about-overview__statement"><h3>{c.differenceTitle}</h3><p>{c.difference}</p></div>
     </div>
   </section>
-  <section class="about-overview__section about-overview__section--principles" aria-labelledby="about-principles">
+  <section class="about-overview__section about-overview__section--people" aria-labelledby="about-people">
     <div class="container">
-      <h2 id="about-principles">{c.principlesTitle}</h2>
-      <div class="about-overview__principles-grid">
-        {c.principles.map(principle => <div class="about-overview__principle"><h3>{principle.title}</h3><p>{principle.description}</p></div>)}
+      <h2 id="about-people">{c.peopleTitle}</h2>
+      <p class="about-overview__section-lead">{c.peopleLead}</p>
+      <div class="about-overview__people-links">
+        <a href={localePath(locale, 'about/team')}><strong>{c.teamLabel}</strong><span>{c.teamDescription}</span><span aria-hidden="true">↗</span></a>
+        <a href={localePath(locale, 'about/experts')}><strong>{c.expertsLabel}</strong><span>{c.expertsDescription}</span><span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
   <section class="about-overview__section about-overview__section--editorial" aria-labelledby="about-editorial-process">
     <div class="container">
       <h2 id="about-editorial-process">{c.editorialTitle}</h2><p class="about-overview__section-lead">{c.editorialLead}</p>
-      <ol class="about-overview__process-grid">
-        {c.editorialSteps.map((step, index) => <li><span class="about-overview__principle-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><h3>{step.title}</h3><p>{step.description}</p></li>)}
-      </ol>
+      <div class="about-overview__process-grid">
+        {c.editorialSteps.slice(0, 3).map((step) => <div><h3>{step.title}</h3><p>{step.description}</p></div>)}
+      </div>
       <p class="about-overview__editorial-limit">{c.editorialLimit}</p>
       <div class="about-overview__actions">
         <a class="about-overview__button about-overview__button--outline" href={policies + '#editorial'}>{c.editorial} <span aria-hidden="true">→</span></a>
@@ -296,30 +262,11 @@ const stats = [
       </div>
     </div>
   </section>
-  <section class="about-overview__section about-overview__section--vision" aria-labelledby="about-vision">
-    <div class="container about-overview__split">
-      <div class="about-overview__section-label"><h2 id="about-vision">{c.visionTitle}</h2></div>
-      <div class="about-overview__prose">
-        <p class="about-overview__vision-lead">{c.visionLead}</p><p>{c.visionDetail}</p>
-        <dl class="about-overview__brand-list">
-          {c.brands.map(brand => <div><dt>{brand.title}</dt><dd>{brand.description}</dd></div>)}
-        </dl>
-      </div>
-    </div>
-  </section>
   <section class="about-overview__section about-overview__section--join" aria-labelledby="about-join">
     <div class="container">
       <h2 id="about-join">{c.togetherTitle}</h2><p class="about-overview__section-lead">{c.togetherLead}</p>
-      <div class="about-overview__principles-grid">
-        {c.collaborations.map(item => <div class="about-overview__principle"><h3>{item.title}</h3><p>{item.description}</p></div>)}
-      </div>
       <p class="about-overview__join-detail">{c.togetherDetail}</p>
       <div class="about-overview__actions"><a class="about-overview__button about-overview__button--primary" href={localePath(locale, 'about/contact')}>{c.collaborateLink} <span aria-hidden="true">→</span></a></div>
-      <div class="about-overview__join-links">
-        <a href={localePath(locale, 'about/team')}>{c.teamLabel} <span aria-hidden="true">↗</span></a>
-        <a href={localePath(locale, 'about/experts')}>{c.expertsLabel} <span aria-hidden="true">↗</span></a>
-        <a href={localePath(locale, 'about/contact')} id="contact">{c.contactLabel} <span aria-hidden="true">↗</span></a>
-      </div>
     </div>
   </section>
   <aside class="about-overview__trust">
