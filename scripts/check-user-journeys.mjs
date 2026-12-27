@@ -615,19 +615,19 @@ try {
       await navigate(base + country + locale + '/about/', width);
       const state = await evaluate(() => {
         const root = document.querySelector('.about-overview');
-        const metrics = [...(root?.querySelectorAll('[data-about-metric]') || [])].map(item => ({id:item.dataset.aboutMetric, value:Number(item.querySelector('.about-overview__metric-value')?.textContent)}));
         return {
           h1: root?.querySelectorAll('h1').length,
-          metrics,
-          workflow: root?.querySelectorAll('.about-overview__process-grid > li').length,
+          metrics: root?.querySelectorAll('[data-about-metric]').length,
+          workflow: root?.querySelectorAll('.about-overview__process-grid > div').length,
           offers: root?.querySelectorAll('.about-overview__offer').length,
-          links: [...(root?.querySelectorAll('.about-overview__join-links a') || [])].map(link => link.getAttribute('href')),
+          links: [...(root?.querySelectorAll('.about-overview__people-links a') || [])].map(link => link.getAttribute('href')),
+          contact: root?.querySelector('.about-overview__section--join a[href$="/about/contact/"]')?.getAttribute('href'),
           overflow: document.documentElement.scrollWidth - innerWidth,
         };
       });
-      verify(state.h1 === 1 && state.workflow === 4 && state.offers === 5, marker + ': structure missing');
-      verify(state.metrics.length === 4 && state.metrics.every(item => Number.isInteger(item.value) && item.value >= 0), marker + ': missing metric');
-      verify(state.links.join('|') === ['team','experts','contact'].map(page => base + country + locale + '/about/' + page + '/').join('|'), marker + ': About navigation changed');
+      verify(state.h1 === 1 && state.workflow === 3 && state.offers === 5, marker + ': structure missing');
+      verify(state.metrics === 0, marker + ': removed metrics resurfaced');
+      verify(state.links.join('|') === ['team','experts'].map(page => base + country + locale + '/about/' + page + '/').join('|') && state.contact === base + country + locale + '/about/contact/', marker + ': About navigation changed');
       verify(state.overflow <= 3, marker + ': horizontal overflow');
       await screenshot(locale, width, 'about-overview');
       console.log('USER_JOURNEY_ABOUT ' + locale + ' ' + width + ' ' + JSON.stringify(state));
