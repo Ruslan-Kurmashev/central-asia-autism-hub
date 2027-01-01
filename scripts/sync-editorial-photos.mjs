@@ -61,6 +61,8 @@ const photos = [
   ['event-ari-social-brain-mri-4226264.jpg', '4226264'],
   ['event-ari-social-motivation-blocks-6951912.jpg', '6951912'],
   ['event-ari-spark-lab-3825578.jpg', '3825578'],
+  ['event-anton-au-reading-8055843.jpg', '8055843'],
+  ['event-mip-classroom-18870246.jpg', '18870246'],
   ['parent-meltdown-overload-covering-ear.jpg', '12449967'],
   ['parent-communication-drawings-family.jpg', '4474037'],
   ['professional-early-referral-family-consultation.jpg', '7653091'],

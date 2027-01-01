@@ -144,7 +144,9 @@ const filters: Array<'all' | AnnouncementKind> = ['all', 'webinar', 'event', 'co
             <p class="home-v2__event-summary" data-event-archive-note hidden={event.expiresOn >= today}>{t.archiveNote}</p>
             <div class="home-v2__event-bottom">
               <span><strong>{t.organiserLabel}:</strong> {event.organiser[locale]}</span>
-              <time datetime={event.beginsOn}>{dateFormat.format(new Date(event.beginsOn + 'T12:00:00Z'))}</time>
+              {event.dateLabel
+                ? <span>{event.dateLabel[locale]}</span>
+                : <time datetime={event.beginsOn}>{dateFormat.format(new Date(event.beginsOn + 'T12:00:00Z'))}</time>}
               <a href={event.sourceUrl} class="home-v2__event-source" target="_blank" rel="external noopener noreferrer" aria-label={(event.sourceVerified ? t.source : t.provisionalSource) + ': ' + event.title[locale]}><span aria-hidden="true">↗</span></a>
             </div>
           </div>

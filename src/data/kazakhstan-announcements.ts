@@ -21,6 +21,8 @@ export interface KazakhstanAnnouncement {
   cost: AnnouncementCost;
   beginsOn: string;
   expiresOn: string;
+  /** For notices without a confirmed event date; beginsOn then sorts by listing date. */
+  dateLabel?: Record<Locale, string>;
   title: Record<Locale, string>;
   summary: Record<Locale, string>;
   organiser: Record<Locale, string>;
@@ -810,5 +812,74 @@ export const KZ_ANNOUNCEMENTS: KazakhstanAnnouncement[] = [
     "imageKind": "stock-photo",
     "isPublished": true,
     "sourceVerified": true
+  },
+  {
+    id: 'anton-au-parents-course-spring-2027',
+    kind: 'course', audience: 'parents', format: 'online', cost: 'free',
+    beginsOn: '2026-12-31', expiresOn: '2027-05-31',
+    dateLabel: { ru: 'Набор на весну 2027', kk: '2027 жылғы көктемге қабылдау', en: 'Spring 2027 intake' },
+    title: { ru: '«Ау»: бесплатный курс для родителей', kk: '«Ау»: ата-аналарға арналған тегін курс', en: 'Au: free course for parents' },
+    summary: {
+      ru: 'Фонд «Антон тут рядом» принимает заявки на бесплатный онлайн-курс для родителей аутичных детей и взрослых. Занятия запланированы на весну 2027 года, точная дата начала не объявлена. Условия участия и запись проверьте на странице фонда.',
+      kk: '«Антон тут рядом» қоры аутист балалар мен ересектердің ата-аналарына арналған тегін онлайн курсқа өтінім қабылдайды. Сабақтар 2027 жылдың көктеміне жоспарланған, нақты басталу күні жарияланбаған. Қатысу шарттары мен жазылу тәртібін қордың сайтынан тексеріңіз.',
+      en: 'Anton Tut Ryadom accepts applications for a free online course for parents of autistic children and adults planned for spring 2027. An exact start date has not been announced. Check eligibility and enrolment details on the foundation website.',
+    },
+    organiser: { ru: 'Фонд «Антон тут рядом»', kk: '«Антон тут рядом» қоры', en: 'Anton Tut Ryadom Foundation' },
+    sourceUrl: 'https://antontut.ru/project/au-kursy-dlya-roditelej/',
+    imageSrc: 'images/editorial/photos/event-anton-au-reading-8055843.jpg',
+    imageAlt: {
+      ru: 'Тематическая стоковая фотография Pexels: взрослый читает книгу с ребёнком. Не участники курса.',
+      kk: 'Pexels тақырыптық фотосуреті: ересек адам баламен бірге кітап оқып отыр. Курс қатысушылары емес.',
+      en: 'Illustrative Pexels stock photograph of an adult reading with a child, not course participants.',
+    },
+    imageKind: 'stock-photo', isPublished: true, sourceVerified: true,
+  },
+  {
+    id: 'uchmet-early-speech-difficulties-2027-01-26',
+    kind: 'webinar', audience: 'everyone', format: 'online', cost: 'free',
+    beginsOn: '2027-01-26', expiresOn: '2027-01-26',
+    title: {
+      ru: 'Комплексная помощь детям раннего возраста с трудностями речи',
+      kk: 'Сөйлеуінде қиындықтары бар ерте жастағы балаларға кешенді қолдау',
+      en: 'Comprehensive support for young children with speech difficulties',
+    },
+    summary: {
+      ru: '26 января в 20:00 по времени Казахстана (18:00 мск). Бесплатный прямой эфир «УчМет» на русском языке о раннем речевом развитии и помощи детям. Тема шире аутизма. Сертификат стоит 200 рублей, доступ к материалам после эфира уточняйте у организатора.',
+      kk: '26 қаңтар, Қазақстан уақытымен 20:00 (Мәскеу уақытымен 18:00). «УчМет» ұйымының ерте жастағы сөйлеу дамуы және балаларға қолдау көрсету туралы орыс тіліндегі тегін тікелей эфирі. Тақырып аутизммен шектелмейді. Сертификат құны 200 рубль, эфирден кейінгі материалдарға қолжетімділікті ұйымдастырушыдан нақтылаңыз.',
+      en: '26 January at 20:00 Kazakhstan time (18:00 Moscow). Free live Russian-language UchMet webinar on early speech development and support. This topic extends beyond autism. A certificate costs RUB 200; check access to materials after the live session with the organiser.',
+    },
+    organiser: { ru: 'УчМет', kk: 'УчМет', en: 'UchMet' },
+    sourceUrl: 'https://www.uchmet.ru/events/item/4243192/',
+    imageSrc: 'images/editorial/photos/parent-psychological-emotion-cards-7447266.jpg',
+    imageAlt: {
+      ru: 'Тематическая стоковая фотография Pexels: специалист показывает ребёнку карточки с эмоциями. Не фотография вебинара.',
+      kk: 'Pexels тақырыптық фотосуреті: маман балаға эмоциялар бейнеленген карточкаларды көрсетіп отыр. Вебинар фотосуреті емес.',
+      en: 'Illustrative Pexels stock photograph of a specialist showing emotion cards to a child, not a photograph of the webinar.',
+    },
+    imageKind: 'stock-photo', isPublished: true, sourceVerified: true,
+  },
+  {
+    id: 'mip-child-development-support-2027-01-27',
+    kind: 'webinar', audience: 'professionals', format: 'online', cost: 'free',
+    beginsOn: '2027-01-27', expiresOn: '2027-01-27',
+    title: {
+      ru: 'Что стоит за трудностями ребёнка? Как определить нужную помощь',
+      kk: 'Баланың қиындықтарының себебі неде? Қажетті қолдауды қалай анықтауға болады',
+      en: 'Understanding a child’s difficulties and identifying support',
+    },
+    summary: {
+      ru: '27 января, 19:00-20:30 по времени организатора. Бесплатный онлайн-вебинар Московского института психоанализа на русском языке для специалистов о развитии ребёнка и выборе поддержки. Ведущая Е. В. Кулешова. Тема не ограничена аутизмом. Перед регистрацией проверьте часовой пояс на странице организатора.',
+      kk: '27 қаңтар, ұйымдастырушы уақытымен 19:00-20:30. Мәскеу психоанализ институтының мамандарға арналған орыс тіліндегі тегін онлайн вебинары. Баланың дамуы мен қолдау түрін таңдауды Е. В. Кулешова талқылайды. Тақырып аутизммен шектелмейді. Тіркелмес бұрын уақыт белдеуін ұйымдастырушы парақшасынан тексеріңіз.',
+      en: '27 January, 19:00-20:30 in the organiser’s time zone. Free Russian-language online webinar from the Moscow Institute of Psychoanalysis for professionals on child development and choosing support, led by E. V. Kuleshova. The topic extends beyond autism. Confirm the time zone on the registration page.',
+    },
+    organiser: { ru: 'Московский институт психоанализа', kk: 'Мәскеу психоанализ институты', en: 'Moscow Institute of Psychoanalysis' },
+    sourceUrl: 'https://moskovskiy-institut-psiho.timepad.ru/event/4362062/',
+    imageSrc: 'images/editorial/photos/event-mip-classroom-18870246.jpg',
+    imageAlt: {
+      ru: 'Тематическая стоковая фотография Pexels: педагог занимается с учеником в классе. Не участники вебинара.',
+      kk: 'Pexels тақырыптық фотосуреті: педагог сыныпта оқушымен жұмыс істеп отыр. Вебинар қатысушылары емес.',
+      en: 'Illustrative Pexels stock photograph of a teacher working with a pupil in a classroom, not webinar participants.',
+    },
+    imageKind: 'stock-photo', isPublished: true, sourceVerified: true,
   },
 ];

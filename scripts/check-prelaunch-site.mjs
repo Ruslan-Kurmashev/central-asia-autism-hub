@@ -136,6 +136,9 @@ for (const lang of locales) {
     ['2027-01-13', 'autism.org/webinars/', 'event-ari-social-brain-mri-4226264.jpg'],
     ['2027-01-27', 'autism.org/webinars/', 'event-ari-social-motivation-blocks-6951912.jpg'],
     ['2027-02-17', 'autism.org/webinars/', 'event-ari-spark-lab-3825578.jpg'],
+    ['2027-05-31', 'antontut.ru/project/au-kursy-dlya-roditelej/', 'event-anton-au-reading-8055843.jpg'],
+    ['2027-01-26', 'uchmet.ru/events/item/4243192/', 'parent-psychological-emotion-cards-7447266.jpg'],
+    ['2027-01-27', 'moskovskiy-institut-psiho.timepad.ru/event/4362062/', 'event-mip-classroom-18870246.jpg'],
   ];
   // This event finished on 27 October and its ticket URL now returns 404.
   // Keep the negative regression check, rather than lowering coverage.
