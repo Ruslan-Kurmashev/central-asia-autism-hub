@@ -1929,3 +1929,11 @@ The owner approved these three exact Pexels photographs for the homepage announc
 | `event-anton-au-reading-8055843.jpg` | Annushka Ahuja | https://www.pexels.com/photo/father-and-child-reading-books-together-8055843/ | Adult and child reading, course «Ау» |
 | `parent-psychological-emotion-cards-7447266.jpg` | Gustavo Fring | https://www.pexels.com/photo/photograph-of-a-therapist-showing-emotions-to-a-child-7447266/ | Adult and child with cards, UchMet early speech webinar |
 | `event-mip-classroom-18870246.jpg` | World Sikh Organization of Canada | https://www.pexels.com/photo/teacher-with-a-student-in-a-classroom-18870246/ | Teacher and pupil, MIP child development webinar |
+
+## 2027-01-02: Proposed MIP announcement photo replacement
+
+The owner requested replacement of the MIP webinar card photograph. The proposed replacement shows only a child and adult's hands assembling wooden pieces together, without faces or claims about a person's nationality. It illustrates an ordinary shared learning activity, not participants in the webinar, a diagnostic procedure or a treatment outcome. Source: Mikhail Nilov, https://www.pexels.com/photo/girl-wearing-silver-bracelet-holding-wooden-constructor-blocks-7780770/, [Pexels License](https://www.pexels.com/license/), checked 2027-01-02. The 1280 x 854 JPEG preview was inspected before selection. The prior 18870246 source remains recorded above for historical provenance.
+
+| Proposed asset | Use |
+| --- | --- |
+| `event-mip-child-adult-blocks-7780770.jpg` | Child and adult hands arranging wooden pieces, MIP child development webinar card in RU, KK and EN |
